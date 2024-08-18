@@ -1,5 +1,5 @@
 # Get Started with `playradar`
 
-* [RFD](RFD)
+* [Request for Discussion](RFD)
 * [Tooling](Tooling)
 * [References](References)
