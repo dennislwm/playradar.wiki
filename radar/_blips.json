@@ -1,0 +1,1047 @@
+{
+  "blips": [
+    {
+      "name": "gbak",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A minimal shell script that clones or pulls all GitHub repositories for a user or organisation into a local directory, suitable for scheduled backup via cron.",
+      "wiki_article": "radar/tools/Gbak.md",
+      "history": [
+        {
+          "date": "2026-05-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via charyan/gbak repository (2024-01-13). Minimal tool for automated GitHub repo backup; directly applicable to any account with significant repositories. Trial gate: confirmed end-to-end restore from local copy, not just successful cloning."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Johnny.Decimal",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A personal information architecture system organising all files, notes, and references into a strict two-level numeric hierarchy, making any item locatable by number rather than folder navigation.",
+      "wiki_article": "radar/techniques/JohnnyDecimal.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Johnny.Decimal blog post on systems/data/knowledge separation (2024-01-09). The numbering scheme imposes upfront structure in exchange for long-term findability; the systems/data/knowledge distinction is directly applicable to personal knowledge management. Assess gate: apply to one domain for 30 days and evaluate retrieval friction."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "WireGuard Tunnel",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A technique for building private, encrypted network tunnels between machines using WireGuard, bypassing NAT without a commercial VPN service or third-party relay.",
+      "wiki_article": "radar/techniques/WireGuardTunnel.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Ryan Schachte's WireGuard tunnel tutorial (2024-01-08). WireGuard is kernel-native and mature; the self-hosted tunnel pattern is directly applicable to homelab and remote-access scenarios. Trial gate: a working tunnel routing at least one self-hosted service across networks."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "API-first Architecture",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An architectural pattern where a REST API backend is built independently of any frontend, enabling multiple client types (web, mobile, desktop) to consume the same backend without changes to core logic.",
+      "wiki_article": "radar/techniques/ScriptToProduct.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First exposure via PyBites article on converting a Python PDF merger script into a web app. No personal implementation yet. Pattern is mature industry-wide (Thoughtworks: Adopt) but unproven in personal work. Inner position reflects strong conceptual understanding and likely progression to Trial on next suitable project."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Lambda Unit Testing with Moto",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A technique for unit testing AWS Lambda functions in isolation by structuring handlers with separated concerns (orchestration, business logic, AWS integration) and mocking AWS service calls with the Moto library.",
+      "wiki_article": "radar/techniques/LambdaUnitTesting.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First exposure via AWS DevOps Blog. No personal implementation. Technique is well-established in the serverless community but requires upfront handler restructuring (resource classes, dependency injection, separated business logic) before it is applicable. Center position reflects that a trial is feasible but not immediately actionable."
+        }
+      ]
+    },
+    {
+      "name": "Request for Discussion (RFD)",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A process for proposing, discussing, and documenting technical and organisational decisions via numbered markdown documents in a Git repository, using pull requests as the discussion mechanism and six lifecycle states to track maturity.",
+      "wiki_article": "radar/techniques/RequestForDiscussion.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Used in a personal or side project as of 2026-05-16. Process is well-proven at organisations like Oxide Computer. Personal experience confirms it is workable. Team or production use has not yet occurred, which is the missing qualifier for Trial. Inner position reflects hands-on experience and proximity to Trial."
+        }
+      ]
+    },
+    {
+      "name": "Architectural Decision Records (ADR)",
+      "quadrant": "Techniques",
+      "ring": "retired",
+      "status": "retired",
+      "description": "A technique for capturing individual architectural decisions as structured documents stored alongside the codebase, recording the problem, options considered, outcome chosen, and consequences.",
+      "wiki_article": "radar/techniques/ArchitecturalDecisionRecords.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Used in a real-team production context. An operational format is in place in this repository (see ADR.md). Thoughtworks places ADR in Adopt industry-wide. Inner Trial reflects strong confidence and established practice; one deliberate review away from full Adopt recommendation."
+        },
+        {
+          "date": "2026-05-16",
+          "ring": "retired",
+          "rationale": "Table-stakes. Operational format in place in this repo; ADR practice is universally assumed, not a deliberate choice. No longer worth tracking as an active blip."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "doctest",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A Python Standard Library module for writing executable tests inside function docstrings using REPL syntax, serving simultaneously as documentation and a lightweight test suite.",
+      "wiki_article": "radar/languages/Doctest.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Studied via Hamatti article. No personal implementation yet. Zero setup cost (stdlib). Applicable scope is narrow — pure functions with clear I/O — which lowers urgency to trial. Center Assess reflects solid conceptual understanding without hands-on validation."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Telegram Bot on Cloud Run",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "An architecture for hosting Telegram bots on Google Cloud Run using webhook mode, enabling scale-to-zero serverless deployment within the free tier with no always-on server cost.",
+      "wiki_article": "radar/techniques/TelegramBotOnCloudRun.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First exposure via nullonerror.org article (2021-01-08). No personal implementation. Complete working recipe provided (Dockerfile, deploy command, webhook registration), making a trial straightforward. Center position reflects concrete, low-friction path to trial balanced against narrow applicability to Telegram bot projects specifically."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Docker Security Hardening",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A layered set of defensive practices for self-hosted Docker services covering secrets management, network isolation, container capability dropping, socket protection, reverse proxy authentication, and active monitoring.",
+      "wiki_article": "radar/techniques/DockerSecuritySelfHosting.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First exposure via danlevy.net. No hardening practices applied yet. Actionable checklist across six layers; partial adoption delivers value. Center position reflects broad applicability to any self-hosted Docker deployment with zero personal implementation to date."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "PARA Method",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A personal knowledge management methodology that organises all digital information into four top-level categories: Projects (short-term, goal-bound), Areas (ongoing responsibilities), Resources (reference topics), and Archives (inactive items).",
+      "wiki_article": "radar/techniques/PARA.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Tiago Forte's fortelabs.com article. No personal implementation. Methodology is mature and widely adopted in PKM communities. Inner position reflects low friction to trial — the four-folder structure applies to any existing tool — and strong conceptual fit for managing technical and personal projects."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "LLM TDD Loop",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A technique for AI-assisted code generation where a shell script feeds a test file to a language model, runs the test suite, and iterates by sending failure output back to the model until all tests pass or a maximum attempt count is reached.",
+      "wiki_article": "radar/techniques/LLMTDDLoop.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via David Winterbottom's article on codeinthehole.com. No personal implementation. Technique is explicitly experimental (proof-of-concept). Center position reflects a feasible but not immediately actionable trial: the llm CLI toolchain is accessible, but narrow scope (works best for pure functions with clean test boundaries) and open questions about code quality beyond test compliance hold it from inner."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Model Context Protocol (MCP)",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An open-source protocol by Anthropic that standardises how external applications provide context to LLMs via a client-server architecture, exposing tools, resources, and prompt templates through a uniform interface.",
+      "wiki_article": "radar/platforms/ModelContextProtocol.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via devshorts.in article. No personal implementation. Rapidly growing ecosystem with native Claude Desktop support and a broad catalogue of pre-built servers. Inner position reflects very low friction to trial (one JSON config edit) and strong applicability to any LLM-plus-tools workflow. Remaining gate is a completed integration in an active project."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Cloudflare Pages",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A static site hosting platform offering CDN delivery, unlimited bandwidth, automatic DDoS protection, SSL termination, and CI/CD build integration from GitHub or GitLab repositories.",
+      "wiki_article": "radar/platforms/CloudflarePages.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via tanis.codes Hugo deployment guide. No personal deployment. Platform is mature with a generous free tier (unlimited bandwidth, 500 build minutes, 100 custom domains). Inner position reflects a clear, low-friction path to trial — requires only a GitHub repo and a Cloudflare account — and broad applicability to personal projects and documentation sites."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "AutoGenLib",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A Python library that intercepts import statements for non-existent modules and dynamically generates the requested code via the OpenAI API at runtime, using surrounding code context to infer the required interface.",
+      "wiki_article": "radar/tools/AutoGenLib.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "First studied via the GitHub repository. No personal use. Creative proof-of-concept exploring the boundary between Python's import system and generative AI. Outer position reflects multiple constraints limiting near-term applicability: non-deterministic by design (no caching), runtime OpenAI API dependency, arbitrary code execution at import time without sandboxing, and Python 3.12+ requirement."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "wrkflw",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A Rust CLI tool for validating and executing GitHub Actions workflows locally, with support for Docker/Podman runtimes, expression evaluation, matrix builds, composite actions, and secrets management.",
+      "wiki_article": "radar/tools/Wrkflw.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via the GitHub repository. No personal use. Solves a real problem (local CI/CD testing before push) with a broad feature set. Center position reflects that a trial is feasible but held by the availability of the more proven act (nektos/act) alternative and the Docker prerequisite for most workflow execution."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "TDD Guard",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Claude Code plugin that enforces Test-Driven Development discipline by blocking implementation without a prior failing test and preventing AI-generated code from exceeding current test scope.",
+      "wiki_article": "radar/tools/TDDGuard.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via the GitHub repository (2.1k stars, v1.6.8, May 2026). No personal use. Active, well-maintained project directly applicable to Claude Code-driven workflows. Inner position reflects minimal installation friction, support for relevant test frameworks (pytest, Go), and a clearly observable problem (AI code drift from TDD discipline). Remaining gate is first use on an active Claude Code project."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "CLI Printing Press",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Go-based generator that produces production-ready Cobra CLIs and MCP servers from API specifications, with local SQLite caching, FTS5 full-text search, and agent-native output patterns (auto-JSON piping, typed exit codes, --compact mode).",
+      "wiki_article": "radar/tools/CLIPrintingPress.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via the GitHub repository (2.2K stars, 61 releases, v4.9.0, May 2026). No personal use. Mature, actively maintained project that already requires Claude Code, which is in active use in this stack. Generates both a CLI and an MCP server from a single API spec — directly applicable to any project wrapping a REST API, and ties to the MCP Assess blip. Inner position reflects minimal installation friction (go install + Claude Code already present), three production reference CLIs as proof-of-concept, and a clear, immediate trial path via any existing OpenAPI spec. Remaining gate is first completed CLI generation from a real spec."
+        }
+      ]
+    },
+    {
+      "name": "Varlock",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "A security-focused environment variable management system using declarative .env.schema files as a single source of truth, enabling AI agents to access configuration context without exposing secret values.",
+      "wiki_article": "radar/tools/Varlock.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Production use confirmed across active projects. Schema-first approach solves AI-safe configuration — agents see structure without secrets. Inner Trial reflects established production use, drop-in dotenv compatibility, and strong fit with AI-assisted development workflows. Remaining gate before Adopt is broader team adoption and validation across multiple project types."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Infisical",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An open-source platform for centralised management of secrets, certificates, and privileged access; self-hostable alternative to HashiCorp Vault with dynamic secrets, rotation, Kubernetes operator, and audit logging.",
+      "wiki_article": "radar/tools/Infisical.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository. No direct Infisical use; AWS Secrets Manager and Vault used previously. Mature project (22k+ commits, 513 releases), self-hostable, MIT licensed. Inner position reflects familiar problem space and clear trial path via self-hosted Docker deployment. Remaining gate is a completed deployment or secrets migration on an active project."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Floci",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An open-source AWS emulator built with Quarkus Native; wire-compatible with LocalStack (same port, credentials), 138x faster startup, MIT licensed with no auth token or feature gating.",
+      "wiki_article": "radar/tools/Floci.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via floci.io. LocalStack previously used. LocalStack auth-token requirement (March 2026) makes Floci the natural free replacement. Inner position reflects near-zero migration cost (wire-compatible, same port and credentials), MIT licence, and direct applicability to existing AWS local development setups. Remaining gate is a completed substitution on an active project."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "Statewright",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A tool that constrains AI agent behaviour through JSON-defined state machines, controlling which tools an agent can access at each workflow phase to eliminate read-loops, premature edits, and out-of-order deploys.",
+      "wiki_article": "radar/tools/Statewright.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository. No personal use. Addresses a directly observable problem in Claude Code workflows — agent tool overload leading to inefficient loops. Integrates via Claude Code hooks/MCP. Inner position reflects low installation friction, free tier for trial, and strong applicability to any multi-phase Claude Code project. Remaining gate is a first workflow definition on an active project."
+        }
+      ]
+    }
+  ,
+    {
+      "name": "fnox",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A CLI tool for managing secrets via git-encrypted storage (age, AWS KMS, GCP KMS) or runtime fetching from cloud providers (AWS Secrets Manager, Azure Key Vault, 1Password, Bitwarden, Infisical), with TOML config and profile support.",
+      "wiki_article": "radar/tools/Fnox.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via fnox.jdx.dev. No personal use. Git-encryption approach (age/KMS) is a distinct pattern from Varlock (schema-first env config) and Infisical (centralised platform). Center position reflects a feasible trial held at lower urgency by two already-assessed tools in the same secrets space — Infisical at inner and Varlock in Trial. Remaining gate is a concrete gap that neither fills in an active project."
+        }
+      ]
+    },
+    {
+      "name": "Lattice",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A composable skill system for AI coding assistants using a three-tier architecture: Atoms (single-principle guardrails), Molecules (multi-step workflows), and Refiners (guided interviews for project-specific context). Installs as a Claude Code plugin.",
+      "wiki_article": "radar/tools/Lattice.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository. No personal use. Composable Atoms → Molecules → Refiners design is directly applicable to the active Claude Code workflow. Inner position reflects low installation friction (Claude Code plugin marketplace), a clear trial path, and strong complementarity with TDD Guard and Statewright already on the radar. Remaining gate is a completed workflow run on an active project."
+        }
+      ]
+    },
+    {
+      "name": "MiniStack",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A free, open-source AWS emulator using real infrastructure components — actual Postgres/MySQL containers for RDS, real Redis for ElastiCache, real Docker for ECS. MIT licensed; 60+ AWS services; 2,400+ SDK tests passing. LocalStack alternative focused on production-fidelity over startup speed.",
+      "wiki_article": "radar/tools/MiniStack.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via ministack.org. No personal use. Real-infrastructure approach is distinct from Floci (Quarkus native, 24ms startup); both are free LocalStack alternatives. Center position reflects Floci is the higher-priority trial candidate for CI/CD use cases; MiniStack is relevant when production-fidelity integration tests (real Postgres, real Redis) are the priority. Remaining gate is a project where real container infrastructure fidelity is required."
+        }
+      ]
+    },
+    {
+      "name": "lat.md",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A CLI and workflow system for building markdown knowledge graphs of codebases. Addresses AGENTS.md scaling problems: interconnected markdown files in a lat.md/ directory, bidirectional links between concepts and source code, lat check for drift detection, lat search for semantic navigation. MIT licensed; 1,505 stars; v0.11.0.",
+      "wiki_article": "radar/tools/LatMd.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository. No personal use. Directly applicable to any Claude Code project: resolves observable agent hallucination from flat AGENTS.md at scale. Inner position reflects minimal friction (npm install, lat init), MCP server integration pairing with the MCP Platforms blip, and direct complementarity with Statewright and Lattice on the radar. Remaining gate is a first lat init on an active Claude Code project."
+        }
+      ]
+    },
+    {
+      "name": "Agent Governance Toolkit",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A Microsoft open-source framework for runtime governance of AI agents. Deterministic policy enforcement at the application layer — every tool call and resource access evaluated against policy rules before execution. Covers all 10 OWASP Agentic risks. Python, TypeScript, .NET, Rust, Go SDKs. 1,576 stars; v3.5.0 public preview.",
+      "wiki_article": "radar/tools/AgentGovernanceToolkit.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via GitHub repository. No personal use. Addresses real agentic safety risk with 0.00% violation rate vs 26.67% for prompt-based safety. Center position reflects public preview status and enterprise orientation — limited applicability to personal projects without production AI agent deployments. Remaining gate is a personal agent project requiring runtime policy enforcement."
+        }
+      ]
+    },
+    {
+      "name": "LLM-Maintained Wiki",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An architecture pattern for persistent, LLM-curated knowledge bases. Three layers: immutable raw sources, LLM-maintained wiki (entity pages, topic summaries, cross-references), and human-maintained schema/config. Core operations: ingest (update 10-15 wiki pages per source), query (answer against wiki, file discoveries back), lint (health checks for contradictions, orphans, stale claims). Proposed by Andrej Karpathy.",
+      "wiki_article": "radar/techniques/LLMMaintainedWiki.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Karpathy's GitHub gist. No direct personal implementation. Inner position reflects hands-on exposure through the Personal Wiki Skill (an active implementation of this pattern in this repo), low friction to trial for any knowledge-intensive project, and direct applicability to replacing RAG pipelines where compilation latency is acceptable. Remaining gate is a standalone implementation against a personal or project document corpus."
+        }
+      ]
+    },
+    {
+      "name": "Personal Wiki Skill",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Claude slash-command skill that transforms personal data sources (journals, notes, messages, exports) into a structured personal knowledge base. Commands: /wiki ingest, /wiki absorb, /wiki query, /wiki cleanup, /wiki breakdown. Writing standard: Wikipedia tone, theme-driven structure, direct quotes for emotional weight. Written by Farza (@farzaa).",
+      "wiki_article": "radar/techniques/PersonalWikiSkill.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Active use confirmed in this repository as of 2026-05-19; this radar wiki is maintained using this skill. Methodology is working: articles produced, radar blips assessed, knowledge accumulates across sessions. Inner position reflects active hands-on use. Remaining gate before Trial is validation across a non-radar data corpus (personal notes, project journals) to confirm the technique generalises."
+        }
+      ]
+    },
+    {
+      "name": "Zettelkasten in Obsidian",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A PKM methodology (originated by Niklas Luhmann) implemented in Obsidian. Three note types: fleeting (raw captures), literature (source summaries), permanent (atomic ideas with bidirectional links). Minimal folders, sparse tags, Maps of Content only when needed. Optimised for accumulating interconnected concepts across domains over time.",
+      "wiki_article": "radar/techniques/ZettelkastenObsidian.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via Desktop Commander blog post. No personal use. Center position reflects a clear trial path (three note types, Obsidian, minimal folders) held at lower urgency than PARA Method — PARA is the higher-priority PKM trial candidate. Remaining gate is a concrete knowledge-accumulation goal that PARA does not address and Zettelkasten does."
+        }
+      ]
+    },
+    {
+      "name": "Structured-Prompt-Driven Development",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A methodology treating prompts as version-controlled artifacts alongside code. Core tool: the REASONS canvas (Requirements, Entities, Approach, Structure, Operations, Norms, Safeguards). Workflow: intent-before-code, six steps from requirements through testing. Bidirectional sync: prompt is source of truth for intent; code and prompt stay aligned. Published on martinfowler.com.",
+      "wiki_article": "radar/techniques/StructuredPromptDrivenDevelopment.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via martinfowler.com. No personal use. Inner position reflects direct applicability to any active Claude Code project — no tooling required, only the discipline of using the REASONS canvas and committing prompts alongside code. Martin Fowler's platform adds practitioner credibility. Remaining gate is a project where prompts are versioned and the REASONS canvas is used throughout."
+        }
+      ]
+    },
+    {
+      "name": "MCP Server Design Patterns",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Practical design patterns for building effective MCP servers: limit tool surface to 5-10 core verbs, use consistent naming prefixes for chaining, include breadcrumb hints in every response, use persistent anchors not line offsets, collapse related tools into mode-based tools, return structured discovery data not prose. From taoofmac.com.",
+      "wiki_article": "radar/techniques/MCPServerDesignPatterns.md",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via taoofmac.com. No personal MCP server development. Center position reflects concrete and actionable patterns contingent on trialing MCP first (Platforms/Assess/inner) — applying these patterns requires building an MCP server. Remaining gate is a first personal MCP server project."
+        }
+      ]
+    },
+    {
+      "name": "Service-Level Objectives",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "A technique for defining reliability targets by translating observed failure modes into quantifiable thresholds on Service-Level Indicators (SLIs), coupled with an error budget that governs development velocity versus stability trade-offs.",
+      "wiki_article": "radar/techniques/ServiceLevelObjectives.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "First studied via The New Stack article on translating failures into SLOs. Mature SRE practice introduced at Google (SRE Book, 2016) and standard in any production service with measurable user traffic by 2023. Inner Adopt reflects no novel tooling requirement and direct applicability to any monitored service stack."
+        }
+      ]
+    },
+    {
+      "name": "OpenTelemetry Git Performance",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "position": "center",
+      "status": "active",
+      "description": "A technique for instrumenting Git operations with OpenTelemetry traces via the GIT_TRACE2 event log, enabling SLO-backed monitoring of clone, fetch, and push latencies on self-hosted or large-monorepo Git infrastructure.",
+      "wiki_article": "radar/techniques/OpenTelemetryGitPerformance.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "center",
+          "rationale": "First studied via GitHub Engineering Blog (2023-10-16). OpenTelemetry standard is mature; applying it to developer tooling (Git) is an emerging extension. Center position reflects applicability contingent on self-hosted Git infrastructure or large monorepos — irrelevant for small repos on hosted platforms."
+        }
+      ]
+    },
+    {
+      "name": "REST API Design Best Practices",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "Established design principles for HTTP/REST APIs: plural nouns for collections, correct HTTP method semantics, structured JSON error bodies, URL versioning, Bearer token auth, and cursor-based pagination. Documented as actionable dos and don'ts.",
+      "wiki_article": "radar/techniques/RESTAPIDesign.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "First studied via stickfigure/blog GitHub Wiki. Principles are widely established consensus in API design. Inner Adopt reflects zero evaluation overhead — patterns should be applied by default in any new API project; deviation requires explicit justification."
+        }
+      ]
+    },
+    {
+      "name": "Twelve-Factor App",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "A 12-principle methodology for building portable, cloud-native SaaS applications covering codebase, config (env vars), stateless processes, backing services, disposability, and log streams. Foundational design checklist for any cloud-hosted service; violations of factors 3, 6, and 11 are the most common source of environment-specific bugs.",
+      "wiki_article": "radar/techniques/TwelveFactorApp.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "Published by Heroku engineers (2011); studied via DEV Community summary (2023-12-31). Foundational methodology applicable to any new cloud-hosted application. Inner Adopt reflects that applications should be evaluated against the twelve factors from day one, not retrofitted. Connects to Varlock (factor 3), Floci (factor 10), and OpenTelemetry Collector (factor 11) already on the radar."
+        }
+      ]
+    },
+    {
+      "name": "Cloudflare Email Routing",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "Free inbound email forwarding from a custom domain to any existing inbox via Cloudflare DNS, with no email server required. Supports specific address rules, catch-all forwarding, and multiple destinations. Inbound only — outbound requires a separate transactional provider.",
+      "wiki_article": "radar/platforms/CloudflareEmailRouting.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "First studied via Cloudflare developer documentation (2023-12-26). Free, zero-maintenance solution to a universal custom domain requirement. Inner Adopt reflects immediate, cost-free adoption for any project with a Cloudflare-managed domain — no evaluation needed."
+        }
+      ]
+    },
+    {
+      "name": "Terraform Testing",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "A layered IaC testing approach: input validation blocks, lifecycle preconditions/postconditions, native terraform test (1.6+) for unit tests, Terratest for integration tests, and OPA/Sentinel for policy-as-code CI enforcement. Applies TDD discipline to infrastructure code.",
+      "wiki_article": "radar/techniques/TerraformTesting.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "First studied via Mattias Åslund's blog (2023-12-26). Native terraform test (1.6, late 2023) removed the primary barrier to entry. Inner Trial reflects a clear low-friction path for any team on Terraform 1.6+ and direct applicability to any infrastructure codebase lacking automated validation. Remaining gate is at least one module covered by terraform test running in CI."
+        }
+      ]
+    },
+    {
+      "name": "Engineering Progression Framework",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A structured career ladder with explicit competency descriptors per engineering level across mastery, impact, communication, leadership, and conduct axes. The Monzo v3.0 framework is a publicly available reference model for calibrating or bootstrapping a team's own framework.",
+      "wiki_article": "radar/techniques/EngineeringProgressionFramework.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Monzo public PDF (2023-12-23). Using an explicit written progression framework is well-established practice. Inner position reflects immediate applicability to any team lacking written criteria — adopting a public framework is faster than building from scratch. Complements the Senior Engineer Competency Handbook blip."
+        }
+      ]
+    },
+    {
+      "name": "Syncthing",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "An open-source, decentralised file sync tool using direct TLS-encrypted peer-to-peer connections with no central server. Handles live bidirectional replication between devices; pairs with rclone for a complete self-hosted backup stack (Syncthing for LAN sync, rclone for offsite archival).",
+      "wiki_article": "radar/tools/Syncthing.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository (2023-12-23). Mature FOSS project (10+ years). Inner Trial reflects straightforward installation, zero cost, and direct applicability to any self-hosted setup needing live file replication. Pairs naturally with the Personal Data Backup Pipeline blip. Remaining gate is a completed sync configuration across two active devices."
+        }
+      ]
+    },
+    {
+      "name": "Custom Domain Routing for SaaS",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A pattern for enabling SaaS customers to serve the application under their own domain via CNAME delegation, automated per-domain TLS via ACME (Let's Encrypt), and reverse proxy tenant resolution using a domain-to-tenant lookup table.",
+      "wiki_article": "radar/techniques/CustomDomainRouting.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via DEV Community article (2023-12-12). Pattern is well-established (Vercel, Netlify, Render all implement it) but non-trivial to build. Inner position reflects strong applicability to any SaaS targeting business/enterprise and a clear implementation path via Caddy or cert-manager. Remaining gate is implementation on a product with at least one enterprise customer requiring a custom domain."
+        }
+      ]
+    },
+    {
+      "name": "Marker",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A high-accuracy PDF-to-Markdown converter using layout detection ML models to preserve document structure (headings, tables, code blocks, equations) for LLM ingestion pipelines, RAG workflows, and knowledge base absorption.",
+      "wiki_article": "radar/tools/Marker.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository (2023-12-01). Inner position reflects direct applicability to PDF ingestion in LLM/RAG/wiki workflows — a common bottleneck where raw extraction quality significantly affects downstream output. Open-source Python package. Remaining gate is use on a real batch of PDFs with quality evaluation."
+        }
+      ]
+    },
+    {
+      "name": "Personal Data Backup Pipeline",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An automated 3-2-1 backup strategy for self-hosted data using rclone to sync to local NAS and encrypted cloud destinations, with nightly cron jobs, delta sync, client-side encryption via rclone crypt, and integrity verification.",
+      "wiki_article": "radar/techniques/PersonalBackupPipeline.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Justin Paulin's blog (2023-11-27). rclone is mature and widely used. Inner position reflects immediate applicability to any self-hosted setup and low barrier to trial (single binary, working job in under an hour). Remaining gate is a completed automated pipeline with verified restores."
+        }
+      ]
+    },
+    {
+      "name": "Self-Hosted Application Security Review",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A checklist-driven technique for evaluating self-hosted web application security, covering five recurring vulnerability classes: SSRF, path traversal, insecure deserialization, privilege escalation via integrations, and unauthenticated internal endpoints. Derived from GitHub Security Lab's Home Assistant review.",
+      "wiki_article": "radar/techniques/SelfHostedSecurityReview.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub Blog (2023-12-01). Home Assistant review provides a concrete public case study of vulnerability classes recurring across self-hosted applications. Inner position reflects direct applicability to any internet-exposed self-hosted service, complementing DockerSecuritySelfHosting already on the radar."
+        }
+      ]
+    },
+    {
+      "name": "Three-Pass Paper Reading",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "S. Keshav's structured method for reading academic and technical papers efficiently via three decision gates: a 5-10 minute survey pass, a 1-hour comprehension pass, and a deep reconstruction pass reserved for papers directly influencing one's own work.",
+      "wiki_article": "radar/techniques/ThreePassPaperReading.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "First studied via Keshav's SIGCOMM paper. Widely cited method with zero tooling cost. Inner Adopt reflects that any practitioner reading technical literature regularly should apply this as a default — compounding signal extraction over a career."
+        }
+      ]
+    },
+    {
+      "name": "Twenty Years of SRE Lessons Learned",
+      "quadrant": "Techniques",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "Google SRE's distilled practitioner lessons across two decades: toil caps at 50%, error budgets as a shared velocity/reliability constraint, gradual rollouts, blameless postmortems, on-call load as a retention metric, and automation over runbooks.",
+      "wiki_article": "radar/techniques/TwentyYearsSRE.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "Published by Google SRE. Lessons are validated by two decades of production operations and the broader SRE community since the SRE Book (2016). Inner Adopt reflects these as baseline practices for any production engineering team, not optional improvements. Directly complements the Service-Level Objectives blip."
+        }
+      ]
+    },
+    {
+      "name": "AWS Well-Architected SaaS Lens",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "An AWS framework extension for multi-tenant SaaS architecture covering three tenant isolation models (silo/pool/bridge), tiering strategies, onboarding automation requirements, and per-tenant cost attribution patterns.",
+      "wiki_article": "radar/techniques/AWSSaaSLens.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via AWS documentation (2023-11-29). Authoritative structured checklist for multi-tenant SaaS on AWS. Inner position reflects direct applicability to any SaaS architecture decision — isolation model and tiering framework are decisions every multi-tenant product must make explicitly. No tooling required."
+        }
+      ]
+    },
+    {
+      "name": "Exploring Generative AI (Fowler Memos)",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A running practitioner memo series on martinfowler.com documenting grounded observations on LLM integration into software development: prompt engineering patterns, failure modes, context constraints, RAG trade-offs, and testing LLM-generated code.",
+      "wiki_article": "radar/techniques/ExploringGenerativeAI.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via martinfowler.com memo #8 (2023-11-30). High signal quality from a credible platform; conservative practitioner perspective that notes failures as carefully as successes. Inner position reflects direct relevance to any LLM-integrated workflow and complementarity with AI Conversation Types and Structured-Prompt-Driven Development already on the radar."
+        }
+      ]
+    },
+    {
+      "name": "Senior Engineer Competency Handbook",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A structured, domain-mapped approach to senior engineering development covering technical skills, communication, execution, leadership, and career navigation — with curated resources per domain. The methodology treats senior engineering as a learnable, definable competency set.",
+      "wiki_article": "radar/techniques/SeniorEngineerHandbook.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via jordan-cutler/path-to-senior-engineer-handbook (2023-11-27). Zero setup cost; directly applicable to any engineer targeting a senior role or leading junior development. Inner position reflects immediate applicability and connection to existing radar blips (RFD, ADR) that map to specific competency domains."
+        }
+      ]
+    },
+    {
+      "name": "AI Conversation Types",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Nielsen Norman Group taxonomy of six generative AI interaction patterns — Retrieval, Creation, Summarisation, Ideation, Classification, Transformation — each with distinct prompt engineering requirements, failure modes, and automation suitability. Used as a design tool before building LLM-powered features.",
+      "wiki_article": "radar/techniques/AIConversationTypes.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via Nielsen Norman Group article (2023-11-25). Immediately applicable as a design tool for any LLM feature — no tooling required. Inner position reflects direct relevance to any Claude/LLM project and strong complementarity with Structured-Prompt-Driven Development already on the radar."
+        }
+      ]
+    },
+    {
+      "name": "Appsmith",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "An open-source low-code platform for building internal tools, admin panels, and dashboards by connecting to databases, REST APIs, and GraphQL endpoints through a drag-and-drop UI builder with full JavaScript extensibility.",
+      "wiki_article": "radar/tools/Appsmith.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via GitHub repository (2023-11-21). Mature project (20k+ stars). Center position reflects a clear trial path for recurring internal tooling needs, held at center by self-hosted MongoDB maintenance overhead. Remaining gate is a completed internal tool replacing an existing spreadsheet or ad-hoc script."
+        }
+      ]
+    },
+    {
+      "name": "api-spec-quickstart",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A scaffolding tool that generates a valid, structured OpenAPI 3.0 spec with placeholder paths, reusable components, standard error envelopes, and security schemes — eliminating the blank-page problem at the start of API-first development.",
+      "wiki_article": "radar/tools/APISpecQuickstart.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository (2023-11-17). Inner position reflects direct applicability to any new API project and strong complementarity with CLI Printing Press and Bruno already on the radar — the three tools form a coherent API-first chain. Remaining gate is use on at least one new API project as the spec authoring starting point."
+        }
+      ]
+    },
+    {
+      "name": "OpenTelemetry Collector",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "A vendor-agnostic telemetry pipeline (CNCF graduated) that decouples instrumented services from observability backends via a receivers-processors-exporters pipeline model. Supports traces, metrics, and logs; deployable as a sidecar agent or central gateway.",
+      "wiki_article": "radar/tools/OpenTelemetryCollector.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "First studied via Nicolas Frankel's DEV Community article (2023-11-16). CNCF graduated project; standard OTel deployment pattern. Inner Trial reflects single-container Docker Compose deployment path, direct applicability to any OTel-instrumented service, and strong backend flexibility. Pairs with OpenTelemetry Git Performance blip. Remaining gate is a completed Collector deployment routing telemetry from an active service."
+        }
+      ]
+    },
+    {
+      "name": "Bruno",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "An open-source, offline-first API client that stores collections as plain .bru text files in Git repositories, enabling version-controlled API definitions and CI-executable request suites. Lightweight alternative to Postman and Insomnia.",
+      "wiki_article": "radar/tools/Bruno.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "First studied via GitHub repository (2023-11-10). Gained traction as Postman alternative following Postman free-tier restrictions. Git-native storage model is a concrete improvement over cloud-synced collections. Inner Trial reflects immediate applicability, frictionless Postman migration path, and CLI runner enabling CI integration. Remaining gate is adoption as primary API client on an active project."
+        }
+      ]
+    },
+    {
+      "name": "k3s on Oracle Cloud Free Tier",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "position": "center",
+      "status": "active",
+      "description": "A technique for running a zero-cost production-grade Kubernetes cluster by combining Oracle Cloud's Always Free tier (4 ARM cores, 24 GB RAM, no expiry) with k3s, a CNCF-certified lightweight Kubernetes distribution, provisioned via a public Terraform module.",
+      "wiki_article": "radar/techniques/K3sOracleCloud.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "center",
+          "rationale": "First studied via Lorenzo Garuti's GitHub Pages article (2023-11-04). Oracle Cloud Always Free tier is more generous than AWS/GCP equivalents; k3s passes full Kubernetes conformance. Center Trial reflects a clear, documented trial path held by ARM64 architecture constraint (some images lack ARM builds) and Oracle Cloud account requirement. Remaining gate is a completed deployment running at least one personal workload."
+        }
+      ]
+    },
+    {
+      "name": "serverless-offline",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A Serverless Framework plugin that emulates AWS Lambda and API Gateway locally, enabling rapid function iteration without AWS deployments. Handles HTTP event routing and handler invocation; complements infrastructure emulators like Floci for full local AWS development.",
+      "wiki_article": "radar/tools/ServerlessOffline.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via GitHub repository. No personal use. Mature plugin (5k+ stars) but scoped to Serverless Framework projects. Center position reflects a straightforward trial for any Serverless Framework project, held at lower urgency than Floci by framework dependency. Remaining gate is a Serverless Framework project where local Lambda iteration speed is a constraint."
+        }
+      ]
+    },
+    {
+      "name": "Faster Lambda Development",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A set of patterns for reducing Lambda iteration cycle time: local invocation via SAM CLI or serverless-offline, thin handlers with extracted business logic, layered testing (unit → local integration → staging), environment variable injection, and structured logging with Lambda Powertools.",
+      "wiki_article": "radar/techniques/FasterLambdaDevelopment.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First studied via DEV Community article (2023-11-04). Strategies are well-established in the serverless community and require no new tooling. Inner position reflects immediate applicability to any active Lambda project; thin handler refactoring is the highest-friction step but is a one-time restructuring. Directly enables the Lambda Unit Testing blip."
+        }
+      ]
+    },
+    {
+      "name": "Packer Proxmox Templates",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Immutable infrastructure for home labs: HashiCorp Packer builds reproducible Proxmox VM templates from version-controlled HCL configurations, preseed files, and provisioning scripts. Templates are cloned with cloud-init for per-instance configuration at first boot.",
+      "wiki_article": "radar/techniques/PackerProxmoxTemplates.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "First studied via Aaron Berry's Medium article (2023-11-04). Packer is mature; the Proxmox builder extends it to home lab hardware. Center position reflects clear applicability to any Proxmox home lab held by non-trivial setup investment (preseed files, cloud-init config). Remaining gate is a completed Packer build producing at least one reusable template."
+        }
+      ]
+    },
+    {
+      "name": "C4 Model and Structurizr",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "A documentation-as-code technique using the C4 Model's four-level abstraction hierarchy (Context, Containers, Components, Code) rendered from a plain-text DSL via Structurizr, enabling version-controlled architecture diagrams stored alongside the systems they describe.",
+      "wiki_article": "radar/techniques/C4ModelStructurizr.md",
+      "history": [
+        {
+          "date": "2026-05-21",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "First studied via Victor Dorneanu's DEV Community article (2023-11-03). C4 Model is mature (Thoughtworks Adopt, 2021). Structurizr Lite is self-hostable and free. Inner Trial reflects a very low barrier to trial (Docker Compose plus one DSL file), direct applicability to any cloud service documentation need, and strong complementarity with ADR already in this stack."
+        }
+      ]
+    },
+    {
+      "name": "Multi-Armed Bandit Testing",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "An experimentation technique that continuously optimises toward the best-performing variant using an explore/exploit trade-off, eliminating the fixed equal-traffic split of traditional A/B testing.",
+      "wiki_article": "radar/techniques/MultiArmedBandit.md",
+      "history": [
+        {
+          "date": "2026-05-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Studied via Steve Hanov's article. Personal use confirmed in a side project. Technique is well-established in data science and growth engineering communities. Center position reflects limited-scope hands-on experience and applicability contingent on having measurable conversion events; no production deployment to date."
+        }
+      ]
+    }
+  ]
+}
