@@ -19,12 +19,19 @@ Cursor file: `radar/_bookmark_cursor.json` in this directory.
 
 1. Read cursor from `radar/_bookmark_cursor.json`.
 2. Fetch next batch using `python3 helper/fetch_bookmarks.py [batch_size]` from the repo root. Do not regenerate inline Python — the script is the canonical fetch tool.
-3. For each item present: index number, timestamp, title, URL, tags, and a radar assessment (proposed quadrant + ring with one-line rationale). Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
-4. Ask the user which items to approve by number (e.g. `1 3`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
+3. For each item present: timestamp, title, URL, tags, and a radar assessment (proposed quadrant + ring with one-line rationale). Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
+
+   **Presentation format:** Group into two sections:
+   - **Skip** — items with no radar applicability
+   - **Consider** — items worth assessing
+
+   Both sections use the original fetch position number (e.g. 1, 2, 6, 8). Format each item as `- **N.** Title — rationale` (unordered list with bold inline number). Never use markdown ordered list syntax — renderers auto-renumber non-sequential lists, hiding the actual fetch position.
+
+4. Ask the user which items to approve by number (e.g. `2 8`) or elaborate (e.g. `elaborate 5`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
 5. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update cursor silently (no user approval required for cursor writes).
 6. After absorbing, immediately fetch and present the next batch. Repeat until the user replies `stop` or no more items remain.
 
-Default batch size is 5. The user may request a different size for the session.
+Default batch size is 10. The user may request a different size for the session.
 
 Never present items whose `time` is at or before `last_presented_time`, even if asked to go back.
 
@@ -61,6 +68,20 @@ Each radar article must include:
 
 Always read `_blips.json` before writing — never overwrite other blips.
 
+All `_blips.json` operations must use helper scripts in `helper/`. Never use inline `python3 -c` or heredoc scripts — not even as a one-time workaround. If the required script does not exist, create it first, then call it.
+
+**Check for duplicate** (before creating any article):
+```
+python3 helper/check_blip.py <name>
+```
+Exits 0 (prints match) if found — confirm coverage is complete and skip creation. Exits 1 if not found — safe to proceed.
+
+**Add a new blip** (after creating the article):
+```
+python3 helper/add_blip.py '<json-string>'
+```
+Pass the blip JSON as an inline string — no temp files. It reads `_blips.json`, appends the new blip, and writes back. Also accepts a file path if the JSON is too long for a single argument. If a `/tmp` file was created during a session for any reason, delete it before the session ends.
+
 ```json
 {
   "blips": [
@@ -95,6 +116,15 @@ Always read `_blips.json` before writing — never overwrite other blips.
 ### Blip retirement
 
 When a blip has been in Adopt long enough that it is table-stakes (universally assumed, no longer a deliberate choice), retire it: set `status: retired`, append `{ "date": "...", "ring": "retired", "rationale": "..." }` to history. Always confirm with the user before retiring.
+
+### Ring cascade on promotion
+
+After promoting a blip's ring, review the similar blips cluster for implied changes:
+- **Predecessor tool** the promoted blip supersedes → consider moving to Hold.
+- **Successor platform** the blip is migrating toward → note reinforced trajectory; no ring change yet.
+- **Parallel alternatives** at a different layer → unaffected unless they served the exact same need.
+
+Always confirm with the user before moving any related blip. Use `helper/update_blip.py` to apply ring changes to existing blips.
 
 ### `_radar.md`
 

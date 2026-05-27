@@ -2,9 +2,9 @@
 title: C4 Model and Structurizr
 type: technique
 created: 2026-05-21
-last_updated: 2026-05-21
+last_updated: 2026-05-26
 related: ["[[radar/techniques/ArchitecturalDecisionRecords]]", "[[radar/techniques/RequestForDiscussion]]"]
-sources: ["https://dev.to/dorneanu/documentation-as-code-for-cloud-c4-model-structurizr-1ipe"]
+sources: ["https://dev.to/dorneanu/documentation-as-code-for-cloud-c4-model-structurizr-1ipe", "https://itnext.io/software-architecture-diagrams-with-c4-model-898adcb534c2"]
 radar_quadrant: Techniques
 radar_ring: Trial
 radar_position: inner

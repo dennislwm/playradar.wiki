@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "Edit(radar/_bookmark_cursor.json)"
+      "Edit(radar/**)",
+      "Edit(helper/**)",
+      "Write(helper/**)",
+      "Bash(python3 helper/fetch_bookmarks.py *)",
+      "Bash(python3 helper/radar_diagram.py)",
+      "Bash(python3 helper/*)"
     ]
   }
 }

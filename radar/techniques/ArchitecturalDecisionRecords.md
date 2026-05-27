@@ -44,6 +44,16 @@ The adr.github.io site names several failure modes: shallow justification with n
 
 RFDs ([[radar/techniques/RequestForDiscussion]]) are broader in scope — any topic, not only architecture — and heavier in process (bot enforcement, numbered branches, six states). ADRs are lighter and architecture-specific. ADRs suit teams wanting decision traceability without adopting a full discussion process. See [[ADR]] for the operational format used in this repository.
 
+## Template Reference
+
+The [joelparkerhenderson/architecture-decision-record](https://github.com/joelparkerhenderson/architecture-decision-record) repository (10,000+ stars) collects example ADRs across multiple formats:
+
+- **MADR** (Markdown Architectural Decision Records): lightweight, structured, git-friendly.
+- **Y-statements**: "In the context of X, facing Y, we decided Z, to achieve Q, accepting D."
+- **RFC-style**: heavier, suitable for large teams with formal review processes.
+
+Each format includes real examples and a comparison of trade-offs. Use this as the canonical starting point when choosing a template or onboarding a team to ADR practice.
+
 ## Radar Assessment
 
 Architectural Decision Records sit in the **Trial** ring of the **Techniques** quadrant, at inner position. Production use with a real team is confirmed as of 2026-05-16; an operational format is in place in this repository (see [[ADR]]). Thoughtworks places ADR in Adopt industry-wide, indicating the technique is mature and widely validated. The inner Trial position reflects strong personal confidence and an established practice. The remaining gap before Adopt is a deliberate review of whether the technique warrants unconditional recommendation in all team contexts.
