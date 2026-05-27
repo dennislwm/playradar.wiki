@@ -6,7 +6,7 @@ last_updated: 2026-05-19
 related: ["[[Playradar]]", "[[radar/tools/Varlock]]", "[[radar/tools/Infisical]]"]
 sources: ["https://fnox.jdx.dev/"]
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: Hold
 radar_position: center
 ---
 
@@ -38,4 +38,4 @@ Varlock (Trial/inner) focuses on schema-first env configuration for AI-safe cont
 
 ## Radar Assessment
 
-fnox sits in the **Assess** ring of the **Tools** quadrant, at center position. First studied via fnox.jdx.dev on 2026-05-19; no personal use. The git-encryption approach (age/KMS) is a distinct pattern from both Varlock (schema-first env config) and Infisical (centralised platform), warranting its own blip. Center position reflects that a trial is feasible but lower urgency given two already-assessed tools in the same secrets space — Infisical at inner and Varlock in Trial. The remaining gate is a concrete gap that neither Varlock nor Infisical fills in an active project.
+fnox is moved to **Hold**. Its two value propositions — git-encrypted secrets (age/KMS) and runtime cloud provider fetching (AWS Secrets Manager, Azure Key Vault) — both require infrastructure not in active use. AWS/GCP KMS are not part of the current stack, making the encryption backends irrelevant. The cloud provider fetching overlaps with [[Infisical]]'s roadmap. The shell env loading use case is covered by [[lpassrc]] (Trial/inner). No concrete gap remains that fnox would fill; do not start new work with it.

@@ -2,11 +2,11 @@
 title: Cloudflare Tunnel
 type: platform
 created: 2026-05-26
-last_updated: 2026-05-26
+last_updated: 2026-05-27
 related: ["[[radar/tools/Pomerium]]", "[[radar/tools/TailscaleSynology]]", "[[radar/techniques/WireGuardTunnel]]", "[[radar/platforms/CloudflareWorkers]]", "[[radar/platforms/CloudflarePages]]"]
 sources: ["https://www.cloudflare.com/products/tunnel/"]
 radar_quadrant: Platforms
-radar_ring: Assess
+radar_ring: Trial
 radar_position: inner
 ---
 
@@ -39,4 +39,4 @@ Cloudflare Tunnel makes services publicly accessible (to anyone passing the Acce
 
 ## Radar Assessment
 
-Cloudflare Tunnel sits in the **Assess** ring of the **Platforms** quadrant, at inner position. Already referenced in the [[radar/tools/Pomerium]] blip as "Cloudflare Tunnels" — this blip formalises its radar placement. Inner position reflects a free tier covering most personal and small-team use cases, a five-minute setup path (`cloudflared` install plus one DNS record), and strong complementarity with Cloudflare Pages, Workers, and Email Routing already on the radar. The full Cloudflare-stack combination (Pages + Workers + Email Routing + Tunnel + Access) covers static hosting, edge compute, email, and secure service exposure from a single account at zero cost for personal use. Remaining gate before Trial is a deployed tunnel fronting at least one self-hosted service with a Cloudflare Access policy verified end-to-end.
+Cloudflare Tunnel sits in the **Trial** ring of the **Platforms** quadrant, at inner position. Already referenced in the [[radar/tools/Pomerium]] blip as "Cloudflare Tunnels" — this blip formalises its radar placement. Inner position reflects a free tier covering most personal and small-team use cases, a five-minute setup path (`cloudflared` install plus one DNS record), and strong complementarity with Cloudflare Pages, Workers, and Email Routing already on the radar. The full Cloudflare-stack combination (Pages + Workers + Email Routing + Tunnel + Access) covers static hosting, edge compute, email, and secure service exposure from a single account at zero cost for personal use. Promoted to Trial on 2026-05-27: `cloudflared` running as a macOS launchd service tunneling the `archiveso` service in production.

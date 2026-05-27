@@ -69,15 +69,15 @@ note: This file is auto-generated. Edit _blips.json, not this file.
     retired = [b for b in blips if b.get("status") == "retired"]
     if retired:
         sections.append("\n## Retired\n")
-        sections.append("| Blip | Quadrant | Retired | Rationale |")
-        sections.append("|---|---|---|---|")
+        sections.append("| Blip | Quadrant | Reason | Retired | Rationale |")
+        sections.append("|---|---|---|---|---|")
         for b in retired:
             history = b.get("history", [])
             ret_entry = next((h for h in reversed(history) if h.get("ring") == "retired"), {})
             ret_date = ret_entry.get("date", "")
+            reason = ret_entry.get("reason", "")
             rationale = ret_entry.get("rationale", "")
-            article = article_link(b.get("wiki_article", ""))
-            sections.append(f"| [{b['name']}]({b.get('wiki_article','')}) | {b['quadrant']} | {ret_date} | {rationale} |")
+            sections.append(f"| [{b['name']}]({b.get('wiki_article','')}) | {b['quadrant']} | {reason} | {ret_date} | {rationale} |")
 
     output = "\n".join(sections) + "\n"
     RADAR_MD.write_text(output)

@@ -258,9 +258,9 @@
     {
       "name": "dotenvx",
       "quadrant": "Tools",
-      "ring": "Assess",
-      "position": "inner",
-      "status": "active",
+      "ring": "retired",
+      "position": "center",
+      "status": "retired",
       "description": "Encrypted .env files safe to commit to version control; multi-environment support; drop-in upgrade to plain dotenv with no code changes required. From the original dotenv creator.",
       "wiki_article": "radar/tools/Dotenvx.md",
       "history": [
@@ -269,6 +269,17 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "5,500 stars; closes the plaintext secret gap in .env files without adopting a full secrets platform. Single-command migration. Sits between Varlock (schema-first) and Infisical (full platform) on the radar."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "Hold",
+          "rationale": "lpassrc (Trial/inner) covers the shell secret loading use case via LastPass vault. File-based encrypted secrets pattern is not needed when vault-based loading is in active production use."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "retired",
+          "reason": "superseded",
+          "rationale": "lpassrc covers the primary use case of injecting secrets into shell environments via LastPass vault; dotenvx encrypted-.env approach not actively used."
         }
       ]
     },
@@ -562,8 +573,15 @@
           "date": "2026-05-16",
           "ring": "retired",
           "rationale": "Table-stakes. Operational format in place in this repo; ADR practice is universally assumed, not a deliberate choice. No longer worth tracking as an active blip."
+        },
+        {
+          "date": "2026-05-19",
+          "ring": "retired",
+          "reason": "table-stakes",
+          "rationale": "Table-stakes. Operational format in place in this repo; ADR practice is universally assumed, not a deliberate choice."
         }
-      ]
+      ],
+      "position": "inner"
     },
     {
       "name": "doctest",
@@ -823,7 +841,7 @@
     {
       "name": "fnox",
       "quadrant": "Tools",
-      "ring": "Assess",
+      "ring": "Hold",
       "position": "center",
       "status": "active",
       "description": "A CLI tool for managing secrets via git-encrypted storage (age, AWS KMS, GCP KMS) or runtime fetching from cloud providers (AWS Secrets Manager, Azure Key Vault, 1Password, Bitwarden, Infisical), with TOML config and profile support.",
@@ -834,6 +852,11 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "First studied via fnox.jdx.dev. No personal use. Git-encryption approach (age/KMS) is a distinct pattern from Varlock (schema-first env config) and Infisical (centralised platform). Center position reflects a feasible trial held at lower urgency by two already-assessed tools in the same secrets space \u2014 Infisical at inner and Varlock in Trial. Remaining gate is a concrete gap that neither fills in an active project."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "Hold",
+          "rationale": "AWS/GCP KMS encryption backends not in use. Runtime cloud provider fetching overlaps with Infisical roadmap. Shell env loading covered by lpassrc. No concrete gap remains."
         }
       ]
     },
@@ -993,9 +1016,9 @@
     {
       "name": "Continuous Integration",
       "quadrant": "Techniques",
-      "ring": "Adopt",
+      "ring": "retired",
       "position": "inner",
-      "status": "active",
+      "status": "retired",
       "description": "The practice of integrating code to a shared mainline at least daily so that conflicts surface immediately. Defined by integration frequency, not by the presence of a CI pipeline \u2014 feature branching with a CI service is not CI.",
       "wiki_article": "radar/techniques/ContinuousIntegration.md",
       "history": [
@@ -1004,6 +1027,12 @@
           "ring": "Adopt",
           "position": "inner",
           "rationale": "First studied via Martin Fowler's canonical article (originally 2000, revised 2024). Foundational practice for any team producing software collaboratively. Inner Adopt reflects zero evaluation overhead \u2014 teams not practising CI should adopt immediately."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "retired",
+          "reason": "table-stakes",
+          "rationale": "CI is a universal prerequisite for software development; no longer a deliberate architectural choice."
         }
       ]
     },
@@ -1044,9 +1073,9 @@
     {
       "name": "REST API Design Best Practices",
       "quadrant": "Techniques",
-      "ring": "Adopt",
+      "ring": "retired",
       "position": "inner",
-      "status": "active",
+      "status": "retired",
       "description": "Established design principles for HTTP/REST APIs: plural nouns for collections, correct HTTP method semantics, structured JSON error bodies, URL versioning, Bearer token auth, and cursor-based pagination. Documented as actionable dos and don'ts.",
       "wiki_article": "radar/techniques/RESTAPIDesign.md",
       "history": [
@@ -1055,15 +1084,21 @@
           "ring": "Adopt",
           "position": "inner",
           "rationale": "First studied via stickfigure/blog GitHub Wiki. Principles are widely established consensus in API design. Inner Adopt reflects zero evaluation overhead \u2014 patterns should be applied by default in any new API project; deviation requires explicit justification."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "retired",
+          "reason": "table-stakes",
+          "rationale": "A reference standard assumed in API design; not an active technology choice on the radar."
         }
       ]
     },
     {
       "name": "Twelve-Factor App",
       "quadrant": "Techniques",
-      "ring": "Adopt",
+      "ring": "retired",
       "position": "inner",
-      "status": "active",
+      "status": "retired",
       "description": "A 12-principle methodology for building portable, cloud-native SaaS applications covering codebase, config (env vars), stateless processes, backing services, disposability, and log streams. Foundational design checklist for any cloud-hosted service; violations of factors 3, 6, and 11 are the most common source of environment-specific bugs.",
       "wiki_article": "radar/techniques/TwelveFactorApp.md",
       "history": [
@@ -1072,6 +1107,12 @@
           "ring": "Adopt",
           "position": "inner",
           "rationale": "Published by Heroku engineers (2011); studied via DEV Community summary (2023-12-31). Foundational methodology applicable to any new cloud-hosted application. Inner Adopt reflects that applications should be evaluated against the twelve factors from day one, not retrofitted. Connects to Varlock (factor 3), Floci (factor 10), and OpenTelemetry Collector (factor 11) already on the radar."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "retired",
+          "reason": "table-stakes",
+          "rationale": "Foundational background knowledge assumed in all modern cloud-native development; no longer a deliberate radar choice."
         }
       ]
     },
@@ -1907,7 +1948,7 @@
       "name": "Permify",
       "quadrant": "Platforms",
       "ring": "Assess",
-      "position": "inner",
+      "position": "center",
       "status": "active",
       "description": "Open-source Google Zanzibar-inspired authorization service providing relationship-based access control (ReBAC) via gRPC/REST, supporting RBAC, ReBAC, and ABAC in a single DSL-defined policy model.",
       "wiki_article": "radar/platforms/Permify.md",
@@ -1917,6 +1958,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Strongest open-source Zanzibar implementation (5,900+ stars, v1.7.0, 10-21ms latency at 10k RPS). Single Docker container deployment. Risk flag: acquired by FusionAuth \u2014 reassess if open-source model changes. Trial gate: authorization policy defined and serving real permission checks in a project."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Weakened inner\u2192center. FusionAuth acquisition in 2026 introduces governance uncertainty over open-source model and development trajectory. Technology remains sound; Hold is the outcome if licensing changes or maintenance stalls."
         }
       ]
     },
@@ -1941,7 +1988,7 @@
       "name": "pico",
       "quadrant": "Platforms",
       "ring": "Assess",
-      "position": "inner",
+      "position": "outer",
       "status": "active",
       "description": "SSH-native web services platform offering static site hosting, HTTPS/TCP tunnels, blog publishing, and pastes \u2014 all operated via standard Unix tools (scp, rsync, sftp) with no dashboard or CLI to install. Self-hostable via Docker Compose.",
       "wiki_article": "radar/platforms/Pico.md",
@@ -1951,6 +1998,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Zero-install deployment model (SSH key as identity, scp/rsync as the interface) eliminates friction for terminal-native workflows. Tuns service (SSH-based HTTPS tunnels) is a compelling ngrok alternative for local dev. Fully self-hostable via Docker Compose. Trial gate: a completed deployment using at least one service (Pages or Tuns) against a real project."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Cloudflare Tunnel confirmed in production (launchd service) covers the persistent service exposure use case. pico Tuns overlaps but serves ephemeral/dev scenarios; conviction reduced without retiring."
         }
       ]
     },
@@ -2450,7 +2503,7 @@
     {
       "name": "Cloudflare Tunnel",
       "quadrant": "Platforms",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "Exposes self-hosted services to the internet via an outbound-only encrypted tunnel to Cloudflare's edge without opening inbound firewall ports or requiring a public IP; access gated by Cloudflare Access zero-trust policies.",
@@ -2461,6 +2514,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Referenced in the Pomerium blip as 'Cloudflare Tunnels' \u2014 this formalises the placement. Inner position reflects free tier, five-minute setup, and strong complementarity with Cloudflare Pages, Workers, and Email Routing already on the radar. The self-hosted alternative for contexts where Cloudflare dependency is unacceptable is Pomerium (Tools/Assess/inner). Remaining gate is a deployed tunnel fronting at least one self-hosted service with a Cloudflare Access policy verified end-to-end."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "cloudflared running as a macOS launchd service tunneling the archiveso service in production. Trial gate cleared: deployed tunnel fronting a self-hosted service."
         }
       ]
     },
@@ -4116,9 +4175,9 @@
     {
       "name": "lpass-env",
       "quadrant": "Tools",
-      "ring": "Hold",
+      "ring": "retired",
       "position": "center",
-      "status": "active",
+      "status": "retired",
       "description": "Single Bash script bridging LastPass to shell environment variables. Stores KEY=value declarations in LastPass note fields and injects them at runtime via lastpass-cli \u2014 keeps secrets out of plaintext files for teams standardised on LastPass.",
       "wiki_article": "radar/tools/LpassEnv.md",
       "history": [
@@ -4133,6 +4192,12 @@
           "ring": "Hold",
           "position": "center",
           "rationale": "lpassrc now provides full CRUD lifecycle, working auto-load, and confirmed production use, making lpass-env redundant. Its read-only scope, known eval quoting bug, and light maintenance state make it a poor starting point for new work. Existing integrations should migrate to lpassrc."
+        },
+        {
+          "date": "2026-05-27",
+          "ring": "retired",
+          "reason": "superseded",
+          "rationale": "Replaced by lpassrc; lpassrc provides full CRUD lifecycle for LastPass Secure Notes as shell environment stores."
         }
       ]
     },
@@ -4496,6 +4561,23 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "Auto-load block implemented and running in production; lpex global/env confirmed in active use at shell startup. lpa_env_add confirmed on write side. Write functions lpae and lpad built but not yet exercised on a live project; Adopt contingent on full write-tier production cycle."
+        }
+      ]
+    },
+    {
+      "name": "LastPass",
+      "quadrant": "Platforms",
+      "ring": "Adopt",
+      "position": "inner",
+      "status": "active",
+      "description": "Cloud-based password manager and credential vault with CLI support (lastpass-cli). Serves as the backend for the lpassrc toolchain, storing shell environment variables as Secure Notes and loading them at shell startup via ~/.bash_profile.",
+      "wiki_article": "radar/platforms/LastPass.md",
+      "history": [
+        {
+          "date": "2026-05-27",
+          "ring": "Adopt",
+          "position": "inner",
+          "rationale": "Active credential vault underpinning the entire lpass toolchain. lpassrc (Trial/inner) depends on it for all secret storage and retrieval; auto-load pattern runs at every shell startup via global/env. Adopt reflects daily production use with no near-term replacement intent."
         }
       ]
     }

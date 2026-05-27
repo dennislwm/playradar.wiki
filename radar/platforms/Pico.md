@@ -2,9 +2,9 @@
 title: pico
 radar_quadrant: Platforms
 radar_ring: Assess
-radar_position: inner
+radar_position: outer
 created: 2026-05-22
-last_updated: 2026-05-22
+last_updated: 2026-05-27
 related: ["[[CloudflarePages]]", "[[CloudflareWorkers]]", "[[Counterscale]]"]
 ---
 
@@ -40,4 +40,4 @@ pico occupies a distinct niche from Cloudflare Pages (CDN-backed, Git-triggered)
 
 ## Radar Assessment
 
-pico sits at Platforms → Assess inner. The zero-install deployment model and SSH-key-as-identity approach suit terminal-native developers who find web dashboards friction. The self-hosted Docker Compose path removes managed-service dependency. 1,300 stars, v3.28.1, actively maintained. Trial gate: a completed deployment using at least one service (Pages or Tuns) against a real project.
+pico sits at Platforms → Assess outer. The zero-install deployment model and SSH-key-as-identity approach suit terminal-native developers who find web dashboards friction. The self-hosted Docker Compose path removes managed-service dependency. 1,300 stars, v3.28.1, actively maintained. Position moved outer on 2026-05-27: [[radar/platforms/CloudflareTunnel]] is now confirmed in production as a macOS launchd service, covering the persistent service exposure use case that pico Tuns also addresses. pico Tuns retains value for ephemeral development scenarios (zero-install, SSH-key only, no Cloudflare dependency) but the tunnel use case is no longer unanswered on this radar. Trial gate: a completed deployment using at least one service (Pages or Tuns) against a real project where Cloudflare Tunnel is not applicable.

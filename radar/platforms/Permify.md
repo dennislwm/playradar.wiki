@@ -2,7 +2,7 @@
 title: Permify
 radar_quadrant: Platforms
 radar_ring: Assess
-radar_position: inner
+radar_position: center
 created: 2026-05-22
 last_updated: 2026-05-22
 related: ["[[CloudflareWorkers]]", "[[Temporal]]", "[[SecureByDesign]]"]
@@ -46,4 +46,4 @@ Permify was acquired by FusionAuth in 2026. The open-source model and independen
 
 ## Radar Assessment
 
-Permify sits at Platforms → Assess inner. Fine-grained authorization (beyond simple role checks) is a recurring architectural pain point, and Permify is the leading open-source Zanzibar implementation — stronger in maturity and performance than alternatives like Casbin or OPA for relationship-based scenarios. Inner position reflects straightforward Docker deployment and direct applicability to any multi-tenant or permission-complex application. The FusionAuth acquisition is a risk flag that may shift this to Hold if the open-source model changes. Trial gate: an authorization policy defined and serving real permission checks in a project.
+Permify sits at Platforms → Assess center. Fine-grained authorization (beyond simple role checks) is a recurring architectural pain point, and Permify is the leading open-source Zanzibar implementation — stronger in maturity and performance than alternatives like Casbin or OPA for relationship-based scenarios. The FusionAuth acquisition in 2026 introduces uncertainty over the open-source model and development trajectory, reducing conviction from inner to center. The technology remains sound but the governance risk is real. Hold is the outcome if licensing changes or maintenance stalls. Trial gate: an authorization policy defined and serving real permission checks in a project.

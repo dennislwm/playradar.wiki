@@ -1,7 +1,7 @@
 ---
 title: dotenvx
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: Hold
 radar_position: inner
 ---
 
@@ -23,4 +23,4 @@ The positioning on this radar is between two existing blips: Varlock (Tools/Tria
 
 5,500 stars, provenance from the original `dotenv` creator, and a single-command migration path make this immediately evaluable. Inner position reflects zero migration friction for any project currently using `.env` files.
 
-Trial gate: all secrets in at least one project encrypted with dotenvx, committed to version control, and decrypted correctly in a CI/CD pipeline without any plaintext secrets in the repository.
+Moved to **Hold**. [[lpassrc]] (Trial/inner) covers the shell secret loading use case via the [[LastPass]] vault. The file-based encrypted secrets pattern dotenvx provides is not needed when vault-based loading is in active production use. Do not start new work with dotenvx; existing projects using plain `.env` files should migrate to lpassrc.

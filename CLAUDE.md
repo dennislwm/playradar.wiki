@@ -82,6 +82,18 @@ python3 helper/add_blip.py '<json-string>'
 ```
 Pass the blip JSON as an inline string — no temp files. It reads `_blips.json`, appends the new blip, and writes back. Also accepts a file path if the JSON is too long for a single argument. If a `/tmp` file was created during a session for any reason, delete it before the session ends.
 
+**Update an existing blip** (ring promotion, description change, new history entry):
+```
+python3 helper/update_blip.py '<json-string>'
+```
+
+**Query blips** (read-only lookup by name, ring, quadrant, status, or keyword):
+```
+python3 helper/query_blips.py --name "Tool A" "Tool B"
+python3 helper/query_blips.py --ring Assess --quadrant Tools --verbose
+python3 helper/query_blips.py --keyword secret env
+```
+
 ```json
 {
   "blips": [
@@ -115,7 +127,19 @@ Pass the blip JSON as an inline string — no temp files. It reads `_blips.json`
 
 ### Blip retirement
 
-When a blip has been in Adopt long enough that it is table-stakes (universally assumed, no longer a deliberate choice), retire it: set `status: retired`, append `{ "date": "...", "ring": "retired", "rationale": "..." }` to history. Always confirm with the user before retiring.
+When retiring a blip, set `status: retired` and `ring: retired` at the top level, and append a history entry with a `reason` field. The top-level `position` is **auto-derived** from `reason` by `update_blip.py` — do not set it manually on retirement.
+
+| `reason` | `position` (auto) | Meaning |
+|---|---|---|
+| `table-stakes` | `inner` | Won completely; universally assumed; no longer a deliberate choice |
+| `superseded` | `center` | A better alternative exists and is on the radar |
+| `disqualified` | `outer` | Known bad — abandoned, insecure, or poor quality; actively migrate away |
+
+```
+python3 helper/update_blip.py '{"name":"lpass-env","ring":"retired","status":"retired","history":[{"date":"YYYY-MM-DD","ring":"retired","reason":"superseded","rationale":"Replaced by lpassrc."}]}'
+```
+
+Always confirm with the user before retiring any blip.
 
 ### Ring cascade on promotion
 
@@ -131,6 +155,36 @@ Always confirm with the user before moving any related blip. Use `helper/update_
 `radar/_radar.md` is a static human-readable summary derived entirely from `_blips.json`. Regenerate it after every session that touches the radar. Never edit by hand. It is distinct from the on-demand ASCII diagram produced by `/wiki radar` (see below).
 
 Format: grouped by quadrant, then by ring (Adopt → Trial → Assess → Hold), retired blips in a separate section. Columns: `Blip | Position | Position Rationale | Article`.
+
+## `/wiki cascade [blip-name]` command
+
+Reviews related blips for implied ring or position changes when a blip is promoted or newly added.
+
+**No argument:** Read `_blips.json` via `helper/query_blips.py --ring Trial` and `--ring Adopt`. Present all active Trial and Adopt blips as cascade candidates for the user to select from.
+
+**With blip name:** Run a targeted cascade analysis for that blip:
+1. Read the blip's article for wikilinks (explicit related blips).
+2. Run `python3 helper/query_blips.py --keyword <domain terms>` to find related blips in the same problem space.
+3. Classify each related blip:
+
+| Classification | Action |
+|---|---|
+| **Hold** | Superseded by the named blip; no trial path remains |
+| **Retire (superseded)** | Better alternative confirmed; use `reason: superseded` |
+| **Retire (disqualified)** | Known bad — abandoned, insecure, poor quality; use `reason: disqualified` |
+| **Retire (table-stakes)** | Won completely; universally assumed; use `reason: table-stakes` |
+| **Strengthen** | Move position → inner (more conviction, ring unchanged) |
+| **Weaken** | Move position → outer (less conviction, approaching Hold) |
+| **Note** | Document trajectory only; no blip change |
+| **Skip** | Unaffected; different layer or use case |
+
+4. Present findings as a table. User approves per blip.
+5. Apply approved changes using `helper/update_blip.py`, then regenerate `_radar.md`.
+
+**Rules:**
+- Promote (ring increase) is never a cascade operation — always a separate deliberate decision.
+- Retire requires user confirmation before applying.
+- Use `helper/query_blips.py` for all blip lookups — never inline Python.
 
 ## `/wiki radar` command
 
