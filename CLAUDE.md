@@ -154,6 +154,12 @@ Always confirm with the user before moving any related blip. Use `helper/update_
 
 `radar/_radar.md` is a static human-readable summary derived entirely from `_blips.json`. Regenerate it after every session that touches the radar. Never edit by hand. It is distinct from the on-demand ASCII diagram produced by `/wiki radar` (see below).
 
+Regenerate with:
+```
+python3 helper/generate_radar_md.py
+```
+Do not use `generate_radar.py` or `update_radar_md.py` — both exit with code 2 (not found).
+
 Format: grouped by quadrant, then by ring (Adopt → Trial → Assess → Hold), retired blips in a separate section. Columns: `Blip | Position | Position Rationale | Article`.
 
 ## `/wiki cascade [blip-name]` command
@@ -219,6 +225,23 @@ Article filenames use the title in CamelCase without spaces. For tools whose dis
 
 - Example: tool named `lat.md` → filename `LatMd.md`
 - The `name` field in `_blips.json` and the `title:` frontmatter field always retain the original display name.
+
+## Verifying external tool claims
+
+Before absorbing an article about an external tool, fetch the source URL to verify key claims — especially API capabilities, open issues, and production signals.
+
+- Use `gh api repos/<owner>/<repo>` for GitHub metadata and open issues.
+- Use WebFetch for API documentation (OpenAPI specs, developer portals).
+
+Do this during the research phase, before drafting. Do not write claims that have not been verified from a live source.
+
+## `/lens` + `/wiki` workflow for external tools
+
+When researching an external tool for a new blip, use `/lens` first to fetch live source data and produce a spec-lens draft, then absorb via `/wiki`. This pipeline prevents stale or unverified claims from entering the radar.
+
+- `/lens` handles: source fetching, production readiness signals, open bugs, API constraints
+- `/wiki` handles: article creation, blip registration, `_radar.md` regeneration
+- When the draft is approved, tell the wiki skill to absorb it directly (bypassing the lens file-write step)
 
 ## AskUserQuestion tool limit
 
