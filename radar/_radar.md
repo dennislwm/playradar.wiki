@@ -1,5 +1,5 @@
 ---
-generated: 2026-05-27
+generated: 2026-05-28
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -104,6 +104,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Verified Spec-Driven Development | inner | Directly addresses the review burden in AI coding agent workflows; testable exit criteria reduce human supervision and produce more consistent agent outputs. | [[radar/techniques/VerifiedSpecDrivenDevelopment]] |
 | acai.sh | inner | Addresses agent-readable requirement traceability — a real gap in AI-assisted development. Lightweight ACID identifier system adoptable incrementally. Complements Structured-Prompt-Driven Development. | [[radar/techniques/AcaiSh]] |
 | TLA+ | outer | Proven technique (used at AWS, Microsoft, Intel) with a new LLM-acceleration angle. Outer position reflects the LLM-assisted workflow being emerging and unproven on complex systems. Relevant for distributed system correctness verification. | [[radar/techniques/TLAPlus]] |
+| Maintainability Sensors for Coding Agents | inner | Documented by Birgitta Bockeler (Thoughtworks) on 2026-05-27. Tools are mature; novel contribution is the framing as a sensor network for agents and the recommendation to embed self-correction guidance in lint messages. | [[radar/techniques/MaintainabilitySensorsForCodingAgents]] |
+| AGENTS.md Inversion | center | Single-author 2026 experiment from stet.sh: 8 Codex iterations on AGENTS.md, n=5 training and n=10 holdout. Best candidate regressed on holdout (correctness -0.20, scope discipline -0.49). Small samples but mechanistically plausible failure mode; counterpoint to SkillOpt which addresses the same problem with rigorous validation gating. | [[radar/techniques/AgentsMdInversion]] |
 
 ## Platforms
 
@@ -288,6 +290,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | agenttrace | inner | Fills the session-depth observability gap that codeburn (cross-session cost) does not cover. Local log-reading approach requires no instrumentation. Inner position reflects direct applicability to any long-running agent workflow. | [[radar/tools/Agenttrace]] |
 | yapsnap | center | Removes both GPU and cloud API constraints for local transcription. Practical on any machine for batch or non-real-time LLM pipeline use cases. Tradeoff is speed vs GPU inference. | [[radar/tools/Yapsnap]] |
 | invisible_playwright | center | Addresses real operational failure mode in agent scraping workflows. Frictionless Playwright compatibility. Use-case context matters — appropriate for legitimate data collection pipelines blocked by detection. | [[radar/tools/InvisiblePlaywright]] |
+| SkillOpt | center | arXiv preprint 2605.23904 v2 (2026-05-25), code at github.com/microsoft/SkillOpt. Principled methodology with held-out gating, but research artifact with no production use, no stated license, and author-reported headline numbers. Codex and Claude Code harness evaluations make it directly relevant to skill authoring. | [[radar/tools/SkillOpt]] |
 
 ### Hold
 

@@ -4580,6 +4580,57 @@
           "rationale": "Active credential vault underpinning the entire lpass toolchain. lpassrc (Trial/inner) depends on it for all secret storage and retrieval; auto-load pattern runs at every shell startup via global/env. Adopt reflects daily production use with no near-term replacement intent."
         }
       ]
+    },
+    {
+      "name": "Maintainability Sensors for Coding Agents",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Practice of running computational sensors (linters, mutation testing, dependency rules) and inferential sensors (LLM modularity reviews) against AI coding agent output, with feedback loops that embed self-correction guidance directly into lint messages.",
+      "wiki_article": "radar/techniques/MaintainabilitySensorsForCodingAgents.md",
+      "history": [
+        {
+          "date": "2026-05-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Documented by Birgitta Bockeler (Thoughtworks) on 2026-05-27. Tools are mature; novel contribution is the framing as a sensor network for agents and the recommendation to embed self-correction guidance in lint messages."
+        }
+      ]
+    },
+    {
+      "name": "SkillOpt",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Microsoft research artifact treating an agent skill document as the trainable state of a frozen LLM. An optimizer model proposes bounded edits gated by held-out validation; outputs a single best_skill.md with zero inference-time cost.",
+      "wiki_article": "radar/tools/SkillOpt.md",
+      "history": [
+        {
+          "date": "2026-05-28",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "arXiv preprint 2605.23904 v2 (2026-05-25), code at github.com/microsoft/SkillOpt. Principled methodology with held-out gating, but research artifact with no production use, no stated license, and author-reported headline numbers. Codex and Claude Code harness evaluations make it directly relevant to skill authoring."
+        }
+      ]
+    },
+    {
+      "name": "AGENTS.md Inversion",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Documented failure mode in which iteratively self-improving an agent instruction file (AGENTS.md, CLAUDE.md) raises average benchmark scores while silently degrading specific task types. Argues for held-out validation when editing shared instruction files.",
+      "wiki_article": "radar/techniques/AgentsMdInversion.md",
+      "history": [
+        {
+          "date": "2026-05-28",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Single-author 2026 experiment from stet.sh: 8 Codex iterations on AGENTS.md, n=5 training and n=10 holdout. Best candidate regressed on holdout (correctness -0.20, scope discipline -0.49). Small samples but mechanistically plausible failure mode; counterpoint to SkillOpt which addresses the same problem with rigorous validation gating."
+        }
+      ]
     }
   ]
 }
