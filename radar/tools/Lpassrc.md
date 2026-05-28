@@ -49,3 +49,9 @@ lpassrc is placed in Trial at inner position. The auto-load block is implemented
 The CRUD pipeline remains well-designed: explicit idempotency contracts, login guard on all functions, temp-file discipline, merge semantics in `lpa_env_edit`, and a `-f` flag for non-interactive scripting. The write functions `lpae` and `lpad` are built and tested but not yet exercised on a live project beyond `lpa_env_add`. The inner position reflects this partial production coverage; Adopt is contingent on a complete project cycle exercising the full write tier.
 
 lpassrc is the natural complement to [[lpass-env]], which is read-only and carries a known eval quoting bug. Where lpass-env loads, lpassrc manages. The long-term trajectory is for lpassrc to supersede [[Varlock]] as the vault in active use migrates from 1Password to LastPass.
+
+## Distribution Model
+
+lpassrc is currently distributed via `git clone` and `git pull` across two personal machines (work MacBook, home Mac Mini). This is sufficient for the current use case: both machines are controlled environments where `git pull` in the `bash-alias-custom` repo picks up function changes automatically.
+
+A Homebrew tap was evaluated and deferred. As a shell script, lpassrc is not subject to macOS Gatekeeper, so the signing and notarisation pipeline of [[MacOSCLIDistribution]] offers no benefit. A simple tap via [[DistributingScriptsViaHomebrew]] would work, but requires a separate `homebrew-tap` repo and a release pipeline to keep the formula's URL and SHA256 in sync with each tag — overhead that outweighs the convenience for two personal machines. Revisit if the number of machines grows or the library is shared with others.

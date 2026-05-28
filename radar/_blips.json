@@ -4631,6 +4631,23 @@
           "rationale": "Single-author 2026 experiment from stet.sh: 8 Codex iterations on AGENTS.md, n=5 training and n=10 holdout. Best candidate regressed on holdout (correctness -0.20, scope discipline -0.49). Small samples but mechanistically plausible failure mode; counterpoint to SkillOpt which addresses the same problem with rigorous validation gating."
         }
       ]
+    },
+    {
+      "name": "coda-cli",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "Bespoke Python CLI wrapping the Coda.io API for document and row management. Covers the full read surface and row-level write operations including bulk upsert with rate limiting and a template registry. API ceiling prevents table and column schema creation.",
+      "wiki_article": "radar/tools/CodaCli.md",
+      "history": [
+        {
+          "date": "2026-05-28",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt."
+        }
+      ]
     }
   ]
 }
