@@ -6,7 +6,7 @@ last_updated: 2026-06-22
 related: ["[[radar/techniques/SemanticFrameScoring]]", "[[radar/languages/CLIP]]", "[[radar/languages/Ultralytics]]", "[[radar/tools/FireRedOpenStoryline]]"]
 sources: ["https://github.com/Breakthrough/PySceneDetect"]
 radar_quadrant: Tools
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 

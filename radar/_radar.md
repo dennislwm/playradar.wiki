@@ -24,7 +24,6 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Terraform Testing | inner | First studied via Mattias Åslund's blog (2023-12-26). Native terraform test (1.6, late 2023) removed the primary barrier to entry. Inner Trial reflects a clear low-friction path for any team on Terraform 1.6+ and direct applicability to any infrastructure codebase lacking automated validation. Remaining gate is at least one module covered by terraform test running in CI. | [[radar/techniques/TerraformTesting]] |
 | k3s on Oracle Cloud Free Tier | center | First studied via Lorenzo Garuti's GitHub Pages article (2023-11-04). Oracle Cloud Always Free tier is more generous than AWS/GCP equivalents; k3s passes full Kubernetes conformance. Center Trial reflects a clear, documented trial path held by ARM64 architecture constraint (some images lack ARM builds) and Oracle Cloud account requirement. Remaining gate is a completed deployment running at least one personal workload. | [[radar/techniques/K3sOracleCloud]] |
 | C4 Model and Structurizr | inner | Additional source reviewed: Alex Pliutau's ITNEXT article (2024-07-29) covering C4 diagrams with the four-zoom-level model. Reinforces Trial/inner placement. No ring change. | [[radar/techniques/C4ModelStructurizr]] |
-| Detection-then-Identity Video Pipeline | inner | Confirmed production use in rugby match analytics pipeline (Ippon Technologies, May 2026): YOLOv11 + FaceNet512, 600-player DB, mAP 98.4% face ID, identity caching per track ID. All required components available as open-source Python libraries. | [[radar/techniques/DetectionThenIdentityVideoPipeline]] |
 
 ### Assess
 
@@ -108,6 +107,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Maintainability Sensors for Coding Agents | inner | Documented by Birgitta Bockeler (Thoughtworks) on 2026-05-27. Tools are mature; novel contribution is the framing as a sensor network for agents and the recommendation to embed self-correction guidance in lint messages. | [[radar/techniques/MaintainabilitySensorsForCodingAgents]] |
 | AGENTS.md Inversion | center | Single-author 2026 experiment from stet.sh: 8 Codex iterations on AGENTS.md, n=5 training and n=10 holdout. Best candidate regressed on holdout (correctness -0.20, scope discipline -0.49). Small samples but mechanistically plausible failure mode; counterpoint to SkillOpt which addresses the same problem with rigorous validation gating. | [[radar/techniques/AgentsMdInversion]] |
 | Self-Improving Agent Harness | center | Exploratory single-author experiment with reproducible metrics and a public repo; explicitly framed as intuitions/heuristics with no production use. Center because the headline finding is a cautionary one; transferable value is the supporting patterns rather than the self-improvement premise itself. | [[radar/techniques/SelfImprovingAgentHarness]] |
+| Detection-then-Identity Video Pipeline | inner | Demoted from Trial: production evidence was third-party (Ippon Technologies rugby pipeline). Trial gate requires first-person production use. | [[radar/techniques/DetectionThenIdentityVideoPipeline]] |
 | Semantic Frame Scoring | inner | Single documented personal project (nvarma.com, April 2026): CLIP on Mac M4 Pro, 10-stage pipeline producing YouTube highlight reel. No public code; residual manual editing required for narrative ordering. Pattern is evaluable with off-the-shelf libraries. | [[radar/techniques/SemanticFrameScoring]] |
 
 ## Platforms
@@ -184,7 +184,6 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Bruno | inner | First studied via GitHub repository (2023-11-10). Gained traction as Postman alternative following Postman free-tier restrictions. Git-native storage model is a concrete improvement over cloud-synced collections. Inner Trial reflects immediate applicability, frictionless Postman migration path, and CLI runner enabling CI integration. Remaining gate is adoption as primary API client on an active project. | [[radar/tools/Bruno]] |
 | lpassrc | inner | Auto-load block implemented and running in production; lpex global/env confirmed in active use at shell startup. lpa_env_add confirmed on write side. Write functions lpae and lpad built but not yet exercised on a live project; Adopt contingent on full write-tier production cycle. | [[radar/tools/Lpassrc]] |
 | coda-cli | inner | Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt. | [[radar/tools/CodaCli]] |
-| PySceneDetect | inner | BSD-3-Clause, 4.9k stars, v0.7 released May 2026, actively maintained. CLI + Python API, explicit pipeline composability design. Used in nvarma.com 2026 video pipeline as shot segmentation stage upstream of CLIP scoring. | [[radar/tools/PySceneDetect]] |
 
 ### Assess
 
@@ -297,6 +296,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | invisible_playwright | center | Addresses real operational failure mode in agent scraping workflows. Frictionless Playwright compatibility. Use-case context matters — appropriate for legitimate data collection pipelines blocked by detection. | [[radar/tools/InvisiblePlaywright]] |
 | SkillOpt | center | arXiv preprint 2605.23904 v2 (2026-05-25), code at github.com/microsoft/SkillOpt. Principled methodology with held-out gating, but research artifact with no production use, no stated license, and author-reported headline numbers. Codex and Claude Code harness evaluations make it directly relevant to skill authoring. | [[radar/tools/SkillOpt]] |
 | FireRed-OpenStoryline | inner | Only open-source tool on the radar with a confirmed agent loop for video editing. MCP architecture and Claude Code-compatible Skills make it composable with existing agent infrastructure. Stays at Assess: 50 commits, no confirmed external production deployments, face/object detection absent. | [[radar/tools/FireRedOpenStoryline]] |
+| PySceneDetect | inner | Demoted from Trial: no first-person production use confirmed. Trial gate requires user own production use. | [[radar/tools/PySceneDetect]] |
 | VideoAgent | inner | MIT, 764 stars, HKUDS academic origin. Working demos on Bilibili/YouTube but all marked research-only. Four-LLM-provider hard requirement and heavy GPU+checkpoint installation. No confirmed external production deployments. | [[radar/tools/VideoAgent]] |
 
 ### Hold
@@ -318,7 +318,6 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | ultralytics | inner | 58.6k stars, 403 releases, enterprise licensing, TensorRT/ONNX/Docker. Widely deployed object detection; direct video file input with structured output makes it the composable discovery layer for video pipelines. | [[radar/languages/Ultralytics]] |
-| CLIP | inner | MIT, 33.8k stars, CPU-supported, pip-installable. Confirmed use in a working video pipeline (nvarma.com, April 2026) producing publishable highlight reel. Widely deployed in production across ML ecosystem (Stable Diffusion, image search). 58-commit sparse repo but stable weights. | [[radar/languages/CLIP]] |
 
 ### Assess
 
@@ -345,6 +344,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | FastMCP v2 | inner | MCP is reaching critical mass as the standard AI tooling protocol. FastMCP v2 is the ergonomic Python on-ramp. Inner Assess: teams building AI tooling should be evaluating it now. | [[radar/languages/FastMCPV2]] |
 | deepface | inner | 23k stars, MIT license, highest accessibility of any face recognition library. Assess over Trial because stream() returns None limiting pipeline composability, and pre-v1.0 semver signals unstable API surface. | [[radar/languages/DeepFace]] |
 | PySlowFast | outer | Research codebase only: no versioned releases, 424 open issues, Apache 2.0. Confirmed abandoned in production attempt (Ippon Technologies rugby pipeline, May 2026) due to annotation cost. High domain-specific dataset requirements limit composability. | [[radar/languages/PySlowFast]] |
+| CLIP | inner | Demoted from Trial: production evidence was third-party (nvarma.com personal pipeline). Trial gate requires first-person production use. | [[radar/languages/CLIP]] |
 
 ## Retired
 

@@ -4726,7 +4726,7 @@
     {
       "name": "Detection-then-Identity Video Pipeline",
       "quadrant": "Techniques",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "Two-stage video analysis pattern: fast object detector (YOLO) locates subjects per frame, identity model (DeepFace) matches bounding-box crops to a reference database, results cached per track ID to avoid per-frame re-identification. Output is a timestamped segment list for downstream editing or reporting.",
@@ -4737,6 +4737,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "Confirmed production use in rugby match analytics pipeline (Ippon Technologies, May 2026): YOLOv11 + FaceNet512, 600-player DB, mAP 98.4% face ID, identity caching per track ID. All required components available as open-source Python libraries."
+        },
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial: production evidence was third-party (Ippon Technologies rugby pipeline). Trial gate requires first-person production use."
         }
       ]
     },
@@ -4777,7 +4783,7 @@
     {
       "name": "CLIP",
       "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "OpenAI text-image embedding model enabling zero-shot frame scoring against natural language prompts. Core primitive for semantic frame scoring in video discovery pipelines; complements YOLO-based object detection with scene-level semantic ranking.",
@@ -4788,13 +4794,19 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "MIT, 33.8k stars, CPU-supported, pip-installable. Confirmed use in a working video pipeline (nvarma.com, April 2026) producing publishable highlight reel. Widely deployed in production across ML ecosystem (Stable Diffusion, image search). 58-commit sparse repo but stable weights."
+        },
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial: production evidence was third-party (nvarma.com personal pipeline). Trial gate requires first-person production use."
         }
       ]
     },
     {
       "name": "PySceneDetect",
       "quadrant": "Tools",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "Python library and CLI for video shot boundary detection. Outputs timestamped scene lists consumable by downstream discovery or editing stages. Designed for pipeline integration; no GPU required.",
@@ -4805,6 +4817,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "BSD-3-Clause, 4.9k stars, v0.7 released May 2026, actively maintained. CLI + Python API, explicit pipeline composability design. Used in nvarma.com 2026 video pipeline as shot segmentation stage upstream of CLIP scoring."
+        },
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial: no first-person production use confirmed. Trial gate requires user own production use."
         }
       ]
     },

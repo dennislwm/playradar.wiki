@@ -6,7 +6,7 @@ last_updated: 2026-06-22
 related: ["[[radar/techniques/SemanticFrameScoring]]", "[[radar/tools/FireRedOpenStoryline]]", "[[radar/languages/Ultralytics]]"]
 sources: ["https://github.com/openai/CLIP", "https://nvarma.com/blog/2026-04-05-vibecoding-a-video-editing-pipeline"]
 radar_quadrant: Languages & Frameworks
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 

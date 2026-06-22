@@ -6,7 +6,7 @@ last_updated: 2026-06-22
 related: ["[[radar/languages/Ultralytics]]", "[[radar/languages/DeepFace]]", "[[radar/tools/FireRedOpenStoryline]]", "[[radar/tools/EditMind]]"]
 sources: ["https://blog.ippon.fr/2026/05/18/computer-vision-et-rugby-retour-dexperience-sur-la-construction-dun-pipeline-danalyse-video-avec-yolo-et-deepface/"]
 radar_quadrant: Techniques
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 

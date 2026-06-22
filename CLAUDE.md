@@ -64,10 +64,10 @@ This wiki is exclusively a technology radar. Articles go in `radar/<quadrant>/`.
 
 Check the Thoughtworks Radar FAQ (https://www.thoughtworks.com/en-sg/radar/faq) as a reference for ring definitions. Propose a ring with rationale and an optional `position` (inner / center / outer within the ring).
 
-- **Trial gate:** If the proposed ring is Trial, confirm "Has this been used in production?" Trial requires confirmed production use.
+- **Trial gate:** If the proposed ring is Trial, confirm "Has the user used this in their own production pipeline?" Trial requires confirmed first-person production use -- third-party evidence does not satisfy the gate.
 - **Adopt:** Recommended for broad use; no significant reservations.
-- **Trial:** Worth pursuing; used in production at least once.
-- **Assess:** Worth exploring; no production use yet.
+- **Trial:** Worth pursuing; used in the user's own production pipeline at least once.
+- **Assess:** Worth exploring; no first-person production use yet.
 - **Hold:** Proceed with caution; do not start new work with this.
 
 ### Blog sources
