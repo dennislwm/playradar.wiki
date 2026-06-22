@@ -4722,6 +4722,108 @@
           "rationale": "23k stars, MIT license, highest accessibility of any face recognition library. Assess over Trial because stream() returns None limiting pipeline composability, and pre-v1.0 semver signals unstable API surface."
         }
       ]
+    },
+    {
+      "name": "Detection-then-Identity Video Pipeline",
+      "quadrant": "Techniques",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "Two-stage video analysis pattern: fast object detector (YOLO) locates subjects per frame, identity model (DeepFace) matches bounding-box crops to a reference database, results cached per track ID to avoid per-frame re-identification. Output is a timestamped segment list for downstream editing or reporting.",
+      "wiki_article": "radar/techniques/DetectionThenIdentityVideoPipeline.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Confirmed production use in rugby match analytics pipeline (Ippon Technologies, May 2026): YOLOv11 + FaceNet512, 600-player DB, mAP 98.4% face ID, identity caching per track ID. All required components available as open-source Python libraries."
+        }
+      ]
+    },
+    {
+      "name": "Semantic Frame Scoring",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Video discovery technique using CLIP text-image similarity to score and rank keyframes against natural language prompts, combined with classical quality filters (blur, shake) to surface matching clips without manual review.",
+      "wiki_article": "radar/techniques/SemanticFrameScoring.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Single documented personal project (nvarma.com, April 2026): CLIP on Mac M4 Pro, 10-stage pipeline producing YouTube highlight reel. No public code; residual manual editing required for narrative ordering. Pattern is evaluable with off-the-shelf libraries."
+        }
+      ]
+    },
+    {
+      "name": "PySlowFast",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Facebook AI Research video understanding codebase implementing SlowFast, X3D, MViT, and related temporal action recognition models. Fills the action classification stage in a video analysis pipeline downstream of object detection and face identity.",
+      "wiki_article": "radar/languages/PySlowFast.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Research codebase only: no versioned releases, 424 open issues, Apache 2.0. Confirmed abandoned in production attempt (Ippon Technologies rugby pipeline, May 2026) due to annotation cost. High domain-specific dataset requirements limit composability."
+        }
+      ]
+    },
+    {
+      "name": "CLIP",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "OpenAI text-image embedding model enabling zero-shot frame scoring against natural language prompts. Core primitive for semantic frame scoring in video discovery pipelines; complements YOLO-based object detection with scene-level semantic ranking.",
+      "wiki_article": "radar/languages/CLIP.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "MIT, 33.8k stars, CPU-supported, pip-installable. Confirmed use in a working video pipeline (nvarma.com, April 2026) producing publishable highlight reel. Widely deployed in production across ML ecosystem (Stable Diffusion, image search). 58-commit sparse repo but stable weights."
+        }
+      ]
+    },
+    {
+      "name": "PySceneDetect",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "Python library and CLI for video shot boundary detection. Outputs timestamped scene lists consumable by downstream discovery or editing stages. Designed for pipeline integration; no GPU required.",
+      "wiki_article": "radar/tools/PySceneDetect.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "BSD-3-Clause, 4.9k stars, v0.7 released May 2026, actively maintained. CLI + Python API, explicit pipeline composability design. Used in nvarma.com 2026 video pipeline as shot segmentation stage upstream of CLIP scoring."
+        }
+      ]
+    },
+    {
+      "name": "VideoAgent",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Agentic framework for video understanding, editing, and remaking via natural language. Intent decomposition, graph-based planning, self-evaluation loop, and multi-modal retrieval. Requires Claude for routing, GPT-4o for editing, Gemini for captioning, plus 8GB GPU and multiple HuggingFace checkpoints.",
+      "wiki_article": "radar/tools/VideoAgent.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "MIT, 764 stars, HKUDS academic origin. Working demos on Bilibili/YouTube but all marked research-only. Four-LLM-provider hard requirement and heavy GPU+checkpoint installation. No confirmed external production deployments."
+        }
+      ]
     }
   ]
 }

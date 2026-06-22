@@ -4,6 +4,18 @@ Project-level rules for all agents working in this wiki.
 
 ---
 
+## Project context
+
+This radar tracks a personal video processing pipeline as its primary domain of active research. The pipeline architecture:
+
+- **Stage 1 (discovery):** Ultralytics YOLO + DeepFace -- Detection-then-Identity Video Pipeline pattern
+- **Stage 2 (editing):** FireRed-OpenStoryline -- agentic editing via Claude Code Skills
+- **Optional scoring layer:** PySceneDetect + CLIP + OpenCV quality filters -- Semantic Frame Scoring pattern
+
+When assessing new tools or techniques in the video domain, evaluate fit against this pipeline. Known blip cluster: Ultralytics, DeepFace, FireRed-OpenStoryline, CLIP, PySceneDetect, VideoAgent, PySlowFast, Detection-then-Identity Video Pipeline, Semantic Frame Scoring.
+
+---
+
 ## Bookmarks source
 
 Bookmarks file: `api/bookmarks.json` in the `dennislwm/playboard` GitHub repository.
@@ -57,6 +69,12 @@ Check the Thoughtworks Radar FAQ (https://www.thoughtworks.com/en-sg/radar/faq) 
 - **Trial:** Worth pursuing; used in production at least once.
 - **Assess:** Worth exploring; no production use yet.
 - **Hold:** Proceed with caution; do not start new work with this.
+
+### Blog sources
+
+When a blog post documents a reusable workflow pattern, absorb it as a **Techniques** blip -- not as a blog article. The blip name is the technique (the reusable approach); the blog URL is source evidence. Write the article describing the pattern generically; do not make the blog post itself the subject.
+
+Example: a blog documenting a "YOLO + DeepFace face tracking pipeline" yields a "Detection-then-Identity Video Pipeline" Techniques blip, not a blog article.
 
 ### Article format
 
@@ -228,12 +246,18 @@ Article filenames use the title in CamelCase without spaces. For tools whose dis
 
 ## Verifying external tool claims
 
-Before absorbing an article about an external tool, fetch the source URL to verify key claims — especially API capabilities, open issues, and production signals.
+Before absorbing an article about an external tool, fetch the source URL to verify key claims -- especially API capabilities, open issues, and production signals.
 
 - Use `gh api repos/<owner>/<repo>` for GitHub metadata and open issues.
 - Use WebFetch for API documentation (OpenAPI specs, developer portals).
 
 Do this during the research phase, before drafting. Do not write claims that have not been verified from a live source.
+
+## Web search
+
+`WebSearch` (`web_search_20250305`) returns API Error 400 on claude-sonnet-4-6 -- the tool type is not supported at the model level.
+
+Workaround: use WebFetch on `https://html.duckduckgo.com/html/?q=<url-encoded-query>`. Returns plain HTML with search results. Google via WebFetch returns an error page. DuckDuckGo HTML is confirmed working.
 
 ## `/lens` + `/wiki` workflow for external tools
 
