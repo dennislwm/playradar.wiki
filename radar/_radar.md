@@ -269,7 +269,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | chezmoi | inner | Mature tool (50k+ stars) solving dotfiles drift across heterogeneous machines. Templating and secret management make it substantially more robust than bare Git symlink approaches. Trial gate: two machines synced with at least one encrypted secret. | [[radar/tools/Chezmoi]] |
 | osaurus | outer | Real MLX performance advantage on M-series hardware, but Apple Silicon-only with narrow model support and small ecosystem. Outer: specialist option for developers who have already exhausted Ollama on M-chip hardware. | [[radar/tools/Osaurus]] |
 | jimmy | center | Solves a specific but common one-time problem: escaping a proprietary notes app into plain-text. No equivalent multi-source migration tool on the radar. Center reflects single-event utility rather than ongoing use. | [[radar/tools/Jimmy]] |
-| edit-mind | outer | Real capability gap: AI-powered semantic search over personal video archives. Outer reflects specialist use case and hardware dependency; most developers lack the video archive volume to justify immediate evaluation. | [[radar/tools/EditMind]] |
+| edit-mind | outer | Updated description with confirmed license type, export gap, and pre-production status from live source review. | [[radar/tools/EditMind]] |
 | OpenSpec | center | Distinct from spec-kit: targets agent instruction and verification rather than human design intent. Addresses real drift in agent-driven development. Center reflects early adoption and unconverged convention space for AI-native spec formats. | [[radar/tools/OpenSpec]] |
 | Chrome DevTools MCP | inner | Closes the browser observation gap for frontend AI coding workflows. Distinct from Herd (browser automation) and carbonyl (terminal rendering) — this gives agents the debugging interface developers use. Inner: evaluate now for frontend AI agent work. | [[radar/tools/ChromeDevToolsMCP]] |
 | Jules | inner | Async execution model differentiates it from interactive agents (Claude Code, Copilot CLI). Well-suited to backlogs of well-scoped tasks. Inner: evaluate now; key criterion is task specificity — vague tasks produce poor PRs. | [[radar/tools/Jules]] |
@@ -293,6 +293,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | yapsnap | center | Removes both GPU and cloud API constraints for local transcription. Practical on any machine for batch or non-real-time LLM pipeline use cases. Tradeoff is speed vs GPU inference. | [[radar/tools/Yapsnap]] |
 | invisible_playwright | center | Addresses real operational failure mode in agent scraping workflows. Frictionless Playwright compatibility. Use-case context matters — appropriate for legitimate data collection pipelines blocked by detection. | [[radar/tools/InvisiblePlaywright]] |
 | SkillOpt | center | arXiv preprint 2605.23904 v2 (2026-05-25), code at github.com/microsoft/SkillOpt. Principled methodology with held-out gating, but research artifact with no production use, no stated license, and author-reported headline numbers. Codex and Claude Code harness evaluations make it directly relevant to skill authoring. | [[radar/tools/SkillOpt]] |
+| FireRed-OpenStoryline | inner | Only open-source tool on the radar with a confirmed agent loop for video editing. MCP architecture and Claude Code-compatible Skills make it composable with existing agent infrastructure. Stays at Assess: 50 commits, no confirmed external production deployments, face/object detection absent. | [[radar/tools/FireRedOpenStoryline]] |
 
 ### Hold
 
@@ -307,6 +308,12 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | Starlette | center | Established, production-proven Python async web infrastructure. De facto base layer for FastAPI projects. No significant reservations; center position reflects its role as a foundational dependency rather than a primary selection criterion. | [[radar/languages/Starlette]] |
+
+### Trial
+
+| Blip | Position | Position Rationale | Article |
+|---|---|---|---|
+| ultralytics | inner | 58.6k stars, 403 releases, enterprise licensing, TensorRT/ONNX/Docker. Widely deployed object detection; direct video file input with structured output makes it the composable discovery layer for video pipelines. | [[radar/languages/Ultralytics]] |
 
 ### Assess
 
@@ -331,6 +338,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | DSPy | inner | Paradigm shift from manual prompting; most LLM pipeline blips assume hand-crafted prompts, DSPy challenges that directly. Trial gate: pipeline with two chained modules optimised via DSPy optimizer with measurable metric improvement over hand-prompted baseline. | [[radar/languages/DSPy]] |
 | Dolphin (ByteDance) | inner | ACL 2025 peer review and open-source weights; image-first approach handles complex mixed-layout documents where pipeline parsers (Marker, docling) underperform. Trial gate: batch parse of 20+ complex-layout documents compared against Marker or docling on the same corpus. | [[radar/languages/Dolphin]] |
 | FastMCP v2 | inner | MCP is reaching critical mass as the standard AI tooling protocol. FastMCP v2 is the ergonomic Python on-ramp. Inner Assess: teams building AI tooling should be evaluating it now. | [[radar/languages/FastMCPV2]] |
+| deepface | inner | 23k stars, MIT license, highest accessibility of any face recognition library. Assess over Trial because stream() returns None limiting pipeline composability, and pre-v1.0 semver signals unstable API surface. | [[radar/languages/DeepFace]] |
 
 ## Retired
 
