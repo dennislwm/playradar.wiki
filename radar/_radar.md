@@ -1,5 +1,5 @@
 ---
-generated: 2026-05-28
+generated: 2026-06-22
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -106,6 +106,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | TLA+ | outer | Proven technique (used at AWS, Microsoft, Intel) with a new LLM-acceleration angle. Outer position reflects the LLM-assisted workflow being emerging and unproven on complex systems. Relevant for distributed system correctness verification. | [[radar/techniques/TLAPlus]] |
 | Maintainability Sensors for Coding Agents | inner | Documented by Birgitta Bockeler (Thoughtworks) on 2026-05-27. Tools are mature; novel contribution is the framing as a sensor network for agents and the recommendation to embed self-correction guidance in lint messages. | [[radar/techniques/MaintainabilitySensorsForCodingAgents]] |
 | AGENTS.md Inversion | center | Single-author 2026 experiment from stet.sh: 8 Codex iterations on AGENTS.md, n=5 training and n=10 holdout. Best candidate regressed on holdout (correctness -0.20, scope discipline -0.49). Small samples but mechanistically plausible failure mode; counterpoint to SkillOpt which addresses the same problem with rigorous validation gating. | [[radar/techniques/AgentsMdInversion]] |
+| Self-Improving Agent Harness | center | Exploratory single-author experiment with reproducible metrics and a public repo; explicitly framed as intuitions/heuristics with no production use. Center because the headline finding is a cautionary one; transferable value is the supporting patterns rather than the self-improvement premise itself. | [[radar/techniques/SelfImprovingAgentHarness]] |
 
 ## Platforms
 

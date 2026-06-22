@@ -4648,6 +4648,23 @@
           "rationale": "Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt."
         }
       ]
+    },
+    {
+      "name": "Self-Improving Agent Harness",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Having an AI agent autonomously modify its own harness (context, tools, feedback loop). A six-week experiment found autonomous edits mostly add policy complexity without raising capability, and recommends a deterministic supervisor, statistical promotion gates, and cache-friendly append-only state.",
+      "wiki_article": "radar/techniques/SelfImprovingAgentHarness.md",
+      "history": [
+        {
+          "date": "2026-06-22",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Exploratory single-author experiment with reproducible metrics and a public repo; explicitly framed as intuitions/heuristics with no production use. Center because the headline finding is a cautionary one; transferable value is the supporting patterns rather than the self-improvement premise itself."
+        }
+      ]
     }
   ]
 }
