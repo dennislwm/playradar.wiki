@@ -1,5 +1,5 @@
 ---
-generated: 2026-06-23
+generated: 2026-06-24
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -111,6 +111,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Semantic Frame Scoring | inner | Single documented personal project (nvarma.com, April 2026): CLIP on Mac M4 Pro, 10-stage pipeline producing YouTube highlight reel. No public code; residual manual editing required for narrative ordering. Pattern is evaluable with off-the-shelf libraries. | [[radar/techniques/SemanticFrameScoring]] |
 | Specify-Encode-Fulfill TDD Loop | inner | Concrete, actionable pattern with clear steps; inner position reflects confidence in structure despite no personal production use. Primary open question is whether companion review sub-skills justify their added round-trips. | [[radar/techniques/SpecifyEncodeFulfillTDDLoop]] |
 | Agentic Test Pyramid | inner | Structurally clear framework solving a real gap in LLM agent testing; tripwires concept alone is immediately adoptable as a cost-free CI check for contract regressions. | [[radar/techniques/AgenticTestPyramid]] |
+| Local Voice Assistant Pipeline | outer | Well-documented pattern with stable open-source components, but the default config calls OpenAI and the fully local path requires non-trivial integration of five tools with hardware sizing decisions. | [[radar/techniques/LocalVoiceAssistantPipeline]] |
 
 ## Platforms
 
@@ -300,6 +301,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | FireRed-OpenStoryline | inner | Only open-source tool on the radar with a confirmed agent loop for video editing. MCP architecture and Claude Code-compatible Skills make it composable with existing agent infrastructure. Stays at Assess: 50 commits, no confirmed external production deployments, face/object detection absent. | [[radar/tools/FireRedOpenStoryline]] |
 | PySceneDetect | inner | Demoted from Trial: no first-person production use confirmed. Trial gate requires user own production use. | [[radar/tools/PySceneDetect]] |
 | VideoAgent | inner | MIT, 764 stars, HKUDS academic origin. Working demos on Bilibili/YouTube but all marked research-only. Four-LLM-provider hard requirement and heavy GPU+checkpoint installation. No confirmed external production deployments. | [[radar/tools/VideoAgent]] |
+| ponytail | inner | Reproducible benchmarks, 53k stars two weeks post-launch, MIT license. Inner position reflects confidence in mechanism and evidence quality; Trial gate not met -- no personal production use yet. | [[radar/tools/Ponytail]] |
+| oMLX | center | SSD KV caching addresses a real TTFT gap on Apple Silicon; 17k stars and Apache-2.0, but 611 open issues and February 2026 creation date leave stability uncertain. | [[radar/tools/OmlX]] |
+| PixelRAG | inner | Academic origin (Berkeley/BAIR), Apache-2.0, live API and CI signal a credible and usable project; visual-first retrieval is differentiated; no first-person production use yet. | [[radar/tools/PixelRAG]] |
 
 ### Hold
 

@@ -4876,6 +4876,74 @@
           "rationale": "Structurally clear framework solving a real gap in LLM agent testing; tripwires concept alone is immediately adoptable as a cost-free CI check for contract regressions."
         }
       ]
+    },
+    {
+      "name": "Local Voice Assistant Pipeline",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A fully local voice pipeline chaining OpenWakeWord (hotword), Vosk (STT), a local LLM (Ollama-compatible), and Piper (TTS) with no audio or text leaving the device; orchestrated via Platypush on Raspberry Pi or equivalent hardware.",
+      "wiki_article": "radar/techniques/LocalVoiceAssistantPipeline.md",
+      "history": [
+        {
+          "date": "2026-06-24",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Well-documented pattern with stable open-source components, but the default config calls OpenAI and the fully local path requires non-trivial integration of five tools with hardware sizing decisions."
+        }
+      ]
+    },
+    {
+      "name": "ponytail",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Claude Code skill (npm: @dietrichgebert/ponytail) that enforces minimal code generation by installing a laziest-senior-dev constraint ladder, cutting -54% LOC, -20% cost, and -27% time on agentic benchmarks while maintaining 100% safety on an adversarial test tier.",
+      "wiki_article": "radar/tools/Ponytail.md",
+      "history": [
+        {
+          "date": "2026-06-24",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reproducible benchmarks, 53k stars two weeks post-launch, MIT license. Inner position reflects confidence in mechanism and evidence quality; Trial gate not met -- no personal production use yet."
+        }
+      ]
+    },
+    {
+      "name": "oMLX",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A native macOS LLM inference server built on Apple MLX with paged SSD KV caching and continuous batching; reduces agent time-to-first-token from 30-90s to under 5s on Apple Silicon; exposes an OpenAI- and Anthropic-compatible API managed from the menu bar.",
+      "wiki_article": "radar/tools/OmlX.md",
+      "history": [
+        {
+          "date": "2026-06-24",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "SSD KV caching addresses a real TTFT gap on Apple Silicon; 17k stars and Apache-2.0, but 611 open issues and February 2026 creation date leave stability uncertain."
+        }
+      ]
+    },
+    {
+      "name": "PixelRAG",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Berkeley SkyLab/BAIR visual RAG system that renders web pages and documents as screenshots and retrieves over images directly, preserving tables, charts, and layout that HTML parsing discards; ships with a Claude Code pixelbrowse skill and a live hosted API over 8.28M Wikipedia pages.",
+      "wiki_article": "radar/tools/PixelRAG.md",
+      "history": [
+        {
+          "date": "2026-06-24",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Academic origin (Berkeley/BAIR), Apache-2.0, live API and CI signal a credible and usable project; visual-first retrieval is differentiated; no first-person production use yet."
+        }
+      ]
     }
   ]
 }
