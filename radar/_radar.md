@@ -187,6 +187,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Bruno | inner | First studied via GitHub repository (2023-11-10). Gained traction as Postman alternative following Postman free-tier restrictions. Git-native storage model is a concrete improvement over cloud-synced collections. Inner Trial reflects immediate applicability, frictionless Postman migration path, and CLI runner enabling CI integration. Remaining gate is adoption as primary API client on an active project. | [[radar/tools/Bruno]] |
 | lpassrc | inner | Auto-load block implemented and running in production; lpex global/env confirmed in active use at shell startup. lpa_env_add confirmed on write side. Write functions lpae and lpad built but not yet exercised on a live project; Adopt contingent on full write-tier production cycle. | [[radar/tools/Lpassrc]] |
 | coda-cli | inner | Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt. | [[radar/tools/CodaCli]] |
+| ponytail | inner | Installed as Claude Code plugin; ran ponytail-audit on helper/ scripts in this repo, findings applied (trimmed docstrings and loader duplication in add_blip.py and update_blip.py). First-person production use confirmed. | [[radar/tools/Ponytail]] |
 
 ### Assess
 
@@ -301,7 +302,6 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | FireRed-OpenStoryline | inner | Only open-source tool on the radar with a confirmed agent loop for video editing. MCP architecture and Claude Code-compatible Skills make it composable with existing agent infrastructure. Stays at Assess: 50 commits, no confirmed external production deployments, face/object detection absent. | [[radar/tools/FireRedOpenStoryline]] |
 | PySceneDetect | inner | Demoted from Trial: no first-person production use confirmed. Trial gate requires user own production use. | [[radar/tools/PySceneDetect]] |
 | VideoAgent | inner | MIT, 764 stars, HKUDS academic origin. Working demos on Bilibili/YouTube but all marked research-only. Four-LLM-provider hard requirement and heavy GPU+checkpoint installation. No confirmed external production deployments. | [[radar/tools/VideoAgent]] |
-| ponytail | inner | Reproducible benchmarks, 53k stars two weeks post-launch, MIT license. Inner position reflects confidence in mechanism and evidence quality; Trial gate not met -- no personal production use yet. | [[radar/tools/Ponytail]] |
 | oMLX | center | SSD KV caching addresses a real TTFT gap on Apple Silicon; 17k stars and Apache-2.0, but 611 open issues and February 2026 creation date leave stability uncertain. | [[radar/tools/OmlX]] |
 | PixelRAG | inner | Academic origin (Berkeley/BAIR), Apache-2.0, live API and CI signal a credible and usable project; visual-first retrieval is differentiated; no first-person production use yet. | [[radar/tools/PixelRAG]] |
 

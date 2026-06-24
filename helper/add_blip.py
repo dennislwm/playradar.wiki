@@ -1,20 +1,5 @@
 #!/usr/bin/env python3
-"""Add a new blip to radar/_blips.json.
-
-Usage:
-  python3 helper/add_blip.py '<json-string>'   # inline JSON string
-  python3 helper/add_blip.py <json-file>        # path to a JSON file
-
-The JSON must be a single blip object with required fields: name, quadrant,
-ring, status, description, wiki_article, and a history array with at least
-one entry.
-
-Exits 0 on success, 1 on error. Always reads the existing file before writing
-to avoid overwriting other blips.
-
-Example (inline):
-  python3 helper/add_blip.py '{"name":"My Tool","quadrant":"Tools","ring":"Assess","position":"inner","status":"active","description":"Short description.","wiki_article":"radar/tools/MyTool.md","history":[{"date":"2026-05-26","ring":"Assess","position":"inner","rationale":"Why."}]}'
-"""
+"""Add a new blip to radar/_blips.json. Args: '<json-string>' or <json-file>."""
 
 import json
 import os
@@ -30,11 +15,7 @@ if len(sys.argv) < 2:
 
 arg = sys.argv[1]
 
-if os.path.isfile(arg):
-    with open(arg) as f:
-        new_blip = json.load(f)
-else:
-    new_blip = json.loads(arg)
+new_blip = json.loads(open(arg).read()) if os.path.isfile(arg) else json.loads(arg)
 
 missing = REQUIRED_FIELDS - set(new_blip.keys())
 if missing:

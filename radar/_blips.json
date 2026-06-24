@@ -4897,7 +4897,7 @@
     {
       "name": "ponytail",
       "quadrant": "Tools",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "A Claude Code skill (npm: @dietrichgebert/ponytail) that enforces minimal code generation by installing a laziest-senior-dev constraint ladder, cutting -54% LOC, -20% cost, and -27% time on agentic benchmarks while maintaining 100% safety on an adversarial test tier.",
@@ -4908,6 +4908,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Reproducible benchmarks, 53k stars two weeks post-launch, MIT license. Inner position reflects confidence in mechanism and evidence quality; Trial gate not met -- no personal production use yet."
+        },
+        {
+          "date": "2026-06-24",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Installed as Claude Code plugin; ran ponytail-audit on helper/ scripts in this repo, findings applied (trimmed docstrings and loader duplication in add_blip.py and update_blip.py). First-person production use confirmed."
         }
       ]
     },
