@@ -1,6 +1,6 @@
 ---
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: Trial
 radar_position: inner
 title: ponytail
 ---
@@ -33,6 +33,6 @@ The largest cuts occur where the agent would otherwise reach for a third-party c
 
 ## Radar Assessment
 
-Placed in Tools/Assess because the benchmark methodology is sound and reproducible, the star count signals broad community interest, and the concept directly addresses a real over-engineering failure mode in agentic coding. Inner position reflects confidence in the mechanism. Trial gate not met -- no personal production use yet.
+Placed in Tools/Trial inner. Installed as a Claude Code plugin and used in production on this repo's helper scripts (`add_blip.py`, `update_blip.py`): `/ponytail-audit` identified bloated docstrings and a duplicated JSON loader; findings were applied, cutting 35 lines. The benchmark methodology is sound and reproducible; the 53k-star adoption signal is unusually strong for a two-week-old tool. Inner position reflects confidence in the mechanism and the quality of the evidence.
 
 **Source:** https://github.com/DietrichGebert/ponytail
