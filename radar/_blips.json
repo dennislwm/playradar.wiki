@@ -4842,6 +4842,40 @@
           "rationale": "MIT, 764 stars, HKUDS academic origin. Working demos on Bilibili/YouTube but all marked research-only. Four-LLM-provider hard requirement and heavy GPU+checkpoint installation. No confirmed external production deployments."
         }
       ]
+    },
+    {
+      "name": "Specify-Encode-Fulfill TDD Loop",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A three-phase TDD workflow for AI coding agents (Specify, Encode, Fulfill) that replaces red-green-refactor, pairing with companion review sub-skills to enforce test quality and treat test-writing difficulty as an architectural signal.",
+      "wiki_article": "radar/techniques/SpecifyEncodeFulfillTDDLoop.md",
+      "history": [
+        {
+          "date": "2026-06-23",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Concrete, actionable pattern with clear steps; inner position reflects confidence in structure despite no personal production use. Primary open question is whether companion review sub-skills justify their added round-trips."
+        }
+      ]
+    },
+    {
+      "name": "Agentic Test Pyramid",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A six-layer test strategy extending Fowler's test pyramid with a determinism axis: four cheap deterministic layers (unit, tripwires, integration, E2E) plus two non-deterministic paid layers (behavioral E2E and model-as-judge quality evals), with gates vs periodic monitoring for the expensive layers.",
+      "wiki_article": "radar/techniques/AgenticTestPyramid.md",
+      "history": [
+        {
+          "date": "2026-06-23",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Structurally clear framework solving a real gap in LLM agent testing; tripwires concept alone is immediately adoptable as a cost-free CI check for contract regressions."
+        }
+      ]
     }
   ]
 }

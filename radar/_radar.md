@@ -1,5 +1,5 @@
 ---
-generated: 2026-06-22
+generated: 2026-06-23
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -109,6 +109,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Self-Improving Agent Harness | center | Exploratory single-author experiment with reproducible metrics and a public repo; explicitly framed as intuitions/heuristics with no production use. Center because the headline finding is a cautionary one; transferable value is the supporting patterns rather than the self-improvement premise itself. | [[radar/techniques/SelfImprovingAgentHarness]] |
 | Detection-then-Identity Video Pipeline | inner | Demoted from Trial: production evidence was third-party (Ippon Technologies rugby pipeline). Trial gate requires first-person production use. | [[radar/techniques/DetectionThenIdentityVideoPipeline]] |
 | Semantic Frame Scoring | inner | Single documented personal project (nvarma.com, April 2026): CLIP on Mac M4 Pro, 10-stage pipeline producing YouTube highlight reel. No public code; residual manual editing required for narrative ordering. Pattern is evaluable with off-the-shelf libraries. | [[radar/techniques/SemanticFrameScoring]] |
+| Specify-Encode-Fulfill TDD Loop | inner | Concrete, actionable pattern with clear steps; inner position reflects confidence in structure despite no personal production use. Primary open question is whether companion review sub-skills justify their added round-trips. | [[radar/techniques/SpecifyEncodeFulfillTDDLoop]] |
+| Agentic Test Pyramid | inner | Structurally clear framework solving a real gap in LLM agent testing; tripwires concept alone is immediately adoptable as a cost-free CI check for contract regressions. | [[radar/techniques/AgenticTestPyramid]] |
 
 ## Platforms
 
