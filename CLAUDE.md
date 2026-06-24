@@ -104,6 +104,7 @@ Pass the blip JSON as an inline string — no temp files. It reads `_blips.json`
 ```
 python3 helper/update_blip.py '<json-string>'
 ```
+After any ring change, immediately update the linked wiki article: (1) set `radar_ring:` frontmatter to the new ring, (2) rewrite the `## Radar Assessment` prose to reflect the promotion rationale. `update_blip.py` only writes `_blips.json` -- the article is not auto-synced. Treat both as one atomic operation before committing.
 
 **Query blips** (read-only lookup by name, ring, quadrant, status, or keyword):
 ```
@@ -270,3 +271,10 @@ When researching an external tool for a new blip, use `/lens` first to fetch liv
 ## AskUserQuestion tool limit
 
 The `AskUserQuestion` tool has a hard maximum of **4 options per question**. Five or more options throw `InputValidationError` at runtime. If more than 4 options are needed, issue a second `AskUserQuestion` call in the same response for the remaining options — do not defer to the next turn.
+
+## ponytail
+
+ponytail (v4.8.3) is installed as a Claude Code plugin at full intensity. Available each session without activation:
+
+- `/ponytail-audit` -- whole-repo over-engineering scan; offer after significant helper script additions
+- `/ponytail-review` -- diff-scoped review; available before any commit
