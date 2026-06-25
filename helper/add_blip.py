@@ -15,7 +15,7 @@ if len(sys.argv) < 2:
 
 arg = sys.argv[1]
 
-new_blip = json.loads(open(arg).read()) if os.path.isfile(arg) else json.loads(arg)
+new_blip = json.load(open(arg)) if os.path.isfile(arg) else json.loads(arg)
 
 missing = REQUIRED_FIELDS - set(new_blip.keys())
 if missing:

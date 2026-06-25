@@ -41,7 +41,7 @@ for b in data["blips"]:
         continue
     if args.keyword:
         text = (b["name"] + " " + b.get("description", "")).lower()
-        if not all(k.lower() in text for k in args.keyword):
+        if not any(k.lower() in text for k in args.keyword):
             continue
     results.append(b)
 

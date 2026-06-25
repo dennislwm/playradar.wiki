@@ -18,7 +18,7 @@ if len(sys.argv) < 2:
     sys.exit(2)
 
 arg = sys.argv[1]
-update = json.loads(open(arg).read()) if os.path.isfile(arg) else json.loads(arg)
+update = json.load(open(arg)) if os.path.isfile(arg) else json.loads(arg)
 
 if "name" not in update:
     print("Error: 'name' is required to identify the blip.", file=sys.stderr)

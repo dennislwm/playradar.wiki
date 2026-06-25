@@ -29,7 +29,7 @@ def render_quadrant(name, grid):
     for ring in RING_ORDER:
         if ring not in grid:
             continue
-        lines.append(f"")
+        lines.append("")
         lines.append(f"  {ring}")
         blips = sorted(grid[ring], key=lambda x: POSITION_ORDER.index(x[1]) if x[1] in POSITION_ORDER else 1)
         for bname, pos in blips:
@@ -53,10 +53,6 @@ def main():
     for b in active:
         grid[b["quadrant"]][b["ring"]].append((b["name"], b.get("position", "center")))
 
-    used_rings = set()
-    for q in grid:
-        used_rings.update(grid[q].keys())
-
     rows = []
     for left_name, right_name in QUADRANTS:
         left_lines = render_quadrant(left_name, grid.get(left_name, {}))
@@ -79,12 +75,12 @@ def main():
     print(border_bot)
 
     legend_parts = []
-    if "Adopt" in used_rings or "Trial" in used_rings:
+    if any(b["ring"] in ("Adopt", "Trial") for b in active):
         legend_parts.append(f"{FILLED_SYMBOL}  Adopt / Trial")
-    if "Assess" in used_rings:
-        legend_parts.append(f"○  Assess inner")
-        legend_parts.append(f"·  Assess center")
-        legend_parts.append(f"◦  Assess outer")
+    if any(b["ring"] == "Assess" for b in active):
+        legend_parts.append("○  Assess inner")
+        legend_parts.append("·  Assess center")
+        legend_parts.append("◦  Assess outer")
     print()
     print("Legend")
     print("  " + "    ".join(legend_parts))

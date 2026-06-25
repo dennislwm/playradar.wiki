@@ -6,8 +6,8 @@ last_updated: 2026-05-19
 related: ["[[Playradar]]", "[[radar/tools/Infisical]]"]
 sources: ["https://varlock.dev/"]
 radar_quadrant: Tools
-radar_ring: Trial
-radar_position: inner
+radar_ring: retired
+radar_position: center
 ---
 
 # Varlock
@@ -59,4 +59,4 @@ brew install varlock
 
 ## Radar Assessment
 
-Varlock sits in the **Trial** ring of the **Tools** quadrant, at inner position. Production use confirmed across active projects as of 2026-05-19. The schema-first approach solves a real and growing problem — AI agents need config context but must not see secret values. Inner Trial reflects established production use, direct applicability to any project using dotenv, and strong fit with AI-assisted development workflows (Claude Code, Cursor, Codex). The remaining gate before Adopt is broader team adoption and validation across multiple project types.
+Varlock is **retired** (superseded, center position) as of 2026-06-25. It was deprecated after a full migration to lpassrc (LastPass CLI). All secrets previously held in the 1Password Varlock vault were migrated to LastPass Secure Notes; the `set -a; eval "$(lpass show --notes '<repo>/env')"` injection pattern replaced `varlock run`. The schema-first approach and AI-safe configuration model remain interesting, but the 1Password desktop app dependency and `op://` reference format proved unnecessary overhead for a solo-developer pipeline. lpassrc covers the same shell env injection use case without a schema file or external process dependency.

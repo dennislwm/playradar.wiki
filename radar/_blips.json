@@ -773,9 +773,9 @@
     {
       "name": "Varlock",
       "quadrant": "Tools",
-      "ring": "Trial",
-      "position": "inner",
-      "status": "active",
+      "ring": "retired",
+      "position": "center",
+      "status": "retired",
       "description": "A security-focused environment variable management system using declarative .env.schema files as a single source of truth, enabling AI agents to access configuration context without exposing secret values.",
       "wiki_article": "radar/tools/Varlock.md",
       "history": [
@@ -784,6 +784,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "Production use confirmed across active projects. Schema-first approach solves AI-safe configuration \u2014 agents see structure without secrets. Inner Trial reflects established production use, drop-in dotenv compatibility, and strong fit with AI-assisted development workflows. Remaining gate before Adopt is broader team adoption and validation across multiple project types."
+        },
+        {
+          "date": "2026-06-25",
+          "ring": "retired",
+          "reason": "superseded",
+          "rationale": "Deprecated on 2026-06-25 after full migration to lpassrc (LastPass CLI). All secrets previously held in 1Password Varlock vault migrated to LastPass Secure Notes. lpassrc provides the same shell env injection with no 1Password dependency and no schema file requirement."
         }
       ]
     },
@@ -4567,6 +4573,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "Auto-load block implemented and running in production; lpex global/env confirmed in active use at shell startup. lpa_env_add confirmed on write side. Write functions lpae and lpad built but not yet exercised on a live project; Adopt contingent on full write-tier production cycle."
+        },
+        {
+          "date": "2026-06-25",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Varlock (1Password-backed schema-first env manager) retired as superseded on this date, making lpassrc the sole active shell env injection tool in the pipeline. Position unchanged; conviction at inner confirmed."
         }
       ]
     },

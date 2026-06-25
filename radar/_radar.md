@@ -1,5 +1,5 @@
 ---
-generated: 2026-06-24
+generated: 2026-06-25
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -10,6 +10,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ### Adopt
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | Service-Level Objectives | inner | First studied via The New Stack article on translating failures into SLOs. Mature SRE practice introduced at Google (SRE Book, 2016) and standard in any production service with measurable user traffic by 2023. Inner Adopt reflects no novel tooling requirement and direct applicability to any monitored service stack. | [[radar/techniques/ServiceLevelObjectives]] |
@@ -17,6 +18,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Twenty Years of SRE Lessons Learned | inner | Published by Google SRE. Lessons are validated by two decades of production operations and the broader SRE community since the SRE Book (2016). Inner Adopt reflects these as baseline practices for any production engineering team, not optional improvements. Directly complements the Service-Level Objectives blip. | [[radar/techniques/TwentyYearsSRE]] |
 
 ### Trial
+
 
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
@@ -26,6 +28,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | C4 Model and Structurizr | inner | Additional source reviewed: Alex Pliutau's ITNEXT article (2024-07-29) covering C4 diagrams with the four-zoom-level model. Reinforces Trial/inner placement. No ring change. | [[radar/techniques/C4ModelStructurizr]] |
 
 ### Assess
+
 
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
@@ -117,6 +120,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ### Adopt
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | Cloudflare Email Routing | inner | First studied via Cloudflare developer documentation (2023-12-26). Free, zero-maintenance solution to a universal custom domain requirement. Inner Adopt reflects immediate, cost-free adoption for any project with a Cloudflare-managed domain — no evaluation needed. | [[radar/platforms/CloudflareEmailRouting]] |
@@ -124,11 +128,13 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ### Trial
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | Cloudflare Tunnel | inner | cloudflared running as a macOS launchd service tunneling the archiveso service in production. Trial gate cleared: deployed tunnel fronting a self-hosted service. | [[radar/platforms/CloudflareTunnel]] |
 
 ### Assess
+
 
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
@@ -179,17 +185,18 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ### Trial
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
-| Varlock | inner | Production use confirmed across active projects. Schema-first approach solves AI-safe configuration — agents see structure without secrets. Inner Trial reflects established production use, drop-in dotenv compatibility, and strong fit with AI-assisted development workflows. Remaining gate before Adopt is broader team adoption and validation across multiple project types. | [[radar/tools/Varlock]] |
 | Syncthing | inner | First studied via GitHub repository (2023-12-23). Mature FOSS project (10+ years). Inner Trial reflects straightforward installation, zero cost, and direct applicability to any self-hosted setup needing live file replication. Pairs naturally with the Personal Data Backup Pipeline blip. Remaining gate is a completed sync configuration across two active devices. | [[radar/tools/Syncthing]] |
 | OpenTelemetry Collector | inner | First studied via Nicolas Frankel's DEV Community article (2023-11-16). CNCF graduated project; standard OTel deployment pattern. Inner Trial reflects single-container Docker Compose deployment path, direct applicability to any OTel-instrumented service, and strong backend flexibility. Pairs with OpenTelemetry Git Performance blip. Remaining gate is a completed Collector deployment routing telemetry from an active service. | [[radar/tools/OpenTelemetryCollector]] |
 | Bruno | inner | First studied via GitHub repository (2023-11-10). Gained traction as Postman alternative following Postman free-tier restrictions. Git-native storage model is a concrete improvement over cloud-synced collections. Inner Trial reflects immediate applicability, frictionless Postman migration path, and CLI runner enabling CI integration. Remaining gate is adoption as primary API client on an active project. | [[radar/tools/Bruno]] |
-| lpassrc | inner | Auto-load block implemented and running in production; lpex global/env confirmed in active use at shell startup. lpa_env_add confirmed on write side. Write functions lpae and lpad built but not yet exercised on a live project; Adopt contingent on full write-tier production cycle. | [[radar/tools/Lpassrc]] |
+| lpassrc | inner | Varlock (1Password-backed schema-first env manager) retired as superseded on this date, making lpassrc the sole active shell env injection tool in the pipeline. Position unchanged; conviction at inner confirmed. | [[radar/tools/Lpassrc]] |
 | coda-cli | inner | Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt. | [[radar/tools/CodaCli]] |
 | ponytail | inner | Installed as Claude Code plugin; ran ponytail-audit on helper/ scripts in this repo, findings applied (trimmed docstrings and loader duplication in add_blip.py and update_blip.py). First-person production use confirmed. | [[radar/tools/Ponytail]] |
 
 ### Assess
+
 
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
@@ -307,6 +314,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ### Hold
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | fnox | center | AWS/GCP KMS encryption backends not in use. Runtime cloud provider fetching overlaps with Infisical roadmap. Shell env loading covered by lpassrc. No concrete gap remains. | [[radar/tools/Fnox]] |
@@ -315,17 +323,20 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ### Adopt
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | Starlette | center | Established, production-proven Python async web infrastructure. De facto base layer for FastAPI projects. No significant reservations; center position reflects its role as a foundational dependency rather than a primary selection criterion. | [[radar/languages/Starlette]] |
 
 ### Trial
 
+
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | ultralytics | inner | 58.6k stars, 403 releases, enterprise licensing, TensorRT/ONNX/Docker. Widely deployed object detection; direct video file input with structured output makes it the composable discovery layer for video pipelines. | [[radar/languages/Ultralytics]] |
 
 ### Assess
+
 
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
@@ -354,10 +365,12 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 
 ## Retired
 
+
 | Blip | Quadrant | Reason | Retired | Rationale |
 |---|---|---|---|---|
 | [dotenvx](radar/tools/Dotenvx.md) | Tools | superseded | 2026-05-27 | lpassrc covers the primary use case of injecting secrets into shell environments via LastPass vault; dotenvx encrypted-.env approach not actively used. |
 | [Architectural Decision Records (ADR)](radar/techniques/ArchitecturalDecisionRecords.md) | Techniques | table-stakes | 2026-05-19 | Table-stakes. Operational format in place in this repo; ADR practice is universally assumed, not a deliberate choice. |
+| [Varlock](radar/tools/Varlock.md) | Tools | superseded | 2026-06-25 | Deprecated on 2026-06-25 after full migration to lpassrc (LastPass CLI). All secrets previously held in 1Password Varlock vault migrated to LastPass Secure Notes. lpassrc provides the same shell env injection with no 1Password dependency and no schema file requirement. |
 | [Continuous Integration](radar/techniques/ContinuousIntegration.md) | Techniques | table-stakes | 2026-05-27 | CI is a universal prerequisite for software development; no longer a deliberate architectural choice. |
 | [REST API Design Best Practices](radar/techniques/RESTAPIDesign.md) | Techniques | table-stakes | 2026-05-27 | A reference standard assumed in API design; not an active technology choice on the radar. |
 | [Twelve-Factor App](radar/techniques/TwelveFactorApp.md) | Techniques | table-stakes | 2026-05-27 | Foundational background knowledge assumed in all modern cloud-native development; no longer a deliberate radar choice. |
