@@ -4962,6 +4962,74 @@
           "rationale": "Academic origin (Berkeley/BAIR), Apache-2.0, live API and CI signal a credible and usable project; visual-first retrieval is differentiated; no first-person production use yet."
         }
       ]
+    },
+    {
+      "name": "Prompt Injection as Role Confusion",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "ICML 2026 theoretical framework reframing prompt injection as role confusion: LLMs identify roles via style rather than hard boundaries, enabling CoT Forgery attacks that reached 60% success against frontier models.",
+      "wiki_article": "radar/techniques/PromptInjectionAsRoleConfusion.md",
+      "history": [
+        {
+          "date": "2026-06-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "ICML 2026 peer-reviewed framework. Role probes and CoT Forgery attack are empirically grounded and directly relevant to any LLM agent with tool use or multi-turn reasoning."
+        }
+      ]
+    },
+    {
+      "name": "AgentsView",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local-first analytics platform for coding agents. Pre-indexes Claude Code and 20+ other agent session logs into SQLite for sub-second token usage and cost reports. Positioned as a 100x faster alternative to ccusage.",
+      "wiki_article": "radar/tools/AgentsView.md",
+      "history": [
+        {
+          "date": "2026-06-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Solves real friction of slow session-history querying in ccusage. Local-first SQLite design, no cloud dependency, multi-agent support across Claude Code, Codex, Amp, and others."
+        }
+      ]
+    },
+    {
+      "name": "Claude Code Undocumented Configuration",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Configuration surface discovered by reading the Claude Code source: hook response fields (updatedInput, permissionDecision, once/async flags), skill frontmatter extensions (model, effort, hooks, agent), agent config, and auto-mode environment strings.",
+      "wiki_article": "radar/techniques/ClaudeCodeUndocumentedConfiguration.md",
+      "history": [
+        {
+          "date": "2026-06-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Undocumented fields materially extend what is achievable with hooks and skills. updatedInput enables pre-processing tool calls; once:true enables single-fire hooks; effort enables per-skill thinking depth control."
+        }
+      ]
+    },
+    {
+      "name": "Karpathy LLM Coding Guidelines",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A single CLAUDE.md file encoding four behavioral guardrails against LLM coding pitfalls (over-engineering, silent assumptions, scope creep, unverified completion), derived from Andrej Karpathy's observations. 181k GitHub stars as of 2026-06-25.",
+      "wiki_article": "radar/techniques/KarpathyLLMCodingGuidelines.md",
+      "history": [
+        {
+          "date": "2026-06-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Four concrete principles (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution) directly address the most common LLM-assisted coding failure modes. 181k stars reflects broad adoption."
+        }
+      ]
     }
   ]
 }

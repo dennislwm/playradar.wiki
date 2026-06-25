@@ -115,6 +115,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Specify-Encode-Fulfill TDD Loop | inner | Concrete, actionable pattern with clear steps; inner position reflects confidence in structure despite no personal production use. Primary open question is whether companion review sub-skills justify their added round-trips. | [[radar/techniques/SpecifyEncodeFulfillTDDLoop]] |
 | Agentic Test Pyramid | inner | Structurally clear framework solving a real gap in LLM agent testing; tripwires concept alone is immediately adoptable as a cost-free CI check for contract regressions. | [[radar/techniques/AgenticTestPyramid]] |
 | Local Voice Assistant Pipeline | outer | Well-documented pattern with stable open-source components, but the default config calls OpenAI and the fully local path requires non-trivial integration of five tools with hardware sizing decisions. | [[radar/techniques/LocalVoiceAssistantPipeline]] |
+| Prompt Injection as Role Confusion | inner | ICML 2026 peer-reviewed framework. Role probes and CoT Forgery attack are empirically grounded and directly relevant to any LLM agent with tool use or multi-turn reasoning. | [[radar/techniques/PromptInjectionAsRoleConfusion]] |
+| Claude Code Undocumented Configuration | inner | Undocumented fields materially extend what is achievable with hooks and skills. updatedInput enables pre-processing tool calls; once:true enables single-fire hooks; effort enables per-skill thinking depth control. | [[radar/techniques/ClaudeCodeUndocumentedConfiguration]] |
+| Karpathy LLM Coding Guidelines | inner | Four concrete principles (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution) directly address the most common LLM-assisted coding failure modes. 181k stars reflects broad adoption. | [[radar/techniques/KarpathyLLMCodingGuidelines]] |
 
 ## Platforms
 
@@ -311,6 +314,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | VideoAgent | inner | MIT, 764 stars, HKUDS academic origin. Working demos on Bilibili/YouTube but all marked research-only. Four-LLM-provider hard requirement and heavy GPU+checkpoint installation. No confirmed external production deployments. | [[radar/tools/VideoAgent]] |
 | oMLX | center | SSD KV caching addresses a real TTFT gap on Apple Silicon; 17k stars and Apache-2.0, but 611 open issues and February 2026 creation date leave stability uncertain. | [[radar/tools/OmlX]] |
 | PixelRAG | inner | Academic origin (Berkeley/BAIR), Apache-2.0, live API and CI signal a credible and usable project; visual-first retrieval is differentiated; no first-person production use yet. | [[radar/tools/PixelRAG]] |
+| AgentsView | inner | Solves real friction of slow session-history querying in ccusage. Local-first SQLite design, no cloud dependency, multi-agent support across Claude Code, Codex, Amp, and others. | [[radar/tools/AgentsView]] |
 
 ### Hold
 
