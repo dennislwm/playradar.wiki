@@ -82,6 +82,14 @@ Each radar article must include:
 - Frontmatter fields: `radar_quadrant`, `radar_ring`, `radar_position`
 - A `## Radar Assessment` prose section explaining the placement in flat, encyclopedic tone.
 
+**Audience:** Write for a slightly technical product manager. Lead with the problem, describe outcomes rather than mechanics, be specific and verbose enough to convey real value. Never leave scaffolding labels (e.g. "plain language:", "e.g.:") visible in the final prose.
+
+**References:** Every verifiable factual claim must have an inline anchored markdown link. Use reference-style links (`[anchor text][ref]`) with all definitions in a `## References` section at the bottom. Do not write claims that cannot be sourced.
+
+**No duplicate anchors:** Each reference anchor may appear only once in the article body (first meaningful use). Subsequent references to the same URL become plain text.
+
+**Show structure before writing:** Before creating or editing any article file, present the complete final structure as a code block for user approval. Only write the file after confirmation.
+
 ### Blip schema (`radar/_blips.json`)
 
 Always read `_blips.json` before writing — never overwrite other blips.

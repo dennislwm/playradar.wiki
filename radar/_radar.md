@@ -1,5 +1,5 @@
 ---
-generated: 2026-06-25
+generated: 2026-06-26
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -118,6 +118,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Prompt Injection as Role Confusion | inner | ICML 2026 peer-reviewed framework. Role probes and CoT Forgery attack are empirically grounded and directly relevant to any LLM agent with tool use or multi-turn reasoning. | [[radar/techniques/PromptInjectionAsRoleConfusion]] |
 | Claude Code Undocumented Configuration | inner | Undocumented fields materially extend what is achievable with hooks and skills. updatedInput enables pre-processing tool calls; once:true enables single-fire hooks; effort enables per-skill thinking depth control. | [[radar/techniques/ClaudeCodeUndocumentedConfiguration]] |
 | Karpathy LLM Coding Guidelines | inner | Four concrete principles (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution) directly address the most common LLM-assisted coding failure modes. 181k stars reflects broad adoption. | [[radar/techniques/KarpathyLLMCodingGuidelines]] |
+| Geospatial MCP for AI Planning |  | Confirmed pain point from itinerary planning: Claude cannot parse JS-rendered map UIs and training-data ETAs are unreliable. Architecture is sound but no end-to-end production validation yet. | [[radar/techniques/GeospatialMCPforAIPlanning]] |
+| scaffold-docs-skill |  | Sound human-in-the-loop documentation pattern; early-stage with 78 stars and no releases. Not yet used in this pipeline. | [[radar/techniques/ScaffoldDocsSkill]] |
+| Physical Collection QR Label Pipeline | inner | All components verified individually but full pipeline not yet assembled or run against a real collection. | [[radar/techniques/PhysicalCollectionQRLabelPipeline]] |
 
 ## Platforms
 
@@ -315,6 +318,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | oMLX | center | SSD KV caching addresses a real TTFT gap on Apple Silicon; 17k stars and Apache-2.0, but 611 open issues and February 2026 creation date leave stability uncertain. | [[radar/tools/OmlX]] |
 | PixelRAG | inner | Academic origin (Berkeley/BAIR), Apache-2.0, live API and CI signal a credible and usable project; visual-first retrieval is differentiated; no first-person production use yet. | [[radar/tools/PixelRAG]] |
 | AgentsView | inner | Solves real friction of slow session-history querying in ccusage. Local-first SQLite design, no cloud dependency, multi-agent support across Claude Code, Codex, Amp, and others. | [[radar/tools/AgentsView]] |
+| TREK |  | Well-maintained (7.2k stars, v3.1.2 June 2026) with a built-in MCP server relevant to AI-assisted itinerary planning. No first-person production use yet. | [[radar/tools/Trek]] |
+| hasp |  | Addresses confirmed credential exposure risk in AI-assisted development. Credible security design (Argon2id, AEAD, SLSA provenance). No first-person production use yet. | [[radar/tools/Hasp]] |
 
 ### Hold
 
