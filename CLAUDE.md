@@ -245,19 +245,22 @@ implementation.
    was inferred and get confirmation before proceeding. If no blip-name was
    given and none can be inferred from the session, stop and ask -- this
    command never scaffolds untethered from a blip.
-2. Verify no existing wiki: check `../<name>.wiki` does not already exist.
-   If it does, stop and report.
+2. Verify no existing wiki: check `../<prefix><name>.wiki` does not already
+   exist. If it does, stop and report.
 3. Resolve the GitHub owner from this repo's own remote (`git remote -v`,
    parse the owner segment) -- never hardcode an owner name in the generated
    file.
 4. Default the numeric prefix to `13`, matching every existing sibling
-   implementation project (`13pylabel`, `13pynanoclip`, etc.).
+   implementation project (`13pylabel`, `13pynanoclip`, etc.). The prefix is
+   a local folder-naming convention only -- it never appears in the GitHub
+   repo name (`13pylabel` local folder maps to `github.com/<owner>/pylabel`,
+   confirmed via that repo's own `git remote -v`).
 5. Draft `<prefix><name>.wiki/CLAUDE.md` from the template at
    `../13pylabel.wiki/CLAUDE.md`, substituting:
    - Project context: the blip's description, its wiki article link
      (`https://github.com/<owner>/playradar/wiki/<ArticleFilename>`), and
      the sibling implementation repo reference
-     (`https://github.com/<owner>/<prefix><name>`)
+     (`https://github.com/<owner>/<name>` -- no prefix)
    - ADR format link: `https://github.com/<owner>/playradar/wiki/ADR`
    - All `13pylabel`-specific and domain-specific sections (rung-2 extension
      points, `add-table`/`check-table` commands) dropped -- the standard
