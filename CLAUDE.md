@@ -4,18 +4,6 @@ Project-level rules for all agents working in this wiki.
 
 ---
 
-## Project context
-
-This radar tracks a personal video processing pipeline as its primary domain of active research. The pipeline architecture:
-
-- **Stage 1 (discovery):** Ultralytics YOLO + DeepFace -- Detection-then-Identity Video Pipeline pattern
-- **Stage 2 (editing):** FireRed-OpenStoryline -- agentic editing via Claude Code Skills
-- **Optional scoring layer:** PySceneDetect + CLIP + OpenCV quality filters -- Semantic Frame Scoring pattern
-
-When assessing new tools or techniques in the video domain, evaluate fit against this pipeline. Known blip cluster: Ultralytics, DeepFace, FireRed-OpenStoryline, CLIP, PySceneDetect, VideoAgent, PySlowFast, Detection-then-Identity Video Pipeline, Semantic Frame Scoring.
-
----
-
 ## Bookmarks source
 
 Bookmarks file: `api/bookmarks.json` in the `dennislwm/playboard` GitHub repository.
@@ -246,6 +234,44 @@ Rules:
 - Retired blips are omitted.
 - Note: `/wiki-lite` has been merged into `/wiki` — all commands use `/wiki`.
 
+## `/wiki scaffold <name> [blip-name]` command
+
+Scaffolds a sibling project wiki when a blip graduates from radar entry to
+implementation.
+
+1. Resolve the blip: if `blip-name` is given, verify it exists via
+   `python3 helper/query_blips.py --name "<blip-name>"`. If omitted, use the
+   most recently discussed blip in the current session -- state which blip
+   was inferred and get confirmation before proceeding. If no blip-name was
+   given and none can be inferred from the session, stop and ask -- this
+   command never scaffolds untethered from a blip.
+2. Verify no existing wiki: check `../<name>.wiki` does not already exist.
+   If it does, stop and report.
+3. Resolve the GitHub owner from this repo's own remote (`git remote -v`,
+   parse the owner segment) -- never hardcode an owner name in the generated
+   file.
+4. Default the numeric prefix to `13`, matching every existing sibling
+   implementation project (`13pylabel`, `13pynanoclip`, etc.).
+5. Draft `<prefix><name>.wiki/CLAUDE.md` from the template at
+   `../13pylabel.wiki/CLAUDE.md`, substituting:
+   - Project context: the blip's description, its wiki article link
+     (`https://github.com/<owner>/playradar/wiki/<ArticleFilename>`), and
+     the sibling implementation repo reference
+     (`https://github.com/<owner>/<prefix><name>`)
+   - ADR format link: `https://github.com/<owner>/playradar/wiki/ADR`
+   - All `13pylabel`-specific and domain-specific sections (rung-2 extension
+     points, `add-table`/`check-table` commands) dropped -- the standard
+     Requirements/Decisions/Conventions/Tests/Deferred/Implementation
+     structure only. Domain-specific commands get added later by the agent
+     working in that wiki, once a repeatable workflow actually emerges.
+6. Present the full final prefix + folder name + file content as a code
+   block per the existing "show structure before writing" rule -- this is
+   also where the user confirms or overrides the `13` prefix default. No
+   separate prefix-confirmation step.
+7. On confirmation: `mkdir` the folder and write the file. Do not `git init`
+   or configure a remote -- that is left to whatever agent works in the new
+   folder later.
+
 ## Article naming convention
 
 Article filenames use the title in CamelCase without spaces. For tools whose display names contain dots, slashes, `@`, or other non-alphanumeric characters, convert the full name to CamelCase for the filename only.
@@ -267,6 +293,8 @@ Do this during the research phase, before drafting. Do not write claims that hav
 `WebSearch` (`web_search_20250305`) returns API Error 400 on claude-sonnet-4-6 -- the tool type is not supported at the model level.
 
 Workaround: use WebFetch on `https://html.duckduckgo.com/html/?q=<url-encoded-query>`. Returns plain HTML with search results. Google via WebFetch returns an error page. DuckDuckGo HTML is confirmed working.
+
+Use the **WebFetch tool** directly for this -- never Bash with curl. Bash/curl web fetch calls are rejected by the user.
 
 ## `/lens` + `/wiki` workflow for external tools
 

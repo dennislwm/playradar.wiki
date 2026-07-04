@@ -5094,7 +5094,7 @@
     {
       "name": "Physical Collection QR Label Pipeline",
       "quadrant": "Techniques",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "A pipeline that exports a card catalog, encodes identity and obfuscated pricing into a deterministic QR code per card, and prints to a WiFi thermal label printer with no manual steps.",
@@ -5105,6 +5105,46 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "All components verified individually but full pipeline not yet assembled or run against a real collection."
+        },
+        {
+          "date": "2026-06-29",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Path C pipeline assembled and validated end-to-end on dbmacm3. Implementation (github.com/dennislwm/pylabel) ships as a standalone Python project with Makefile, test suite, two calibrated templates (Avery 6572 letter, Avery L7161 A4), and a confirmed default CUPS printer. make run exports card catalog via Coda CLI, generates QR codes with Segno, renders label sheet via WeasyPrint, and submits to HP LaserJet M211dw in one command."
+        }
+      ]
+    },
+    {
+      "name": "OpenMontage",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source agentic video production system that turns natural language prompts into finished videos. Operates through AI coding assistants (Claude Code, Cursor, Copilot) and handles research, scripting, asset generation, editing, and Remotion-based composition. 12 pipelines, 52 tools, 500+ agent skills.",
+      "wiki_article": "radar/tools/OpenMontage.md",
+      "history": [
+        {
+          "date": "2026-06-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong community traction (27K stars in 3 months) and working multi-provider demos verify it is a live, usable project directly relevant to the video production pipeline domain. Ring stays at Assess; no confirmed first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Personal Video Processing Pipeline",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Three-stage composition pattern for personal video editing: YOLO+DeepFace discovery, FireRed-OpenStoryline agentic editing, and an optional PySceneDetect+CLIP scoring layer. Documents rejected alternatives (edit-mind, sentrysearch, PySlowFast, VideoAgent) as a decision record.",
+      "wiki_article": "radar/techniques/PersonalVideoProcessingPipeline.md",
+      "history": [
+        {
+          "date": "2026-07-04",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial."
         }
       ]
     }

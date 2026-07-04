@@ -1,5 +1,5 @@
 ---
-generated: 2026-06-26
+generated: 2026-07-04
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -26,6 +26,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Terraform Testing | inner | First studied via Mattias Åslund's blog (2023-12-26). Native terraform test (1.6, late 2023) removed the primary barrier to entry. Inner Trial reflects a clear low-friction path for any team on Terraform 1.6+ and direct applicability to any infrastructure codebase lacking automated validation. Remaining gate is at least one module covered by terraform test running in CI. | [[radar/techniques/TerraformTesting]] |
 | k3s on Oracle Cloud Free Tier | center | First studied via Lorenzo Garuti's GitHub Pages article (2023-11-04). Oracle Cloud Always Free tier is more generous than AWS/GCP equivalents; k3s passes full Kubernetes conformance. Center Trial reflects a clear, documented trial path held by ARM64 architecture constraint (some images lack ARM builds) and Oracle Cloud account requirement. Remaining gate is a completed deployment running at least one personal workload. | [[radar/techniques/K3sOracleCloud]] |
 | C4 Model and Structurizr | inner | Additional source reviewed: Alex Pliutau's ITNEXT article (2024-07-29) covering C4 diagrams with the four-zoom-level model. Reinforces Trial/inner placement. No ring change. | [[radar/techniques/C4ModelStructurizr]] |
+| Physical Collection QR Label Pipeline | inner | Path C pipeline assembled and validated end-to-end on dbmacm3. Implementation (github.com/dennislwm/pylabel) ships as a standalone Python project with Makefile, test suite, two calibrated templates (Avery 6572 letter, Avery L7161 A4), and a confirmed default CUPS printer. make run exports card catalog via Coda CLI, generates QR codes with Segno, renders label sheet via WeasyPrint, and submits to HP LaserJet M211dw in one command. | [[radar/techniques/PhysicalCollectionQRLabelPipeline]] |
 
 ### Assess
 
@@ -120,7 +121,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Karpathy LLM Coding Guidelines | inner | Four concrete principles (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution) directly address the most common LLM-assisted coding failure modes. 181k stars reflects broad adoption. | [[radar/techniques/KarpathyLLMCodingGuidelines]] |
 | Geospatial MCP for AI Planning |  | Confirmed pain point from itinerary planning: Claude cannot parse JS-rendered map UIs and training-data ETAs are unreliable. Architecture is sound but no end-to-end production validation yet. | [[radar/techniques/GeospatialMCPforAIPlanning]] |
 | scaffold-docs-skill |  | Sound human-in-the-loop documentation pattern; early-stage with 78 stars and no releases. Not yet used in this pipeline. | [[radar/techniques/ScaffoldDocsSkill]] |
-| Physical Collection QR Label Pipeline | inner | All components verified individually but full pipeline not yet assembled or run against a real collection. | [[radar/techniques/PhysicalCollectionQRLabelPipeline]] |
+| Personal Video Processing Pipeline | inner | Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial. | [[radar/techniques/PersonalVideoProcessingPipeline]] |
 
 ## Platforms
 
@@ -320,6 +321,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | AgentsView | inner | Solves real friction of slow session-history querying in ccusage. Local-first SQLite design, no cloud dependency, multi-agent support across Claude Code, Codex, Amp, and others. | [[radar/tools/AgentsView]] |
 | TREK |  | Well-maintained (7.2k stars, v3.1.2 June 2026) with a built-in MCP server relevant to AI-assisted itinerary planning. No first-person production use yet. | [[radar/tools/Trek]] |
 | hasp |  | Addresses confirmed credential exposure risk in AI-assisted development. Credible security design (Argon2id, AEAD, SLSA provenance). No first-person production use yet. | [[radar/tools/Hasp]] |
+| OpenMontage | inner | Strong community traction (27K stars in 3 months) and working multi-provider demos verify it is a live, usable project directly relevant to the video production pipeline domain. Ring stays at Assess; no confirmed first-person production use. | [[radar/tools/OpenMontage]] |
 
 ### Hold
 
