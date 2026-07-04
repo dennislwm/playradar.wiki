@@ -256,17 +256,25 @@ implementation.
    repo name (`13pylabel` local folder maps to `github.com/<owner>/pylabel`,
    confirmed via that repo's own `git remote -v`).
 5. Draft `<prefix><name>.wiki/CLAUDE.md` from the template at
-   `../13pylabel.wiki/CLAUDE.md`, substituting:
+   `../13pynanoclip.wiki/CLAUDE.md`, substituting:
    - Project context: the blip's description, its wiki article link
      (`https://github.com/<owner>/playradar/wiki/<ArticleFilename>`), and
      the sibling implementation repo reference
      (`https://github.com/<owner>/<name>` -- no prefix)
    - ADR format link: `https://github.com/<owner>/playradar/wiki/ADR`
-   - All `13pylabel`-specific and domain-specific sections (rung-2 extension
-     points, `add-table`/`check-table` commands) dropped -- the standard
-     Requirements/Decisions/Conventions/Tests/Deferred/Implementation
-     structure only. Domain-specific commands get added later by the agent
-     working in that wiki, once a repeatable workflow actually emerges.
+   - `create` subcommand: replace every `13pynanoclip` reference with
+     `<prefix><name>` (folder path) or `<name>` (bare GitHub repo name), so
+     it scaffolds this project's own sibling implementation repo. Keep the
+     layout Python-specific (`app/`, `tests/`, `Pipfile`, `.gitignore`,
+     `README.md`) and the `make-framework` agent invocation as-is.
+   - Session-start command line: always list `create` alongside `triage` |
+     `add req` | `add test`.
+   - Any remaining domain-specific sections (rung-2 extension points,
+     `add-table`/`check-table` commands from older projects like 13pylabel)
+     dropped -- the standard Requirements/Decisions/Conventions/Tests/
+     Deferred/Implementation structure only. Domain-specific commands get
+     added later by the agent working in that wiki, once a repeatable
+     workflow actually emerges.
 6. Present the full final prefix + folder name + file content as a code
    block per the existing "show structure before writing" rule -- this is
    also where the user confirms or overrides the `13` prefix default. No
