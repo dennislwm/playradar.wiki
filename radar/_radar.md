@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-04
+generated: 2026-07-06
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -119,7 +119,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Prompt Injection as Role Confusion | inner | ICML 2026 peer-reviewed framework. Role probes and CoT Forgery attack are empirically grounded and directly relevant to any LLM agent with tool use or multi-turn reasoning. | [[radar/techniques/PromptInjectionAsRoleConfusion]] |
 | Claude Code Undocumented Configuration | inner | Undocumented fields materially extend what is achievable with hooks and skills. updatedInput enables pre-processing tool calls; once:true enables single-fire hooks; effort enables per-skill thinking depth control. | [[radar/techniques/ClaudeCodeUndocumentedConfiguration]] |
 | Karpathy LLM Coding Guidelines | inner | Four concrete principles (Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution) directly address the most common LLM-assisted coding failure modes. 181k stars reflects broad adoption. | [[radar/techniques/KarpathyLLMCodingGuidelines]] |
-| Geospatial MCP for AI Planning |  | Confirmed pain point from itinerary planning: Claude cannot parse JS-rendered map UIs and training-data ETAs are unreliable. Architecture is sound but no end-to-end production validation yet. | [[radar/techniques/GeospatialMCPforAIPlanning]] |
+| Geospatial MCP for AI Planning |  | Validation attempt against a real itinerary problem surfaced concrete failures: a free geocoder missing a real business, a public routing demo silently substituting driving speed for a walking-profile request, inconsistent access to a keyed API across client environments, and a working correctly-configured lookup that still understated an actual walk by roughly half. Ring unchanged -- findings argue for continued caution, not promotion to Trial. | [[radar/techniques/GeospatialMCPforAIPlanning]] |
 | scaffold-docs-skill |  | Sound human-in-the-loop documentation pattern; early-stage with 78 stars and no releases. Not yet used in this pipeline. | [[radar/techniques/ScaffoldDocsSkill]] |
 | Personal Video Processing Pipeline | inner | Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial. | [[radar/techniques/PersonalVideoProcessingPipeline]] |
 

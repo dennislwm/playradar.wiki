@@ -234,7 +234,7 @@ Rules:
 - Retired blips are omitted.
 - Note: `/wiki-lite` has been merged into `/wiki` — all commands use `/wiki`.
 
-## `/wiki scaffold <name> [blip-name]` command
+## `/wiki ladder <name> [blip-name]` command
 
 Scaffolds a sibling project wiki when a blip graduates from radar entry to
 implementation.
@@ -244,9 +244,10 @@ implementation.
    most recently discussed blip in the current session -- state which blip
    was inferred and get confirmation before proceeding. If no blip-name was
    given and none can be inferred from the session, stop and ask -- this
-   command never scaffolds untethered from a blip.
+   command never builds a ladder untethered from a blip.
 2. Verify no existing wiki: check `../<prefix><name>.wiki` does not already
-   exist. If it does, stop and report.
+   exist. If it does, stop and report -- use `/wiki ladder <path>` instead
+   to audit or extend it.
 3. Resolve the GitHub owner from this repo's own remote (`git remote -v`,
    parse the owner segment) -- never hardcode an owner name in the generated
    file.
@@ -255,20 +256,21 @@ implementation.
    a local folder-naming convention only -- it never appears in the GitHub
    repo name (`13pylabel` local folder maps to `github.com/<owner>/pylabel`,
    confirmed via that repo's own `git remote -v`).
-5. Draft `<prefix><name>.wiki/CLAUDE.md` from the template at
-   `../13pynanoclip.wiki/CLAUDE.md`, substituting:
+5. Draft `<prefix><name>.wiki/CLAUDE.md` from the canonical template at
+   `../02claude-code/.claude/templates/wiki-project-CLAUDE.md`, substituting
+   every `<name>`, `<owner>`, and `<prefix>` placeholder directly:
    - Project context: the blip's description, its wiki article link
      (`https://github.com/<owner>/playradar/wiki/<ArticleFilename>`), and
      the sibling implementation repo reference
      (`https://github.com/<owner>/<name>` -- no prefix)
    - ADR format link: `https://github.com/<owner>/playradar/wiki/ADR`
-   - `create` subcommand: replace every `13pynanoclip` reference with
-     `<prefix><name>` (folder path) or `<name>` (bare GitHub repo name), so
-     it scaffolds this project's own sibling implementation repo. Keep the
-     layout Python-specific (`app/`, `tests/`, `Pipfile`, `.gitignore`,
-     `README.md`) and the `make-framework` agent invocation as-is.
-   - Session-start command line: always list `create` alongside `triage` |
-     `add req` | `add test`.
+   - The canonical template's `create scaffold` and `check scaffold`
+     subcommands are already fully defined (Python layout: `app/`, `tests/`,
+     `Pipfile`, `.gitignore`, `README.md`; `make-framework` agent
+     invocation) -- keep as-is, no rewriting needed.
+   - Session-start command line already lists `create scaffold` and
+     `check scaffold` alongside `triage` | `add req` | `add test` -- keep
+     as-is.
    - Any remaining domain-specific sections (rung-2 extension points,
      `add-table`/`check-table` commands from older projects like 13pylabel)
      dropped -- the standard Requirements/Decisions/Conventions/Tests/
@@ -282,6 +284,55 @@ implementation.
 7. On confirmation: `mkdir` the folder and write the file. Do not `git init`
    or configure a remote -- that is left to whatever agent works in the new
    folder later.
+
+## `/wiki ladder <path>` command
+
+Audits an *existing* wiki's CLAUDE.md against the canonical template, and
+extends it in the same flow if gaps are found and confirmed. One command,
+not a separate check-then-create pair -- follows the same discover -\>
+present -\> confirm -\> write pattern used everywhere else in this file.
+
+1. Verify `<path>/CLAUDE.md` exists. If not, stop and report -- nothing to
+   audit.
+2. Determine applicability: does the target have real ongoing implementation
+   surface (multiple scripts, an active pipeline, a spec/plan document) that
+   the canonical template would meaningfully track? If not -- personal-wiki
+   pattern by design (e.g. `20itinerary.wiki`, which intentionally uses the
+   generic `/wiki` skill taxonomy instead) -- report "not applicable" and
+   stop here. Never treat template-absence as a gap on a wiki that was never
+   meant to have it.
+3. If applicable, read the canonical template at
+   `../02claude-code/.claude/templates/wiki-project-CLAUDE.md` and the
+   target's CLAUDE.md side by side. Compare:
+   - Presence of `Requirements.md` / `Decisions.md` + `decisions/` /
+     `Conventions.md` / `Tests.md` / `Deferred.md` / `Implementation.md` /
+     `Home.md` -- or functional equivalents already doing that job under a
+     different name (e.g. an existing spec doc with task/status tables)
+   - Presence of `create scaffold` / `check scaffold` / `triage` /
+     `add req` / `add test` subcommands in the target's own CLAUDE.md
+   - Any project document (spec, plan, schema reference) that exists in the
+     repo but isn't surfaced or pointed to from CLAUDE.md
+   - Wording drift from the canonical template's phrasing not explained by a
+     documented project-specific reason
+4. Present findings as a gap table (`Gap | Canonical expectation | Target's
+   actual state`), then the proposed **CLAUDE.md-only** additions as a diff:
+   a wiki-structure table naming what each canonical file is for, an updated
+   session-start command line, and pointers to any project document or tool
+   not currently surfaced. Per "show structure before writing," this is the
+   confirmation point.
+5. This command **only ever writes the target's `CLAUDE.md`**. It never
+   creates `Requirements.md`, `Decisions.md`, `Tests.md`, or any other file
+   -- bulk-generating those from existing content is premature scaffolding.
+   Those files come into existence later, on their own triggers:
+   - `Requirements.md` / `Tests.md`: created on first real `add req` /
+     `add test` call for this wiki (the command creates the file with a
+     header row if it doesn't exist yet, then appends the row).
+   - `Decisions.md` / `Conventions.md` / `Deferred.md` / `Implementation.md`
+     / `Home.md`: no dedicated creation command -- they come into existence
+     the first time the "Wiki artifact placement" ladder actually routes
+     real content to them during real work, per that section's rungs.
+   Declining the confirmation in step 4 is a valid, complete outcome -- the
+   audit stands on its own.
 
 ## Article naming convention
 

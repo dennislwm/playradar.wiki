@@ -5043,6 +5043,11 @@
           "date": "2026-06-26",
           "ring": "Assess",
           "rationale": "Confirmed pain point from itinerary planning: Claude cannot parse JS-rendered map UIs and training-data ETAs are unreliable. Architecture is sound but no end-to-end production validation yet."
+        },
+        {
+          "date": "2026-07-06",
+          "ring": "Assess",
+          "rationale": "Validation attempt against a real itinerary problem surfaced concrete failures: a free geocoder missing a real business, a public routing demo silently substituting driving speed for a walking-profile request, inconsistent access to a keyed API across client environments, and a working correctly-configured lookup that still understated an actual walk by roughly half. Ring unchanged -- findings argue for continued caution, not promotion to Trial."
         }
       ]
     },
