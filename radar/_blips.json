@@ -816,7 +816,7 @@
       "ring": "Assess",
       "position": "inner",
       "status": "active",
-      "description": "An open-source AWS emulator built with Quarkus Native; wire-compatible with LocalStack (same port, credentials), 138x faster startup, MIT licensed with no auth token or feature gating.",
+      "description": "An open-source AWS emulator built with Quarkus Native; wire-compatible with LocalStack (same port, credentials), 138x faster startup, MIT licensed with no auth token or feature gating. 68 AWS services as of 2026-07-11; no VPC Lattice support.",
       "wiki_article": "radar/tools/Floci.md",
       "history": [
         {
@@ -824,6 +824,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "First studied via floci.io. LocalStack previously used. LocalStack auth-token requirement (March 2026) makes Floci the natural free replacement. Inner position reflects near-zero migration cost (wire-compatible, same port and credentials), MIT licence, and direct applicability to existing AWS local development setups. Remaining gate is a completed substitution on an active project."
+        },
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Service coverage grew from 45 to 68 AWS services since first study (2026-05-19). Confirmed via GitHub repo (README + code search) that VPC Lattice is not supported; networking coverage stops at Route53, Cloud Map, ELB v2, CloudFront, and API Gateway. Ring and position unchanged, this is a data refresh, not a promotion."
         }
       ]
     },
@@ -1323,6 +1329,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "First studied via martinfowler.com memo #8 (2023-11-30). High signal quality from a credible platform; conservative practitioner perspective that notes failures as carefully as successes. Inner position reflects direct relevance to any LLM-integrated workflow and complementarity with AI Conversation Types and Structured-Prompt-Driven Development already on the radar."
+        },
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reviewed a later memo in the series on local-model viability for coding (Qwen3.6 35B as current best compromise; still not plug-and-play). No first-person production use of local models, so ring and position are unchanged at Assess/inner \u2014 this is additional signal within the already-tracked series, not a new trial path."
         }
       ]
     },
@@ -5150,6 +5162,109 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial."
+        }
+      ]
+    },
+    {
+      "name": "herdr",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Terminal-based multiplexer for supervising multiple coding agent sessions from one interface.",
+      "wiki_article": "radar/tools/Herdr.md",
+      "history": [
+        {
+          "date": "2026-07-09",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong open-source traction (14k+ stars, actively maintained) but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "OfficeCLI",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Single-binary CLI letting AI agents read, edit, and generate Word/Excel/PowerPoint files without an Office installation.",
+      "wiki_article": "radar/tools/OfficeCLI.md",
+      "history": [
+        {
+          "date": "2026-07-09",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Fills agent-native office-automation gap with solid traction (11.7k stars) but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Rayfish",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Peer-to-peer mesh VPN built on iroh with no server or setup required; devices join a private mesh and connect directly.",
+      "wiki_article": "radar/platforms/Rayfish.md",
+      "history": [
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Young project (created 2026-06-22, 391 GitHub stars, actively pushed) offering a serverless alternative to NetBird-style mesh VPNs. No first-person production use yet, so center position pending maturity signal."
+        }
+      ]
+    },
+    {
+      "name": "AWS Best Practices Skill",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Unofficial, source-linked AWS best-practices catalog for 208 services organized by Well-Architected pillar, packaged as a Claude Code / Codex skill.",
+      "wiki_article": "radar/tools/AWSBestPracticesSkill.md",
+      "history": [
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Unofficial community skill with unusually disciplined sourcing (every recommendation links to official AWS docs), automated staleness refresh, and active maintenance (34 stars, MIT, 0 open issues). No first-person production use yet, so Assess; inner reflects direct complementarity with the existing Claude Code skill ecosystem and low-friction trial path."
+        }
+      ]
+    },
+    {
+      "name": "AWS VPC Lattice",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Fully managed AWS application-networking service for cross-VPC, cross-account service discovery and connectivity, using link-local addressing to avoid overlapping-CIDR conflicts; complements PrivateLink, Transit Gateway, and Network Firewall rather than replacing them.",
+      "wiki_article": "radar/platforms/AWSVPCLattice.md",
+      "history": [
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Mature, actively developed AWS service with a genuine differentiator (link-local addressing solving overlapping-CIDR conflicts). AWS own content documents no Terraform path (Console/CLI/CloudFormation only), but the hashicorp/aws Terraform provider independently carries full, actively-maintained coverage (15 resources, v6.54.0), giving a low-friction trial path despite the documentation gap. No first-person production use yet, so Assess rather than Trial."
+        },
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Enriched with layer-by-layer mechanics: how link-local addressing (Route53 VPC Resolver + managed prefix list + auto-updated route tables) resolves overlapping-CIDR conflicts at L3, and how the PARC (principal/action/resource/condition) IAM policy model plus SigV4 request signing enforces per-request, identity-based authorization at L7, distinct from listener path-routing rules. No ring/position change, this is a depth pass, not a promotion."
+        },
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Added CloudFormation reference section: minimal service network/service/target group/listener template (confirming no separate TargetGroupAttachment resource exists in CloudFormation, unlike Terraform), plus a two-stack cross-VPC pattern (ace as caller, appcs hosting an ALB target) with AWS_IAM auth policies layered at both service-network (tag-scoped baseline) and service (path- and method-scoped least privilege) levels. No ring/position change, this is a depth pass documenting the IaC gap AWS itself leaves undocumented."
+        },
+        {
+          "date": "2026-07-11",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Added a Hardening section with CloudFormation examples for six controls beyond auth-policy layering: VPC association security groups (L3/4, distinct from L7 PARC policy), HTTPS listener TLS, SSE-S3 for access log buckets, AccessLogSubscription (confirmed disabled by default), ServiceNetwork-type VPC endpoints for transitive traffic, and control-plane IAM restricting who can modify auth policy. No ring/position change, this is a depth pass; one item (control-plane action names) flagged as verified-by-naming-pattern rather than directly confirmed on an enumerated action list."
         }
       ]
     }

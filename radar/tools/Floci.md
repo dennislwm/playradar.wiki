@@ -2,9 +2,9 @@
 title: Floci
 type: tool
 created: 2026-05-19
-last_updated: 2026-05-19
-related: ["[[Playradar]]", "[[radar/techniques/LambdaUnitTesting]]"]
-sources: ["https://floci.io/"]
+last_updated: 2026-07-11
+related: ["[[Playradar]]", "[[radar/techniques/LambdaUnitTesting]]", "[[radar/platforms/AWSVPCLattice]]"]
+sources: ["https://floci.io/", "https://github.com/floci-io/floci"]
 radar_quadrant: Tools
 radar_ring: Assess
 radar_position: inner
@@ -31,9 +31,11 @@ The 138x startup advantage is significant for CI/CD pipelines where emulator col
 
 ## Capabilities
 
-45 AWS services including S3, Lambda, DynamoDB, RDS, ECS, EKS, ElastiCache, API Gateway v2, Route53, and Auto Scaling. SDK compatibility: 1,925 of 1,925 tests passing. Full IAM authentication and SigV4 validation.
+68 AWS services as of 2026-07-11 (up from 45 at first study), spanning core app services (S3, SQS, SNS, DynamoDB, Lambda, IAM, KMS, Secrets Manager, SSM), events and workflows (EventBridge, Step Functions, CloudWatch), API and identity (API Gateway REST and v2, AppSync, Cognito, ACM, Route53, Cloud Map), containers and compute (ECS, EC2, EKS, ECR, Auto Scaling, Elastic Beanstalk, ELB v2), data and analytics (Athena, Glue, EMR, OpenSearch, Bedrock Runtime), databases (RDS, Neptune, DocumentDB, ElastiCache), messaging (SES, Kinesis, MSK), and security/governance (WAF v2, CloudTrail, CloudFront). SDK compatibility: 1,925 of 1,925 tests passing. Full IAM authentication and SigV4 validation.
 
 Floci runs real service engines rather than mocking responses. Lambda functions execute in isolated Docker containers. RDS provides actual PostgreSQL or MySQL instances. Redis runs as a real container with IAM proxy authentication.
+
+Floci does not emulate AWS VPC Lattice (see [[radar/platforms/AWSVPCLattice]]). Its networking coverage stops at Route53, Cloud Map, ELB v2, CloudFront, and API Gateway — VPC-level constructs (VPC Lattice, Transit Gateway, PrivateLink) are outside its current scope, which focuses on compute, data, and application services rather than the VPC networking layer. Confirmed by searching the [floci-io/floci][gh] repository README and source for any "lattice" reference (none found, checked 2026-07-11).
 
 ## Migration from LocalStack
 
@@ -45,4 +47,8 @@ Supports per-account isolation on a single instance, enabling multiple test envi
 
 ## Radar Assessment
 
-Floci sits in the **Assess** ring of the **Tools** quadrant, at inner position. First studied via floci.io on 2026-05-19; no personal use of Floci specifically, though LocalStack was used previously. The LocalStack auth-token requirement (March 2026) makes Floci the natural free replacement. Inner position reflects a near-zero migration cost from LocalStack (wire-compatible, same port and credentials), MIT licence with no restrictions, and direct applicability to any existing AWS local development setup. The remaining gate before Trial is a completed substitution on an active project.
+Floci sits in the **Assess** ring of the **Tools** quadrant, at inner position. First studied via floci.io on 2026-05-19; no personal use of Floci specifically, though LocalStack was used previously. The LocalStack auth-token requirement (March 2026) makes Floci the natural free replacement. Inner position reflects a near-zero migration cost from LocalStack (wire-compatible, same port and credentials), MIT licence with no restrictions, and direct applicability to any existing AWS local development setup. The remaining gate before Trial is a completed substitution on an active project. Service coverage has grown from 45 to 68 since first study, though VPC-level networking constructs such as VPC Lattice remain out of scope.
+
+## References
+
+[gh]: https://github.com/floci-io/floci

@@ -2,9 +2,9 @@
 title: Exploring Generative AI (Fowler Memos)
 type: technique
 created: 2026-05-21
-last_updated: 2026-05-21
+last_updated: 2026-07-11
 related: ["[[radar/techniques/AIConversationTypes]]", "[[radar/techniques/StructuredPromptDrivenDevelopment]]", "[[radar/techniques/LLMTDDLoop]]"]
-sources: ["https://martinfowler.com/articles/exploring-gen-ai.html"]
+sources: ["https://martinfowler.com/articles/exploring-gen-ai.html", "https://martinfowler.com/articles/exploring-gen-ai/local-models-for-coding-factors.html"]
 radar_quadrant: Techniques
 radar_ring: Assess
 radar_position: inner
@@ -30,6 +30,10 @@ Topics covered across the memo series (as of late 2023):
 ## Why Fowler's Platform Matters
 
 Martin Fowler's site has a track record of publishing practitioner-validated patterns (Refactoring, Patterns of Enterprise Application Architecture, Continuous Integration). The generative AI memo series applies the same practitioner rigour to an area where hype significantly outpaces grounded experience. The memos are conservative: they note where LLMs fail as carefully as where they succeed.
+
+## Local Model Viability for Coding
+
+A later memo in the series assesses whether LLMs run entirely on a developer's own machine, instead of a cloud service, are viable for coding work. The conclusion is not yet: local models are not a "plug and play" experience for developers. The memo identifies the working memory needed to hold both the model and a large enough conversation history (context window) as the main bottleneck, and names Qwen3.6 35B, a mixture-of-experts model, as the current best compromise between capability, speed, and memory footprint on well-specced hardware. Even with that model, output quality is inconsistent and reliably invoking coding tools (reading and editing files) remains shaky, partly because different local-model hosting tools disagree on how they expect a model to call those tools.
 
 ## Relationship to Other Radar Blips
 
