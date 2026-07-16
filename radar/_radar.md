@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-11
+generated: 2026-07-16
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -122,6 +122,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Geospatial MCP for AI Planning |  | Validation attempt against a real itinerary problem surfaced concrete failures: a free geocoder missing a real business, a public routing demo silently substituting driving speed for a walking-profile request, inconsistent access to a keyed API across client environments, and a working correctly-configured lookup that still understated an actual walk by roughly half. Ring unchanged -- findings argue for continued caution, not promotion to Trial. | [[radar/techniques/GeospatialMCPforAIPlanning]] |
 | scaffold-docs-skill |  | Sound human-in-the-loop documentation pattern; early-stage with 78 stars and no releases. Not yet used in this pipeline. | [[radar/techniques/ScaffoldDocsSkill]] |
 | Personal Video Processing Pipeline | inner | Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial. | [[radar/techniques/PersonalVideoProcessingPipeline]] |
+| MCP Server Supply-Chain Vetting | inner | Canopii scanned 11,524 MCP servers in June 2026: 232 with confirmed dangerous code sinks, 78% unpinned dependencies, 184 post-publication tool-definition rug pulls, 31% of auth-declaring endpoints unenforced, 81% unsandboxed. Popular servers are over 5x likelier to be high-risk. Gates are concrete and apply to MCP servers already on this radar, hence inner. No first-person application of the gates yet, hence Assess not Trial. | [[radar/techniques/MCPServerVetting]] |
 
 ## Platforms
 
@@ -327,6 +328,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | herdr | inner | Strong open-source traction (14k+ stars, actively maintained) but no first-person production use yet. | [[radar/tools/Herdr]] |
 | OfficeCLI | inner | Fills agent-native office-automation gap with solid traction (11.7k stars) but no first-person production use yet. | [[radar/tools/OfficeCLI]] |
 | AWS Best Practices Skill | inner | Unofficial community skill with unusually disciplined sourcing (every recommendation links to official AWS docs), automated staleness refresh, and active maintenance (34 stars, MIT, 0 open issues). No first-person production use yet, so Assess; inner reflects direct complementarity with the existing Claude Code skill ecosystem and low-friction trial path. | [[radar/tools/AWSBestPracticesSkill]] |
+| Jailbreaker | center | Credible source (SpecterOps) addressing a genuine gap in ad hoc jailbreak testing workflows. No first-person production use yet, keeping it out of Trial. Center position reflects an early-stage tool without a specific project pulling it toward inner. | [[radar/tools/Jailbreaker]] |
+| erm | outer | Narrow single-purpose utility with no first-person production use. Outer position reflects niche applicability without a broader workflow tie-in. | [[radar/tools/Erm]] |
 
 ### Hold
 

@@ -5267,6 +5267,57 @@
           "rationale": "Added a Hardening section with CloudFormation examples for six controls beyond auth-policy layering: VPC association security groups (L3/4, distinct from L7 PARC policy), HTTPS listener TLS, SSE-S3 for access log buckets, AccessLogSubscription (confirmed disabled by default), ServiceNetwork-type VPC endpoints for transitive traffic, and control-plane IAM restricting who can modify auth policy. No ring/position change, this is a depth pass; one item (control-plane action names) flagged as verified-by-naming-pattern rather than directly confirmed on an enumerated action list."
         }
       ]
+    },
+    {
+      "name": "Jailbreaker",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open-source LLM jailbreak testing platform from SpecterOps providing a dashboard, built-in technique registry, and target/attacker/judge model roles for scaling red-team evaluation of language models.",
+      "wiki_article": "radar/tools/Jailbreaker.md",
+      "history": [
+        {
+          "date": "2026-07-13",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Credible source (SpecterOps) addressing a genuine gap in ad hoc jailbreak testing workflows. No first-person production use yet, keeping it out of Trial. Center position reflects an early-stage tool without a specific project pulling it toward inner."
+        }
+      ]
+    },
+    {
+      "name": "erm",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Local CLI that strips disfluencies (um, uh, er, hmm, etc.) from recordings of English speech.",
+      "wiki_article": "radar/tools/Erm.md",
+      "history": [
+        {
+          "date": "2026-07-13",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Narrow single-purpose utility with no first-person production use. Outer position reflects niche applicability without a broader workflow tie-in."
+        }
+      ]
+    },
+    {
+      "name": "MCP Server Supply-Chain Vetting",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Treating third-party MCP servers as untrusted supply chain rather than trusted plugins: vet by published security score rather than star count, pin versions, sandbox the server, and re-approve on changed tool definitions.",
+      "wiki_article": "radar/techniques/MCPServerVetting.md",
+      "history": [
+        {
+          "date": "2026-07-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Canopii scanned 11,524 MCP servers in June 2026: 232 with confirmed dangerous code sinks, 78% unpinned dependencies, 184 post-publication tool-definition rug pulls, 31% of auth-declaring endpoints unenforced, 81% unsandboxed. Popular servers are over 5x likelier to be high-risk. Gates are concrete and apply to MCP servers already on this radar, hence inner. No first-person application of the gates yet, hence Assess not Trial."
+        }
+      ]
     }
   ]
 }

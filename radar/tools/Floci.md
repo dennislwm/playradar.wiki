@@ -45,6 +45,10 @@ Floci is wire-compatible: same port (4566), same credentials format. Switching r
 
 Supports per-account isolation on a single instance, enabling multiple test environments or parallel CI runs on one machine.
 
+## Companion Tooling
+
+[floci-dash][floci-dash], a separate open-source project by ofsazib (26 stars, MIT licensed, actively maintained as of 2026-07-08), adds an AWS-Console-style web dashboard on top of Floci — browsing and managing S3 buckets, DynamoDB tables, Lambda functions, and other emulated services visually rather than through the AWS CLI or SDK. It runs alongside Floci (React + Hono + Docker) and does not change Floci's core emulation scope or ring placement.
+
 ## Radar Assessment
 
 Floci sits in the **Assess** ring of the **Tools** quadrant, at inner position. First studied via floci.io on 2026-05-19; no personal use of Floci specifically, though LocalStack was used previously. The LocalStack auth-token requirement (March 2026) makes Floci the natural free replacement. Inner position reflects a near-zero migration cost from LocalStack (wire-compatible, same port and credentials), MIT licence with no restrictions, and direct applicability to any existing AWS local development setup. The remaining gate before Trial is a completed substitution on an active project. Service coverage has grown from 45 to 68 since first study, though VPC-level networking constructs such as VPC Lattice remain out of scope.
@@ -52,3 +56,4 @@ Floci sits in the **Assess** ring of the **Tools** quadrant, at inner position. 
 ## References
 
 [gh]: https://github.com/floci-io/floci
+[floci-dash]: https://github.com/ofsazib/floci-dash
