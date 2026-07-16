@@ -49,15 +49,16 @@ gates, which apply equally to any local tool given filesystem access.
 - **License:** MIT, filed correctly. Usage rights are unambiguous.
 - **Dependencies:** none at runtime. The package declares no runtime dependency tree and
   no install scripts, removing the supply-chain surface that unpinned transitive
-  dependencies create.
+  dependencies create. A global install added a single package.
 - **Code execution:** no dynamic evaluation. External process calls are limited to
   ffprobe and ffmpeg, built as argument arrays rather than shell strings, and guarded
   with timeouts.
 - **Network:** no egress during normal edits. Outbound calls exist only in opt-in
   commands: translation via a user-supplied Anthropic API key, and stock-asset fetches
   from Wikimedia Commons.
-- **Safety:** the tool writes a timestamped snapshot of the draft before each edit,
-  capped to a bounded history, providing an undo path against corrupted writes.
+- **Safety:** every mutating command writes a `.bak` and a numbered snapshot to a bounded
+  history before the edit; `restore --list` and `restore --step N` revert it. Confirmed
+  first-person on 2026-07-16 by adding a text segment and reverting it.
 
 ## Cross-Platform Note
 
@@ -65,7 +66,18 @@ capcut-cli runs on macOS and Windows. It handles both the CapCut and JianYing dr
 namespaces and detects newer schema versions rather than assuming a single draft file.
 Because it operates on the draft JSON directly, correct behaviour on a given machine still
 depends on that machine's CapCut build using a recognised schema; a read-only inspection
-(`list-projects`, `get-project`) confirms compatibility before any write.
+(`projects`, `info`) confirms compatibility before any write. On 2026-07-16 this was
+confirmed on macOS: `doctor` passed and inspection parsed real CapCut 3.3.0 drafts correctly.
+
+## Limits
+
+capcut-cli builds and edits the draft; it does not produce the final video. `render`
+generates only a low-res ffmpeg proxy preview, and `export` is an experimental macOS
+UI-automation path, so the full-quality render stays a manual step in CapCut ([command
+reference][docs]). Two headline commands depend on external services the tool does not
+bundle: `translate` needs an Anthropic API key and `caption` needs a Whisper install.
+JianYing 6.0+ project encryption is unsupported; `capcut decrypt` only detects it and
+explains a workaround.
 
 ## Relationship to Other Blips
 
@@ -80,14 +92,19 @@ separated the licensed, dependency-free tool from stale forks and networked serv
 ## Radar Assessment
 
 capcut-cli sits in the **Assess** ring of the **Tools** quadrant, at inner position. First
-studied on 2026-07-16 through source-level review; no first-person production use, which
-keeps it out of Trial. Inner position reflects near-zero adoption cost (single npm install,
-zero runtime dependencies, MIT licence) and direct applicability to existing video-pipeline
-work on this radar. It is the strongest of four CapCut automation tools evaluated, the only
-one that is simultaneously licensed, dependency-free, network-quiet by default, and
-cross-platform. The gate before Trial is a completed edit on a real CapCut draft, beginning
-with a read-only inspection to confirm the local schema is recognised.
+studied on 2026-07-16 through source-level review, then installed (v0.13.2) and exercised the
+same day: `doctor` passed on macOS, read-only inspection parsed the user's real CapCut 3.3.0
+drafts, and a mutation-and-undo cycle (`add-text` then `restore`) was validated on a throwaway
+draft. Inner position reflects near-zero adoption cost (single npm install, zero runtime
+dependencies, MIT licence) and direct applicability to existing video-pipeline work on this
+radar. It is the strongest of four CapCut automation tools evaluated, the only one that is
+simultaneously licensed, dependency-free, network-quiet by default, and cross-platform. It
+remains in Assess rather than Trial because no real project has been edited through to an
+exported deliverable; the install, schema-recognition, and undo-safety checks that precede
+that step are now done. The remaining gate for Trial is one of the user's own drafts edited
+via capcut-cli and rendered to a finished video.
 
 ## References
 
 [vetting]: radar/techniques/MCPServerVetting.md
+[docs]: https://github.com/renezander030/capcut-cli/blob/master/docs/command-reference.md
