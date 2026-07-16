@@ -5318,6 +5318,23 @@
           "rationale": "Canopii scanned 11,524 MCP servers in June 2026: 232 with confirmed dangerous code sinks, 78% unpinned dependencies, 184 post-publication tool-definition rug pulls, 31% of auth-declaring endpoints unenforced, 81% unsandboxed. Popular servers are over 5x likelier to be high-risk. Gates are concrete and apply to MCP servers already on this radar, hence inner. No first-person application of the gates yet, hence Assess not Trial."
         }
       ]
+    },
+    {
+      "name": "capcut-cli",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Independent MIT-licensed CLI (and typed library) that edits CapCut and JianYing projects by reading and writing their local JSON draft files directly, with no official API: timeline repair, word-level subtitle export, scene-cut detection, text-style presets, and a stdin queue runner for LLM-driven automation.",
+      "wiki_article": "radar/tools/CapcutCli.md",
+      "history": [
+        {
+          "date": "2026-07-16",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Source-level vetting (v0.13.2, 170 stars, MIT): zero runtime dependencies, no install scripts, no dynamic code execution, no network egress on normal edits (only opt-in translate/asset fetch), and writes a snapshot before each edit. Strongest of four CapCut automation tools evaluated and the only one simultaneously licensed, dependency-free, network-quiet by default, and cross-platform (macOS + Windows). Inner reflects near-zero adoption cost and direct fit with existing video-pipeline blips. No first-person production use yet, so Assess not Trial; gate is a completed edit on a real draft after a read-only schema check."
+        }
+      ]
     }
   ]
 }
