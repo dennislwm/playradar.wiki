@@ -4,22 +4,20 @@ Project-level rules for all agents working in this wiki.
 
 ---
 
-## Bookmarks source
+## Helper scripts
 
-Bookmarks file: `api/bookmarks.json` in the `dennislwm/playboard` GitHub repository.
-- Fetch via: `python3 helper/fetch_bookmarks.py [batch_size]` from the repo root (reads cursor automatically).
-- Live document: new entries are prepended (newest is index 0, oldest is last).
-- Each object fields: `href`, `description`, `extended`, `meta`, `hash`, `time` (ISO 8601 UTC), `shared`, `toread`, `tags` (space-separated).
-
-Cursor file: `radar/_bookmark_cursor.json` in this directory.
-- Tracks `last_presented_time` and `last_presented_hash` of the last presented batch's final item.
-- Items at or before `last_presented_time` are never presented again.
+Scripts in `helper/` are canonical for their task -- never regenerate their logic inline (`python3 -c`, heredocs), not even as a one-time workaround. If a required script does not exist, create it first, then call it.
 
 ## Bookmarks workflow (`/wiki bookmarks.json`)
 
-1. Read cursor from `radar/_bookmark_cursor.json`.
-2. Fetch next batch using `python3 helper/fetch_bookmarks.py [batch_size]` from the repo root. Do not regenerate inline Python — the script is the canonical fetch tool.
-3. For each item present: timestamp, title, URL, tags, and a radar assessment (proposed quadrant + ring with one-line rationale). Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
+Bookmarks file: `api/bookmarks.json` in the `dennislwm/playboard` GitHub repository.
+- Live document: new entries are prepended (newest is index 0, oldest is last).
+- Each object fields: `href`, `description`, `extended`, `meta`, `hash`, `time` (ISO 8601 UTC), `shared`, `toread`, `tags` (space-separated).
+
+Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `last_presented_hash` of the last presented batch's final item. Never present items whose `time` is at or before `last_presented_time`, even if asked to go back.
+
+1. Fetch next batch using `python3 helper/fetch_bookmarks.py [batch_size]` from the repo root (reads cursor automatically).
+2. For each item present: timestamp, title, URL, tags, and a radar assessment (proposed quadrant + ring with one-line rationale). Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
 
    **Presentation format:** Group into two sections:
    - **Skip** — items with no radar applicability
@@ -27,34 +25,24 @@ Cursor file: `radar/_bookmark_cursor.json` in this directory.
 
    Both sections use the original fetch position number (e.g. 1, 2, 6, 8). Format each item as `- **N.** Title — rationale` (unordered list with bold inline number). Never use markdown ordered list syntax — renderers auto-renumber non-sequential lists, hiding the actual fetch position.
 
-4. Ask the user which items to approve by number (e.g. `2 8`) or elaborate (e.g. `elaborate 5`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
-5. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update cursor silently (no user approval required for cursor writes).
-6. After absorbing, immediately fetch and present the next batch. Repeat until the user replies `stop` or no more items remain.
+3. Ask the user which items to approve by number (e.g. `2 8`) or elaborate (e.g. `elaborate 5`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
+4. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update cursor silently (no user approval required for cursor writes).
+5. After absorbing, immediately fetch and present the next batch. Repeat until the user replies `stop` or no more items remain.
 
 Default batch size is 10. The user may request a different size for the session.
-
-Never present items whose `time` is at or before `last_presented_time`, even if asked to go back.
 
 ## Radar absorption protocol
 
 This wiki is exclusively a technology radar. Articles go in `radar/<quadrant>/`. Blips persist to `radar/_blips.json`.
 
-### Quadrant folders
-
-| Quadrant | Folder |
-|---|---|
-| Techniques | `radar/techniques/` |
-| Platforms | `radar/platforms/` |
-| Tools | `radar/tools/` |
-| Languages & Frameworks | `radar/languages/` |
+Quadrant folders: `radar/techniques/`, `radar/platforms/`, `radar/tools/`, `radar/languages/` (Languages & Frameworks).
 
 ### Ring determination
 
 Check the Thoughtworks Radar FAQ (https://www.thoughtworks.com/en-sg/radar/faq) as a reference for ring definitions. Propose a ring with rationale and an optional `position` (inner / center / outer within the ring).
 
-- **Trial gate:** If the proposed ring is Trial, confirm "Has the user used this in their own production pipeline?" Trial requires confirmed first-person production use -- third-party evidence does not satisfy the gate.
 - **Adopt:** Recommended for broad use; no significant reservations.
-- **Trial:** Worth pursuing; used in the user's own production pipeline at least once.
+- **Trial:** Worth pursuing; requires confirmed first-person use in the user's own production pipeline at least once -- ask the user; third-party evidence does not satisfy the gate.
 - **Assess:** Worth exploring; no first-person production use yet.
 - **Hold:** Proceed with caution; do not start new work with this.
 
@@ -80,9 +68,7 @@ Each radar article must include:
 
 ### Blip schema (`radar/_blips.json`)
 
-Always read `_blips.json` before writing — never overwrite other blips.
-
-All `_blips.json` operations must use helper scripts in `helper/`. Never use inline `python3 -c` or heredoc scripts — not even as a one-time workaround. If the required script does not exist, create it first, then call it.
+Always read `_blips.json` before writing — never overwrite other blips. All `_blips.json` operations must use helper scripts (see Helper scripts above).
 
 **Check for duplicate** (before creating any article):
 ```
@@ -158,12 +144,7 @@ Always confirm with the user before retiring any blip.
 
 ### Ring cascade on promotion
 
-After promoting a blip's ring, review the similar blips cluster for implied changes:
-- **Predecessor tool** the promoted blip supersedes → consider moving to Hold.
-- **Successor platform** the blip is migrating toward → note reinforced trajectory; no ring change yet.
-- **Parallel alternatives** at a different layer → unaffected unless they served the exact same need.
-
-Always confirm with the user before moving any related blip. Use `helper/update_blip.py` to apply ring changes to existing blips.
+After promoting a blip's ring, run the `/wiki cascade <blip-name>` analysis (below) to review related blips for implied changes.
 
 ### `_radar.md`
 
@@ -191,9 +172,7 @@ Reviews related blips for implied ring or position changes when a blip is promot
 | Classification | Action |
 |---|---|
 | **Hold** | Superseded by the named blip; no trial path remains |
-| **Retire (superseded)** | Better alternative confirmed; use `reason: superseded` |
-| **Retire (disqualified)** | Known bad — abandoned, insecure, poor quality; use `reason: disqualified` |
-| **Retire (table-stakes)** | Won completely; universally assumed; use `reason: table-stakes` |
+| **Retire (superseded / disqualified / table-stakes)** | Retire with the matching `reason`; meanings per the Blip retirement table |
 | **Strengthen** | Move position → inner (more conviction, ring unchanged) |
 | **Weaken** | Move position → outer (less conviction, approaching Hold) |
 | **Note** | Document trajectory only; no blip change |
@@ -204,35 +183,11 @@ Reviews related blips for implied ring or position changes when a blip is promot
 
 **Rules:**
 - Promote (ring increase) is never a cascade operation — always a separate deliberate decision.
-- Retire requires user confirmation before applying.
-- Use `helper/query_blips.py` for all blip lookups — never inline Python.
+- Use `helper/query_blips.py` for all blip lookups.
 
 ## `/wiki radar` command
 
-Generates an on-demand ASCII 2×2 grid diagram of the current radar from `_blips.json`. **Never save the output to any file** — it is always generated fresh.
-
-```
-╔══════════════════════════════════════╦══════════════════════════════════════╗
-║           TECHNIQUES                 ║            PLATFORMS                 ║
-║                                      ║                                      ║
-║  Trial                               ║  Assess                              ║
-║    ● ShapeUp (inner)                 ║    ○ Cloudflare Pages (inner)        ║
-╠══════════════════════════════════════╬══════════════════════════════════════╣
-║       LANGUAGES & FRAMEWORKS         ║               TOOLS                  ║
-║                                      ║                                      ║
-║  Assess                              ║  Trial                               ║
-║    · doctest (center)                ║    ● Bruno (inner)                   ║
-╚══════════════════════════════════════╩══════════════════════════════════════╝
-```
-
-Generate by running `python3 helper/radar_diagram.py` from the repo root. Do not regenerate inline Python — the script is the canonical diagram tool.
-
-Rules:
-- Read `radar/_blips.json` fresh each time.
-- Group by quadrant (2×2 grid) and ring (Adopt → Trial → Assess → Hold); omit empty rings.
-- Position symbols: `●` Adopt/Trial, `○` inner, `·` center, `◦` outer.
-- Retired blips are omitted.
-- Note: `/wiki-lite` has been merged into `/wiki` — all commands use `/wiki`.
+Generates an on-demand ASCII 2×2 grid diagram of the current radar. Run `python3 helper/radar_diagram.py` from the repo root -- it reads `radar/_blips.json` fresh each time. **Never save the output to any file** -- it is always generated fresh and distinct from the static `_radar.md`.
 
 ## `/wiki ladder <name> [blip-name]` command
 
@@ -264,19 +219,11 @@ implementation.
      the sibling implementation repo reference
      (`https://github.com/<owner>/<name>` -- no prefix)
    - ADR format link: `https://github.com/<owner>/playradar/wiki/ADR`
-   - The canonical template's `create scaffold` and `check scaffold`
-     subcommands are already fully defined (Python layout: `app/`, `tests/`,
-     `Pipfile`, `.gitignore`, `README.md`; `make-framework` agent
-     invocation) -- keep as-is, no rewriting needed.
-   - Session-start command line already lists `create scaffold` and
-     `check scaffold` alongside `triage` | `add req` | `add test` -- keep
-     as-is.
-   - Any remaining domain-specific sections (rung-2 extension points,
-     `add-table`/`check-table` commands from older projects like 13pylabel)
-     dropped -- the standard Requirements/Decisions/Conventions/Tests/
-     Deferred/Implementation structure only. Domain-specific commands get
-     added later by the agent working in that wiki, once a repeatable
-     workflow actually emerges.
+   - The template's `create scaffold`/`check scaffold` subcommands and
+     session-start command line are complete -- substitute placeholders
+     only, no rewriting. Drop domain-specific sections carried from older
+     projects (e.g. 13pylabel's `add-table`/`check-table`); domain-specific
+     commands get added later, once a repeatable workflow actually emerges.
 6. Present the full final prefix + folder name + file content as a code
    block per the existing "show structure before writing" rule -- this is
    also where the user confirms or overrides the `13` prefix default. No
@@ -341,14 +288,13 @@ Article filenames use the title in CamelCase without spaces. For tools whose dis
 - Example: tool named `lat.md` → filename `LatMd.md`
 - The `name` field in `_blips.json` and the `title:` frontmatter field always retain the original display name.
 
-## Verifying external tool claims
+## External tool research
 
-Before absorbing an article about an external tool, fetch the source URL to verify key claims -- especially API capabilities, open issues, and production signals.
+Before absorbing an article about an external tool, verify key claims from live sources during the research phase, before drafting -- especially API capabilities, open issues, and production signals. Do not write claims that have not been verified from a live source.
 
 - Use `gh api repos/<owner>/<repo>` for GitHub metadata and open issues.
 - Use WebFetch for API documentation (OpenAPI specs, developer portals).
-
-Do this during the research phase, before drafting. Do not write claims that have not been verified from a live source.
+- Preferred pipeline: `/lens` first (source fetching, production readiness signals, open bugs, API constraints), then absorb via `/wiki` (article creation, blip registration, `_radar.md` regeneration). When the draft is approved, tell the wiki skill to absorb it directly (bypassing the lens file-write step).
 
 ## Web search
 
@@ -357,14 +303,6 @@ Do this during the research phase, before drafting. Do not write claims that hav
 Workaround: use WebFetch on `https://html.duckduckgo.com/html/?q=<url-encoded-query>`. Returns plain HTML with search results. Google via WebFetch returns an error page. DuckDuckGo HTML is confirmed working.
 
 Use the **WebFetch tool** directly for this -- never Bash with curl. Bash/curl web fetch calls are rejected by the user.
-
-## `/lens` + `/wiki` workflow for external tools
-
-When researching an external tool for a new blip, use `/lens` first to fetch live source data and produce a spec-lens draft, then absorb via `/wiki`. This pipeline prevents stale or unverified claims from entering the radar.
-
-- `/lens` handles: source fetching, production readiness signals, open bugs, API constraints
-- `/wiki` handles: article creation, blip registration, `_radar.md` regeneration
-- When the draft is approved, tell the wiki skill to absorb it directly (bypassing the lens file-write step)
 
 ## AskUserQuestion tool limit
 
