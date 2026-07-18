@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-16
+generated: 2026-07-18
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -123,6 +123,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | scaffold-docs-skill |  | Sound human-in-the-loop documentation pattern; early-stage with 78 stars and no releases. Not yet used in this pipeline. | [[radar/techniques/ScaffoldDocsSkill]] |
 | Personal Video Processing Pipeline | inner | Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial. | [[radar/techniques/PersonalVideoProcessingPipeline]] |
 | MCP Server Supply-Chain Vetting | inner | Canopii scanned 11,524 MCP servers in June 2026: 232 with confirmed dangerous code sinks, 78% unpinned dependencies, 184 post-publication tool-definition rug pulls, 31% of auth-declaring endpoints unenforced, 81% unsandboxed. Popular servers are over 5x likelier to be high-risk. Gates are concrete and apply to MCP servers already on this radar, hence inner. No first-person application of the gates yet, hence Assess not Trial. | [[radar/techniques/MCPServerVetting]] |
+| AI-Assisted Code Archaeology | inner | Concrete four-phase workflow but no first-person production use yet; inner reflects directly transferable evidence gating and role discipline. | [[radar/techniques/AiAssistedCodeArchaeology]] |
+| DSL-Constrained LLM Generation | inner | Strong, specific production-reliability mechanic but no first-person production use yet. | [[radar/techniques/DslConstrainedLlmGeneration]] |
+| Human-First CLI Design | inner | Evergreen reference directly relevant to CLI-heavy tooling; not yet adopted first-person as a deliberate standard. | [[radar/techniques/HumanFirstCliDesign]] |
 
 ## Platforms
 
@@ -331,6 +334,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Jailbreaker | center | Credible source (SpecterOps) addressing a genuine gap in ad hoc jailbreak testing workflows. No first-person production use yet, keeping it out of Trial. Center position reflects an early-stage tool without a specific project pulling it toward inner. | [[radar/tools/Jailbreaker]] |
 | erm | outer | Narrow single-purpose utility with no first-person production use. Outer position reflects niche applicability without a broader workflow tie-in. | [[radar/tools/Erm]] |
 | capcut-cli | inner | Source-level vetting (v0.13.2, 170 stars, MIT): zero runtime dependencies, no install scripts, no dynamic code execution, no network egress on normal edits (only opt-in translate/asset fetch), and writes a snapshot before each edit. Strongest of four CapCut automation tools evaluated and the only one simultaneously licensed, dependency-free, network-quiet by default, and cross-platform (macOS + Windows). Inner reflects near-zero adoption cost and direct fit with existing video-pipeline blips. No first-person production use yet, so Assess not Trial; gate is a completed edit on a real draft after a read-only schema check. | [[radar/tools/CapcutCli]] |
+| Conductor | center | Vendor-neutral parallel agent orchestration in a space the radar already tracks via Parallel Coding Agents with tmux. Assess because no first-person production use; center because the product is young (v0.76.0) and pricing, isolation mechanism, and limits are undocumented publicly. | [[radar/tools/Conductor]] |
+| trmnl-telegram | outer | Small niche bridge for one device (11 stars, last push 2025-09); worth exploring, no first-person production use. | [[radar/tools/TrmnlTelegram]] |
 
 ### Hold
 

@@ -5335,6 +5335,91 @@
           "rationale": "Source-level vetting (v0.13.2, 170 stars, MIT): zero runtime dependencies, no install scripts, no dynamic code execution, no network egress on normal edits (only opt-in translate/asset fetch), and writes a snapshot before each edit. Strongest of four CapCut automation tools evaluated and the only one simultaneously licensed, dependency-free, network-quiet by default, and cross-platform (macOS + Windows). Inner reflects near-zero adoption cost and direct fit with existing video-pipeline blips. No first-person production use yet, so Assess not Trial; gate is a completed edit on a real draft after a read-only schema check."
         }
       ]
+    },
+    {
+      "name": "Conductor",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Mac application for running multiple coding agents (Claude Code, Codex, Cursor, OpenCode) in parallel, each in an isolated workspace, with a single view for reviewing and merging their changes.",
+      "wiki_article": "radar/tools/Conductor.md",
+      "history": [
+        {
+          "date": "2026-07-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Vendor-neutral parallel agent orchestration in a space the radar already tracks via Parallel Coding Agents with tmux. Assess because no first-person production use; center because the product is young (v0.76.0) and pricing, isolation mechanism, and limits are undocumented publicly."
+        }
+      ]
+    },
+    {
+      "name": "AI-Assisted Code Archaeology",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Evidence-constrained workflow for using an AI copilot to comprehend and modernize legacy code: forensic auditor role, period-correct containment, honest test baseline, human-directed refactoring.",
+      "wiki_article": "radar/techniques/AiAssistedCodeArchaeology.md",
+      "history": [
+        {
+          "date": "2026-07-18",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Concrete four-phase workflow but no first-person production use yet; inner reflects directly transferable evidence gating and role discipline."
+        }
+      ]
+    },
+    {
+      "name": "DSL-Constrained LLM Generation",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Reliability pattern where an LLM emits statements in a small validated domain-specific language instead of freeform code, so a deterministic parser catches errors and enables autonomous repair loops.",
+      "wiki_article": "radar/techniques/DslConstrainedLlmGeneration.md",
+      "history": [
+        {
+          "date": "2026-07-18",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong, specific production-reliability mechanic but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Human-First CLI Design",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Building command-line tools against codified UNIX-plus-usability principles (stdout/stderr split, exit codes, discoverable help, well-behaved defaults) rather than by improvisation, per the clig.dev guidelines.",
+      "wiki_article": "radar/techniques/HumanFirstCliDesign.md",
+      "history": [
+        {
+          "date": "2026-07-18",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Evergreen reference directly relevant to CLI-heavy tooling; not yet adopted first-person as a deliberate standard."
+        }
+      ]
+    },
+    {
+      "name": "trmnl-telegram",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Self-hosted Telegram-to-TRMNL bridge: send an image, PDF, or EPUB to a bot and it renders to a TRMNL e-ink display via a Private Plugin webhook. Python, Docker, MIT.",
+      "wiki_article": "radar/tools/TrmnlTelegram.md",
+      "history": [
+        {
+          "date": "2026-07-18",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Small niche bridge for one device (11 stars, last push 2025-09); worth exploring, no first-person production use."
+        }
+      ]
     }
   ]
 }
