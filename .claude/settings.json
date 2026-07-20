@@ -6,7 +6,11 @@
       "Write(helper/**)",
       "Bash(python3 helper/fetch_bookmarks.py *)",
       "Bash(python3 helper/radar_diagram.py)",
-      "Bash(python3 helper/*)"
+      "Bash(python3 helper/query_blips.py *)",
+      "Bash(python3 helper/check_blip.py *)",
+      "Bash(python3 helper/add_blip.py *)",
+      "Bash(python3 helper/update_blip.py *)",
+      "Bash(python3 helper/generate_radar_md.py)"
     ]
   }
 }

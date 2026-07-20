@@ -5420,6 +5420,57 @@
           "rationale": "Small niche bridge for one device (11 stars, last push 2025-09); worth exploring, no first-person production use."
         }
       ]
+    },
+    {
+      "name": "OpenCLI",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A machine-readable specification (JSON/YAML) describing a CLI application's commands, options, arguments, and exit codes so humans and machines can understand invocation without source or docs; OpenAPI for the command line.",
+      "wiki_article": "radar/techniques/OpenCLI.md",
+      "history": [
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Sound idea with a strong OpenAPI precedent, but at version 0.1 and self-described as a proposal from the Spectre.Console org; unratified with limited adoption, so watch rather than build against."
+        }
+      ]
+    },
+    {
+      "name": "Harness Handbook",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A methodology for documenting an AI agent harness through behavior-guided progressive disclosure (L1 system flow, L2 behavior units, L3 code-linked traces via static analysis) so its behavior can be understood, audited, and safely edited.",
+      "wiki_article": "radar/techniques/HarnessHandbook.md",
+      "history": [
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Early research artifact (Ruhan Wang, Indiana University, with collaborators) with little adoption. The behavior-to-code tracing method is the reusable idea; novel and unproven in practice, placing it at the outer edge of Assess."
+        }
+      ]
+    },
+    {
+      "name": "i-have-adhd",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Claude Code plugin that reshapes the assistant's responses to be answer-first and low-noise via 10 formatting rules (numbered steps, one next action, lists capped at 5, no closing phrases); marketed as ADHD-friendly but useful to anyone wanting direct output.",
+      "wiki_article": "radar/tools/IHaveAdhd.md",
+      "history": [
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Single-purpose output-styling skill for Claude Code, MIT-licensed and widely starred, but popularity is not production evidence. Directly usable and low-risk to trial in a Claude Code workflow; placement moves only after first-person use."
+        }
+      ]
     }
   ]
 }

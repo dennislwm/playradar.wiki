@@ -31,6 +31,16 @@ rather than committing to.
 - Deploys via Docker, uses [uv][uv] for dependency management, and supports
   configurable display dimensions (default 480x800).
 
+## Hosting Requirement
+
+trmnl-telegram runs as a persistent process that long-polls Telegram for
+messages. It is not ephemeral and does not fit a scheduled or serverless host:
+PDF page navigation uses interactive buttons, and each button press is a live
+callback the process must answer within seconds. A fire-and-forget host can
+push a single page but loses navigation. Practical deployment is an always-on
+host, such as a small VPS, a home device, or a hobby-tier container platform,
+using the project's Docker Compose file.
+
 ## Why It Matters
 
 The bridge removes the need to hand-build a plugin for the common case of

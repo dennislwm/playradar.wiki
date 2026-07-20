@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-18
+generated: 2026-07-20
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -126,6 +126,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | AI-Assisted Code Archaeology | inner | Concrete four-phase workflow but no first-person production use yet; inner reflects directly transferable evidence gating and role discipline. | [[radar/techniques/AiAssistedCodeArchaeology]] |
 | DSL-Constrained LLM Generation | inner | Strong, specific production-reliability mechanic but no first-person production use yet. | [[radar/techniques/DslConstrainedLlmGeneration]] |
 | Human-First CLI Design | inner | Evergreen reference directly relevant to CLI-heavy tooling; not yet adopted first-person as a deliberate standard. | [[radar/techniques/HumanFirstCliDesign]] |
+| OpenCLI | outer | Sound idea with a strong OpenAPI precedent, but at version 0.1 and self-described as a proposal from the Spectre.Console org; unratified with limited adoption, so watch rather than build against. | [[radar/techniques/OpenCLI]] |
+| Harness Handbook | outer | Early research artifact (Ruhan Wang, Indiana University, with collaborators) with little adoption. The behavior-to-code tracing method is the reusable idea; novel and unproven in practice, placing it at the outer edge of Assess. | [[radar/techniques/HarnessHandbook]] |
 
 ## Platforms
 
@@ -336,6 +338,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | capcut-cli | inner | Source-level vetting (v0.13.2, 170 stars, MIT): zero runtime dependencies, no install scripts, no dynamic code execution, no network egress on normal edits (only opt-in translate/asset fetch), and writes a snapshot before each edit. Strongest of four CapCut automation tools evaluated and the only one simultaneously licensed, dependency-free, network-quiet by default, and cross-platform (macOS + Windows). Inner reflects near-zero adoption cost and direct fit with existing video-pipeline blips. No first-person production use yet, so Assess not Trial; gate is a completed edit on a real draft after a read-only schema check. | [[radar/tools/CapcutCli]] |
 | Conductor | center | Vendor-neutral parallel agent orchestration in a space the radar already tracks via Parallel Coding Agents with tmux. Assess because no first-person production use; center because the product is young (v0.76.0) and pricing, isolation mechanism, and limits are undocumented publicly. | [[radar/tools/Conductor]] |
 | trmnl-telegram | outer | Small niche bridge for one device (11 stars, last push 2025-09); worth exploring, no first-person production use. | [[radar/tools/TrmnlTelegram]] |
+| i-have-adhd | inner | Single-purpose output-styling skill for Claude Code, MIT-licensed and widely starred, but popularity is not production evidence. Directly usable and low-risk to trial in a Claude Code workflow; placement moves only after first-person use. | [[radar/tools/IHaveAdhd]] |
 
 ### Hold
 
