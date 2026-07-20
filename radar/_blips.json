@@ -4770,9 +4770,9 @@
     {
       "name": "FireRed-OpenStoryline",
       "quadrant": "Tools",
-      "ring": "Assess",
-      "position": "inner",
-      "status": "active",
+      "ring": "retired",
+      "position": "outer",
+      "status": "retired",
       "description": "Open-source LLM-powered video editing agent that translates natural language into editing operations via an MCP server backbone, with MoviePy/FFmpeg tool orchestration, ASR-based rough cutting, and reusable Style Skills. No face/object detection. Compatible with Claude Code.",
       "wiki_article": "radar/tools/FireRedOpenStoryline.md",
       "history": [
@@ -4781,6 +4781,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Only open-source tool on the radar with a confirmed agent loop for video editing. MCP architecture and Claude Code-compatible Skills make it composable with existing agent infrastructure. Stays at Assess: 50 commits, no confirmed external production deployments, face/object detection absent."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "retired",
+          "reason": "disqualified",
+          "rationale": "First-person trial in the pynanoclip pipeline failed: the agent has no working hand-off for structured discovery data (routes prompts into speech_rough_cut, empty timeline, render_video crashes), no prompt phrasing fixes it, the pre-cut workaround scored only 2/3, and required vendor patches that do not survive git pull. Replaced by deterministic recipe-to-CapCut (capcut-cli, playcapcut)."
         }
       ]
     },
@@ -5241,6 +5247,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Fully composable from existing open-source libraries with structured stage contracts; no first-person production confirmation yet across all three stages, so Assess rather than Trial."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Stage 2 editing pivoted from agentic (FireRed-OpenStoryline, now disqualified) to deterministic recipe-to-CapCut (capcut-cli, playcapcut) after the agentic hand-off failed first-person. Discovery-then-edit shape holds; editing stage is no longer agentic. Ring unchanged (no full first-person production run of the composition yet)."
         }
       ]
     },

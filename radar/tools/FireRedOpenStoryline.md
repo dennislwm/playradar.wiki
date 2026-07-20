@@ -2,12 +2,12 @@
 title: FireRed-OpenStoryline
 type: tool
 created: 2026-06-22
-last_updated: 2026-06-22
+last_updated: 2026-07-20
 related: ["[[radar/tools/EditMind]]", "[[radar/tools/Yapsnap]]", "[[radar/tools/Sentrysearch]]", "[[radar/techniques/SelfImprovingAgentHarness]]", "[[radar/techniques/BuildingEffectiveAgents]]"]
 sources: ["https://github.com/FireRedTeam/FireRed-OpenStoryline"]
 radar_quadrant: Tools
-radar_ring: Assess
-radar_position: inner
+radar_ring: retired
+radar_position: outer
 ---
 
 # FireRed-OpenStoryline
@@ -42,10 +42,8 @@ No face detection or object detection features are present. Time-lapse is not do
 
 ## Radar Assessment
 
-Placed in **Tools / Assess / inner**.
+**Retired from Tools as disqualified (2026-07-20).**
 
-FireRed-OpenStoryline is the only open-source tool on the radar with a confirmed agent loop for video editing. The MCP architecture, reusable Skills, and Claude Code compatibility make it directly composable with existing agent infrastructure. The inner position reflects that the use case (AI-directed video editing via natural language) is immediately relevant to anyone building video workflows, and the tool is further along than most Assess-ring entries: working demos exist, a Docker image is available, and the ASR rough-cut feature adds a production-useful primitive.
+FireRed-OpenStoryline entered at Assess/inner on the strength of its agent-loop architecture, reusable Skills, Claude Code compatibility, and working demos. A first-person trial in the [[radar/techniques/PersonalVideoProcessingPipeline]] (the pynanoclip project) disqualified it for that use case. The only available hand-off from structured discovery data (identity plus timestamps) is the natural-language prompt, and the agent routes such a prompt into its `speech_rough_cut` node, producing an empty timeline; `render_video` then fails with `ValueError: timeline result has no video track`, the agent retries once and recommends manual editing. No prompt phrasing was found that makes the hand-off work. A pre-cut workaround, feeding it a plain clip instead, rendered but scored only 2 of 3 on a pre-agreed judgment call and required local vendor patches that do not survive a `git pull`.
 
-The ring stays at Assess because the project is 50 commits old with no confirmed external production deployments, face and object detection are absent, and the 17 open issues and 7 open PRs suggest active early-stage churn. Distinct from [[radar/tools/EditMind]], which indexes and semantically searches video libraries but does not expose an agent loop or perform editing; and from [[radar/tools/Yapsnap]], which is a single-command transcription primitive. FireRed-OpenStoryline is the most capable of the three for end-to-end agentic video editing.
-
-Trial gate: a confirmed production workflow using the agent loop and at least one reusable Skill to edit and export real footage, with documented evidence that natural language directives produced the final edit without manual FFmpeg intervention.
+The deterministic recipe-to-CapCut approach ([[radar/tools/CapcutCli]], sibling playcapcut project) replaced it: highlight windows and timelapse bridges compile from a versioned JSON recipe into a CapCut draft, with no agent in the loop. Disqualified marks FireRed-OpenStoryline as failed-in-practice for turning discovered footage into a finished edit; do not start new work against it for this purpose. It remains distinct from [[radar/tools/EditMind]] (video search, no agent loop) and [[radar/tools/Yapsnap]] (transcription primitive), but neither those distinctions nor its demos survived contact with a real hand-off.
