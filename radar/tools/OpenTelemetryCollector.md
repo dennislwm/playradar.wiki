@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/OpenTelemetryGitPerformance]]", "[[radar/techniques/ServiceLevelObjectives]]"]
 sources: ["https://dev.to/nfrankel/exploring-the-opentelemetry-collector-ldc"]
 radar_quadrant: Tools
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -53,4 +53,4 @@ The [[radar/techniques/OpenTelemetryGitPerformance]] blip describes instrumentin
 
 ## Radar Assessment
 
-OpenTelemetry Collector sits in the **Trial** ring of the **Tools** quadrant, at inner position. First studied via the DEV Community article by Nicolas Frankel (2023-11-16). The Collector is a CNCF graduated project and the standard deployment pattern for OpenTelemetry at scale. Inner Trial reflects a Docker Compose deployment path (single container, YAML config), direct applicability to any service already emitting OTel traces, and strong backend flexibility. Remaining gate is a completed Collector deployment routing telemetry from at least one active service to an observability backend.
+OpenTelemetry Collector sits in the **Assess** ring of the **Tools** quadrant, at inner position. First studied via the DEV Community article by Nicolas Frankel (2023-11-16). The Collector is a CNCF graduated project and the standard deployment pattern for OpenTelemetry at scale. That standing is third-party reputation, not first-person use: no Collector has been deployed here, and the Trial gate requires that, so it stays at Assess. Inner position reflects a Docker Compose deployment path (single container, YAML config), direct applicability to any service already emitting OTel traces, and strong backend flexibility. The gate to Trial is a completed Collector deployment routing telemetry from at least one active service to an observability backend.

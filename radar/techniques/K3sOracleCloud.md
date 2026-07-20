@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/TelegramBotOnCloudRun]]", "[[radar/techniques/PackerProxmoxTemplates]]"]
 sources: ["https://garutilorenzo.github.io/deploy-kubernetes-for-free-oracle-cloud/"]
 radar_quadrant: Techniques
-radar_ring: Trial
+radar_ring: Assess
 radar_position: center
 ---
 
@@ -53,4 +53,4 @@ The deployment runs entirely within Oracle Cloud's Always Free limits. The prima
 
 ## Radar Assessment
 
-k3s on Oracle Cloud Free Tier sits in the **Trial** ring of the **Techniques** quadrant, at center position. First studied via Lorenzo Garuti's GitHub Pages article (2023-11-04). The combination of Oracle Cloud's unusually generous Always Free tier and k3s's lightweight footprint produces a genuinely viable free Kubernetes environment. Center position reflects a clear trial path (public Terraform module, documented setup) held at center by the ARM64 architecture constraint — some container images lack ARM builds — and the Oracle Cloud account requirement. Remaining gate is a completed cluster deployment running at least one personal workload.
+k3s on Oracle Cloud Free Tier sits in the **Assess** ring of the **Techniques** quadrant, at center position. First studied via Lorenzo Garuti's GitHub Pages article (2023-11-04). The combination of Oracle Cloud's unusually generous Always Free tier and k3s's lightweight footprint produces a genuinely viable free Kubernetes environment. That is a documented path studied third-party, not first-person use: no cluster has been deployed here, and the Trial ring requires that, so it stays at Assess. Center position reflects the documented setup (public Terraform module) held back by the ARM64 architecture constraint — some container images lack ARM builds — and the Oracle Cloud account requirement. The gate to Trial is a completed cluster deployment running at least one personal workload.

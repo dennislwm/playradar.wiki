@@ -41,10 +41,12 @@ Quadrant folders: `radar/techniques/`, `radar/platforms/`, `radar/tools/`, `rada
 
 Check the Thoughtworks Radar FAQ (https://www.thoughtworks.com/en-sg/radar/faq) as a reference for ring definitions. Propose a ring with rationale and an optional `position` (inner / center / outer within the ring).
 
-- **Adopt:** Recommended for broad use; no significant reservations.
+- **Adopt:** Recommended for broad use; no significant reservations. Requires confirmed first-person use (Adopt is Trial plus broad, reservation-free use); third-party evidence does not satisfy the gate.
 - **Trial:** Worth pursuing; requires confirmed first-person use in the user's own production pipeline at least once -- ask the user; third-party evidence does not satisfy the gate.
 - **Assess:** Worth exploring; no first-person production use yet.
 - **Hold:** Proceed with caution; do not start new work with this.
+
+**Assess vs Trial/Adopt gate:** External maturity, reputation, star count, community adoption, "low barrier to trial", or a "documented trial path" describe a technology *worth exploring* -- that is **Assess**. Only the user's own confirmed use crosses into Trial or Adopt. If the rationale would open with "first studied via [source]" and argue from the technology's maturity rather than the user's use, the ring is Assess.
 
 ### Blog sources
 
@@ -122,6 +124,7 @@ python3 helper/query_blips.py --keyword secret env
 
 - `position`: optional; omit if not specified.
 - `returning`: only include (set `true`) when reactivating a previously retired blip.
+- `cascaded`: optional; set `true` on the latest history entry when the blip has been reviewed as a cascade source. Written only by `helper/mark_cascaded.py` (see `/wiki cascade`), never by hand.
 - New blip: add with `status: active` and a single history entry.
 - Existing active blip: append a new history entry; update top-level `ring` and `position`.
 - Existing retired blip: set `status: active`; append history entry with `returning: true`.
@@ -162,7 +165,7 @@ Format: grouped by quadrant, then by ring (Adopt → Trial → Assess → Hold),
 
 Reviews related blips for implied ring or position changes when a blip is promoted or newly added.
 
-**No argument:** Read `_blips.json` via `helper/query_blips.py --ring Trial` and `--ring Adopt`. Present all active Trial and Adopt blips as cascade candidates for the user to select from.
+**No argument:** Run `python3 helper/mark_cascaded.py --pending` to list active Trial/Adopt blips awaiting cascade review (those whose latest history entry lacks `cascaded: true`). Present those as cascade candidates for the user to select from. A blip already cascaded at its current state is skipped until its ring or position changes again, which appends a new unflagged history entry and re-surfaces it automatically.
 
 **With blip name:** Run a targeted cascade analysis for that blip:
 1. Read the blip's article for wikilinks (explicit related blips).
@@ -180,10 +183,12 @@ Reviews related blips for implied ring or position changes when a blip is promot
 
 4. Present findings as a table. User approves per blip.
 5. Apply approved changes using `helper/update_blip.py`, then regenerate `_radar.md`.
+6. Mark the cascaded source blip reviewed: `python3 helper/mark_cascaded.py "<blip-name>"`. This sets `cascaded: true` on its latest history entry so it is skipped by `--pending` until it next changes. Only the source blip is flagged, never the related blips examined.
 
 **Rules:**
 - Promote (ring increase) is never a cascade operation — always a separate deliberate decision.
 - Use `helper/query_blips.py` for all blip lookups.
+- `cascaded: true` on a history entry means "this blip's current state was reviewed as a cascade source". Never set it by hand — use `helper/mark_cascaded.py`.
 
 ## `/wiki radar` command
 

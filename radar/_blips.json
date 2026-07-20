@@ -1051,7 +1051,7 @@
     {
       "name": "Service-Level Objectives",
       "quadrant": "Techniques",
-      "ring": "Adopt",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "A technique for defining reliability targets by translating observed failure modes into quantifiable thresholds on Service-Level Indicators (SLIs), coupled with an error budget that governs development velocity versus stability trade-offs.",
@@ -1062,13 +1062,19 @@
           "ring": "Adopt",
           "position": "inner",
           "rationale": "First studied via The New Stack article on translating failures into SLOs. Mature SRE practice introduced at Google (SRE Book, 2016) and standard in any production service with measurable user traffic by 2023. Inner Adopt reflects no novel tooling requirement and direct applicability to any monitored service stack."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Adopt. Placed on SRE-practice maturity and a third-party article, not first-person use. No SLO defined or tracked in the user's own service."
         }
       ]
     },
     {
       "name": "OpenTelemetry Git Performance",
       "quadrant": "Techniques",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "center",
       "status": "active",
       "description": "A technique for instrumenting Git operations with OpenTelemetry traces via the GIT_TRACE2 event log, enabling SLO-backed monitoring of clone, fetch, and push latencies on self-hosted or large-monorepo Git infrastructure.",
@@ -1079,6 +1085,12 @@
           "ring": "Trial",
           "position": "center",
           "rationale": "First studied via GitHub Engineering Blog (2023-10-16). OpenTelemetry standard is mature; applying it to developer tooling (Git) is an emerging extension. Center position reflects applicability contingent on self-hosted Git infrastructure or large monorepos \u2014 irrelevant for small repos on hosted platforms."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Demoted from Trial. Studied via a third-party blog, not implemented first-person. Center retained: applies only to self-hosted Git or large monorepos."
         }
       ]
     },
@@ -1141,14 +1153,15 @@
           "date": "2026-05-21",
           "ring": "Adopt",
           "position": "inner",
-          "rationale": "First studied via Cloudflare developer documentation (2023-12-26). Free, zero-maintenance solution to a universal custom domain requirement. Inner Adopt reflects immediate, cost-free adoption for any project with a Cloudflare-managed domain \u2014 no evaluation needed."
+          "rationale": "First studied via Cloudflare developer documentation (2023-12-26). Free, zero-maintenance solution to a universal custom domain requirement. Inner Adopt reflects immediate, cost-free adoption for any project with a Cloudflare-managed domain \u2014 no evaluation needed.",
+          "cascaded": true
         }
       ]
     },
     {
       "name": "Terraform Testing",
       "quadrant": "Techniques",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "A layered IaC testing approach: input validation blocks, lifecycle preconditions/postconditions, native terraform test (1.6+) for unit tests, Terratest for integration tests, and OPA/Sentinel for policy-as-code CI enforcement. Applies TDD discipline to infrastructure code.",
@@ -1159,6 +1172,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "First studied via Mattias \u00c5slund's blog (2023-12-26). Native terraform test (1.6, late 2023) removed the primary barrier to entry. Inner Trial reflects a clear low-friction path for any team on Terraform 1.6+ and direct applicability to any infrastructure codebase lacking automated validation. Remaining gate is at least one module covered by terraform test running in CI."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial. Studied via a third-party blog, not first-person: no terraform test written for the user's own IaC."
         }
       ]
     },
@@ -1182,7 +1201,7 @@
     {
       "name": "Syncthing",
       "quadrant": "Tools",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "An open-source, decentralised file sync tool using direct TLS-encrypted peer-to-peer connections with no central server. Handles live bidirectional replication between devices; pairs with rclone for a complete self-hosted backup stack (Syncthing for LAN sync, rclone for offsite archival).",
@@ -1193,6 +1212,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "First studied via GitHub repository (2023-12-23). Mature FOSS project (10+ years). Inner Trial reflects straightforward installation, zero cost, and direct applicability to any self-hosted setup needing live file replication. Pairs naturally with the Personal Data Backup Pipeline blip. Remaining gate is a completed sync configuration across two active devices."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial. Prior placement rested on project maturity and community adoption, not first-person use. It has not been set up or run first-person, which is the Trial gate, so it returns to Assess."
         }
       ]
     },
@@ -1267,7 +1292,7 @@
     {
       "name": "Three-Pass Paper Reading",
       "quadrant": "Techniques",
-      "ring": "Adopt",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "S. Keshav's structured method for reading academic and technical papers efficiently via three decision gates: a 5-10 minute survey pass, a 1-hour comprehension pass, and a deep reconstruction pass reserved for papers directly influencing one's own work.",
@@ -1278,13 +1303,19 @@
           "ring": "Adopt",
           "position": "inner",
           "rationale": "First studied via Keshav's SIGCOMM paper. Widely cited method with zero tooling cost. Inner Adopt reflects that any practitioner reading technical literature regularly should apply this as a default \u2014 compounding signal extraction over a career."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Adopt. Placed on citation record and general applicability, not first-person adoption of the reading method."
         }
       ]
     },
     {
       "name": "Twenty Years of SRE Lessons Learned",
       "quadrant": "Techniques",
-      "ring": "Adopt",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "Google SRE's distilled practitioner lessons across two decades: toil caps at 50%, error budgets as a shared velocity/reliability constraint, gradual rollouts, blameless postmortems, on-call load as a retention metric, and automation over runbooks.",
@@ -1295,6 +1326,12 @@
           "ring": "Adopt",
           "position": "inner",
           "rationale": "Published by Google SRE. Lessons are validated by two decades of production operations and the broader SRE community since the SRE Book (2016). Inner Adopt reflects these as baseline practices for any production engineering team, not optional improvements. Directly complements the Service-Level Objectives blip."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Adopt. Absorbed knowledge validated by the SRE community, not applied first-person in the user's own operations. Closer to a reference than a trialed practice."
         }
       ]
     },
@@ -1409,7 +1446,7 @@
     {
       "name": "OpenTelemetry Collector",
       "quadrant": "Tools",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "A vendor-agnostic telemetry pipeline (CNCF graduated) that decouples instrumented services from observability backends via a receivers-processors-exporters pipeline model. Supports traces, metrics, and logs; deployable as a sidecar agent or central gateway.",
@@ -1420,13 +1457,19 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "First studied via Nicolas Frankel's DEV Community article (2023-11-16). CNCF graduated project; standard OTel deployment pattern. Inner Trial reflects single-container Docker Compose deployment path, direct applicability to any OTel-instrumented service, and strong backend flexibility. Pairs with OpenTelemetry Git Performance blip. Remaining gate is a completed Collector deployment routing telemetry from an active service."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial. Prior placement rested on CNCF-graduated reputation and a third-party article, not first-person use. No Collector deployed here, which is the Trial gate."
         }
       ]
     },
     {
       "name": "Bruno",
       "quadrant": "Tools",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "An open-source, offline-first API client that stores collections as plain .bru text files in Git repositories, enabling version-controlled API definitions and CI-executable request suites. Lightweight alternative to Postman and Insomnia.",
@@ -1437,13 +1480,19 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "First studied via GitHub repository (2023-11-10). Gained traction as Postman alternative following Postman free-tier restrictions. Git-native storage model is a concrete improvement over cloud-synced collections. Inner Trial reflects immediate applicability, frictionless Postman migration path, and CLI runner enabling CI integration. Remaining gate is adoption as primary API client on an active project."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial. Prior placement rested on third-party traction (Postman-alternative momentum) and feature reasoning, not first-person use. Not adopted as the API client for any active project, which is the Trial gate."
         }
       ]
     },
     {
       "name": "k3s on Oracle Cloud Free Tier",
       "quadrant": "Techniques",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "center",
       "status": "active",
       "description": "A technique for running a zero-cost production-grade Kubernetes cluster by combining Oracle Cloud's Always Free tier (4 ARM cores, 24 GB RAM, no expiry) with k3s, a CNCF-certified lightweight Kubernetes distribution, provisioned via a public Terraform module.",
@@ -1454,6 +1503,12 @@
           "ring": "Trial",
           "position": "center",
           "rationale": "First studied via Lorenzo Garuti's GitHub Pages article (2023-11-04). Oracle Cloud Always Free tier is more generous than AWS/GCP equivalents; k3s passes full Kubernetes conformance. Center Trial reflects a clear, documented trial path held by ARM64 architecture constraint (some images lack ARM builds) and Oracle Cloud account requirement. Remaining gate is a completed deployment running at least one personal workload."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Demoted from Trial. Documented path studied third-party, no cluster deployed first-person. Center retained: ARM64 constraint and Oracle account requirement."
         }
       ]
     },
@@ -1511,7 +1566,7 @@
     {
       "name": "C4 Model and Structurizr",
       "quadrant": "Techniques",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "A documentation-as-code technique using the C4 Model's four-level abstraction hierarchy (Context, Containers, Components, Code) rendered from a plain-text DSL via Structurizr, enabling version-controlled architecture diagrams stored alongside the systems they describe.",
@@ -1528,6 +1583,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "Additional source reviewed: Alex Pliutau's ITNEXT article (2024-07-29) covering C4 diagrams with the four-zoom-level model. Reinforces Trial/inner placement. No ring change."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial. Placed on C4 maturity and a third-party article, not first-person: no Structurizr workspace built here."
         }
       ]
     },
@@ -2537,7 +2598,8 @@
           "date": "2026-05-27",
           "ring": "Trial",
           "position": "inner",
-          "rationale": "cloudflared running as a macOS launchd service tunneling the archiveso service in production. Trial gate cleared: deployed tunnel fronting a self-hosted service."
+          "rationale": "cloudflared running as a macOS launchd service tunneling the archiveso service in production. Trial gate cleared: deployed tunnel fronting a self-hosted service.",
+          "cascaded": true
         }
       ]
     },
@@ -4279,8 +4341,8 @@
     {
       "name": "Starlette",
       "quadrant": "Languages & Frameworks",
-      "ring": "Adopt",
-      "position": "center",
+      "ring": "Assess",
+      "position": "inner",
       "status": "active",
       "description": "Lightweight ASGI framework for Python async web services; serves as the foundation layer beneath FastAPI with stable API, minimal overhead, and routing, middleware, WebSocket, and background task support.",
       "wiki_article": "radar/languages/Starlette.md",
@@ -4290,6 +4352,12 @@
           "ring": "Adopt",
           "position": "center",
           "rationale": "Established, production-proven Python async web infrastructure. De facto base layer for FastAPI projects. No significant reservations; center position reflects its role as a foundational dependency rather than a primary selection criterion."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Adopt. Prior placement rested on ecosystem maturity and third-party production reputation, not first-person use. Trial/Adopt require building against it directly, which has not happened, so it returns to Assess."
         }
       ]
     },
@@ -4590,7 +4658,8 @@
           "date": "2026-06-25",
           "ring": "Trial",
           "position": "inner",
-          "rationale": "Varlock (1Password-backed schema-first env manager) retired as superseded on this date, making lpassrc the sole active shell env injection tool in the pipeline. Position unchanged; conviction at inner confirmed."
+          "rationale": "Varlock (1Password-backed schema-first env manager) retired as superseded on this date, making lpassrc the sole active shell env injection tool in the pipeline. Position unchanged; conviction at inner confirmed.",
+          "cascaded": true
         }
       ]
     },
@@ -4607,7 +4676,8 @@
           "date": "2026-05-27",
           "ring": "Adopt",
           "position": "inner",
-          "rationale": "Active credential vault underpinning the entire lpass toolchain. lpassrc (Trial/inner) depends on it for all secret storage and retrieval; auto-load pattern runs at every shell startup via global/env. Adopt reflects daily production use with no near-term replacement intent."
+          "rationale": "Active credential vault underpinning the entire lpass toolchain. lpassrc (Trial/inner) depends on it for all secret storage and retrieval; auto-load pattern runs at every shell startup via global/env. Adopt reflects daily production use with no near-term replacement intent.",
+          "cascaded": true
         }
       ]
     },
@@ -4675,7 +4745,8 @@
           "date": "2026-05-28",
           "ring": "Trial",
           "position": "inner",
-          "rationale": "Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt."
+          "rationale": "Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt.",
+          "cascaded": true
         }
       ]
     },
@@ -4716,7 +4787,7 @@
     {
       "name": "ultralytics",
       "quadrant": "Languages & Frameworks",
-      "ring": "Trial",
+      "ring": "Assess",
       "position": "inner",
       "status": "active",
       "description": "Python framework for real-time object detection, tracking, segmentation, and pose estimation (YOLO family). CLI and Python API with JSON/CSV output; direct video file input. Pipeline-composable stage-1 discovery layer for video workflows. AGPL-3.0; commercial license available.",
@@ -4727,6 +4798,12 @@
           "ring": "Trial",
           "position": "inner",
           "rationale": "58.6k stars, 403 releases, enterprise licensing, TensorRT/ONNX/Docker. Widely deployed object detection; direct video file input with structured output makes it the composable discovery layer for video pipelines."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demoted from Trial. Prior placement rested on third-party adoption signals (stars, releases, wide deployment), not first-person production use. The Trial gate requires confirmed use in the user's own pipeline, which has not happened."
         }
       ]
     },
@@ -4937,7 +5014,8 @@
           "date": "2026-06-24",
           "ring": "Trial",
           "position": "inner",
-          "rationale": "Installed as Claude Code plugin; ran ponytail-audit on helper/ scripts in this repo, findings applied (trimmed docstrings and loader duplication in add_blip.py and update_blip.py). First-person production use confirmed."
+          "rationale": "Installed as Claude Code plugin; ran ponytail-audit on helper/ scripts in this repo, findings applied (trimmed docstrings and loader duplication in add_blip.py and update_blip.py). First-person production use confirmed.",
+          "cascaded": true
         }
       ]
     },
@@ -5127,7 +5205,8 @@
           "date": "2026-06-29",
           "ring": "Trial",
           "position": "inner",
-          "rationale": "Path C pipeline assembled and validated end-to-end on dbmacm3. Implementation (github.com/dennislwm/pylabel) ships as a standalone Python project with Makefile, test suite, two calibrated templates (Avery 6572 letter, Avery L7161 A4), and a confirmed default CUPS printer. make run exports card catalog via Coda CLI, generates QR codes with Segno, renders label sheet via WeasyPrint, and submits to HP LaserJet M211dw in one command."
+          "rationale": "Path C pipeline assembled and validated end-to-end on dbmacm3. Implementation (github.com/dennislwm/pylabel) ships as a standalone Python project with Makefile, test suite, two calibrated templates (Avery 6572 letter, Avery L7161 A4), and a confirmed default CUPS printer. make run exports card catalog via Coda CLI, generates QR codes with Segno, renders label sheet via WeasyPrint, and submits to HP LaserJet M211dw in one command.",
+          "cascaded": true
         }
       ]
     },
@@ -5288,9 +5367,9 @@
     {
       "name": "erm",
       "quadrant": "Tools",
-      "ring": "Assess",
+      "ring": "retired",
       "position": "outer",
-      "status": "active",
+      "status": "retired",
       "description": "Local CLI that strips disfluencies (um, uh, er, hmm, etc.) from recordings of English speech.",
       "wiki_article": "radar/tools/Erm.md",
       "history": [
@@ -5299,6 +5378,12 @@
           "ring": "Assess",
           "position": "outer",
           "rationale": "Narrow single-purpose utility with no first-person production use. Outer position reflects niche applicability without a broader workflow tie-in."
+        },
+        {
+          "date": "2026-07-20",
+          "ring": "retired",
+          "reason": "disqualified",
+          "rationale": "First-person evaluation against real recordings found the output poor quality; the tool did not deliver usable disfluency removal. Actively avoid."
         }
       ]
     },

@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/RESTAPIDesign]]"]
 sources: ["https://github.com/usebruno/bruno"]
 radar_quadrant: Tools
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -58,4 +58,4 @@ Bruno provides a Postman collection importer. Existing Postman collections can b
 
 ## Radar Assessment
 
-Bruno sits in the **Trial** ring of the **Tools** quadrant, at inner position. First studied via the GitHub repository (2023-11-10). The project had significant traction at the time of bookmarking (rapidly growing star count as a Postman replacement following Postman's free tier restrictions in 2023). Inner Trial reflects immediate applicability to any project with an existing API test workflow, a frictionless migration path from Postman, and the git-native storage model as a concrete improvement over the status quo. Remaining gate is adoption as the primary API client for at least one active project.
+Bruno sits in the **Assess** ring of the **Tools** quadrant, at inner position. First studied via the GitHub repository (2023-11-10). The project had significant traction at the time of bookmarking (rapidly growing star count as a Postman replacement following Postman's free tier restrictions in 2023). That is third-party traction, not first-person use: Bruno has not been adopted as the API client for any active project here, and the Trial gate requires that, so it stays at Assess. Inner position reflects immediate applicability to any project with an existing API test workflow, a frictionless migration path from Postman, and the git-native storage model as a concrete improvement over the status quo. The gate to Trial is adoption as the primary API client for at least one active project.

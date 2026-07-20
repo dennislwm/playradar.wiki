@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/ServiceLevelObjectives]]"]
 sources: ["https://github.blog/2023-10-16-measuring-git-performance-with-opentelemetry/"]
 radar_quadrant: Techniques
-radar_ring: Trial
+radar_ring: Assess
 radar_position: center
 ---
 
@@ -34,4 +34,4 @@ For developer tooling more broadly, the same pattern extends to: CI/CD pipeline 
 
 ## Radar Assessment
 
-OpenTelemetry Git Performance sits in the **Trial** ring of the **Techniques** quadrant, at center position. First studied via the GitHub Engineering Blog (2023-10-16). The OpenTelemetry standard is mature and in wide use for service observability; applying it to developer tooling is an emerging extension. Center position reflects that a trial requires self-hosted Git infrastructure or a monorepo with measurable VCS performance problems — the technique is irrelevant on small repositories or fully-hosted platforms. Organisations managing large repos or self-hosted Gitea/GitLab instances have a clear, low-friction path to implementation via `GIT_TRACE2` export.
+OpenTelemetry Git Performance sits in the **Assess** ring of the **Techniques** quadrant, at center position. First studied via the GitHub Engineering Blog (2023-10-16). The OpenTelemetry standard is mature and in wide use for service observability; applying it to developer tooling is an emerging extension. That is third-party study, not first-person use: the technique has not been implemented here, and the Trial ring requires that, so it stays at Assess. Center position reflects that it applies only to self-hosted Git infrastructure or a monorepo with measurable VCS performance problems, and is irrelevant on small repositories or fully-hosted platforms. The gate to Trial is a first-person `GIT_TRACE2`-to-OTel implementation feeding an observability backend.

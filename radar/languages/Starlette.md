@@ -1,8 +1,8 @@
 ---
 title: Starlette
 radar_quadrant: Languages & Frameworks
-radar_ring: Adopt
-radar_position: center
+radar_ring: Assess
+radar_position: inner
 ---
 
 ## Starlette
@@ -13,4 +13,4 @@ The framework is maintained by the Encode organization and has a track record of
 
 ## Radar Assessment
 
-Placed in Languages & Frameworks > Adopt because Starlette is established, production-proven infrastructure in the Python async web space. It has no significant reservations: the API is stable, the community is active, and it is the de facto base layer for FastAPI-based projects. Teams building Python async services can adopt it with confidence. It sits at center position within Adopt reflecting that FastAPI tends to be the user-facing choice while Starlette operates as a foundational dependency rather than a primary selection criterion.
+Placed in Languages & Frameworks / Assess / inner. Starlette is established, production-proven infrastructure in the wider Python async web space and the de facto base layer beneath FastAPI. That standing rests on ecosystem maturity, not on first-person use here: the ring gate for Trial and Adopt requires building against it directly in the user's own work, which has not happened, and third-party reputation does not substitute. It stays at Assess until used first-person. Inner position reflects high relevance and a low barrier to trial rather than niche applicability.

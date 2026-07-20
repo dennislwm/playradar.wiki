@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/LambdaUnitTesting]]", "[[radar/techniques/LLMTDDLoop]]"]
 sources: ["https://mattias.engineer/posts/terraform-testing-and-validation/"]
 radar_quadrant: Techniques
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -97,4 +97,4 @@ Policy rules are versioned alongside infrastructure code and enforced at PR time
 
 ## Radar Assessment
 
-Terraform Testing sits in the **Trial** ring of the **Techniques** quadrant, at inner position. First studied via Mattias Åslund's blog (2023-12-26). The native `terraform test` framework (1.6, released late 2023) removed the primary barrier to entry — previously all IaC testing required Terratest (Go) or cloud-specific tools. Inner Trial reflects a clear, low-friction path via `terraform test` for any team using Terraform 1.6+, and direct applicability to any infrastructure codebase lacking automated validation. Remaining gate is at least one module covered by `terraform test` running in CI.
+Terraform Testing sits in the **Assess** ring of the **Techniques** quadrant, at inner position. First studied via Mattias Åslund's blog (2023-12-26). The native `terraform test` framework (1.6, released late 2023) removed the primary barrier to entry — previously all IaC testing required Terratest (Go) or cloud-specific tools. That is third-party study, not first-person use: no `terraform test` has been written for the user's own IaC, and the Trial ring requires that, so it stays at Assess. Inner position reflects a clear, low-friction path via `terraform test` for any team on Terraform 1.6+, and direct applicability to any infrastructure codebase lacking automated validation. The gate to Trial is at least one module covered by `terraform test` running in CI.

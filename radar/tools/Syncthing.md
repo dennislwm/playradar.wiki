@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/PersonalBackupPipeline]]", "[[radar/techniques/DockerSecuritySelfHosting]]"]
 sources: ["https://github.com/syncthing/syncthing"]
 radar_quadrant: Tools
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -40,4 +40,4 @@ Syncthing has a web UI on `localhost:8384` by default. For server deployments, i
 
 ## Radar Assessment
 
-Syncthing sits in the **Trial** ring of the **Tools** quadrant, at inner position. First studied via the GitHub repository (2023-12-23). The project is mature (10+ years, active development, FOSS) and widely used in the self-hosted community. Inner Trial reflects a straightforward installation path (single binary or Docker), zero ongoing cost, and direct applicability to any self-hosted setup needing live file replication between devices. Syncthing pairs naturally with the Personal Data Backup Pipeline blip. Remaining gate is a completed sync configuration covering at least one active data directory across two devices.
+Syncthing sits in the **Assess** ring of the **Tools** quadrant, at inner position. First studied via the GitHub repository (2023-12-23). The project is mature (10+ years, active development, FOSS) and widely used in the self-hosted community, but it has not been set up or run first-person; third-party maturity does not meet the Trial gate, so it stays at Assess. Inner position reflects a straightforward installation path (single binary or Docker), zero ongoing cost, and direct applicability to any self-hosted setup needing live file replication between devices. Syncthing pairs naturally with the Personal Data Backup Pipeline blip. The gate to Trial is a completed first-person sync configuration covering at least one active data directory across two devices.

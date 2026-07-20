@@ -6,7 +6,7 @@ last_updated: 2026-06-22
 related: ["[[radar/languages/DeepFace]]", "[[radar/tools/FireRedOpenStoryline]]", "[[radar/tools/EditMind]]"]
 sources: ["https://github.com/ultralytics/ultralytics", "https://docs.ultralytics.com/modes/predict/"]
 radar_quadrant: Languages & Frameworks
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -39,10 +39,10 @@ ultralytics fills the object detection layer of a video workflow. It identifies 
 
 ## Radar Assessment
 
-Placed in **Languages & Frameworks / Trial / inner**.
+Placed in **Languages & Frameworks / Assess / inner**.
 
-ultralytics is production-grade: 58.6k stars, enterprise licensing, TensorRT and ONNX export, Docker support, and 403 releases spanning several years. YOLO models are among the most widely deployed object detection systems. The Trial ring reflects confirmed broad production use; inner position reflects direct applicability to video discovery pipelines. The AGPL-3.0 license requires attention for commercial deployments -- a commercial license is available.
+ultralytics is production-grade across the wider community: 58.6k stars, enterprise licensing, TensorRT and ONNX export, Docker support, and 403 releases spanning several years. YOLO models are among the most widely deployed object detection systems. That is third-party evidence, not first-person use: the Trial ring requires confirmed use in the user's own production pipeline, which has not happened, so the blip stays at Assess. Inner position reflects direct applicability to video discovery pipelines and a low barrier to trial. The AGPL-3.0 license requires attention for commercial deployments -- a commercial license is available.
 
 The gap against the full 7-criterion video workflow is expected: ultralytics is a detection library, not an editor or agent. Its role is stage 1 (discovery) in a pipeline terminating at an editing tool. Distinct from [[radar/tools/EditMind]], which wraps YOLO and DeepFace in a server UI; ultralytics invoked directly offers full pipeline composability that edit-mind's undocumented API does not.
 
-Trial gate: confirmed use of ultralytics video inference in a production pipeline, with frame-level detection results consumed programmatically by a downstream tool.
+Gate to Trial: confirmed first-person use of ultralytics video inference in a production pipeline, with frame-level detection results consumed programmatically by a downstream tool.

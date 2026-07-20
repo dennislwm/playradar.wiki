@@ -6,7 +6,7 @@ last_updated: 2026-05-26
 related: ["[[radar/techniques/ArchitecturalDecisionRecords]]", "[[radar/techniques/RequestForDiscussion]]"]
 sources: ["https://dev.to/dorneanu/documentation-as-code-for-cloud-c4-model-structurizr-1ipe", "https://itnext.io/software-architecture-diagrams-with-c4-model-898adcb534c2"]
 radar_quadrant: Techniques
-radar_ring: Trial
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -67,4 +67,4 @@ C4 and Structurizr document the current architecture. [[radar/techniques/Archite
 
 ## Radar Assessment
 
-C4 Model and Structurizr sit in the **Trial** ring of the **Techniques** quadrant, at inner position. First studied via the DEV Community article by Victor Dorneanu (2023-11-03). C4 is a mature model — Thoughtworks placed it in Adopt in 2021. Structurizr Lite is self-hostable and free. Inner position reflects a very low barrier to trial (Docker Compose, one DSL file), direct applicability to any cloud service documentation need, and strong complementarity with ADR already in this stack. Remaining gate is a completed workspace covering at least one active project's architecture.
+C4 Model and Structurizr sit in the **Assess** ring of the **Techniques** quadrant, at inner position. First studied via the DEV Community article by Victor Dorneanu (2023-11-03). C4 is a mature model — Thoughtworks placed it in Adopt in 2021 — and Structurizr Lite is self-hostable and free. That maturity is third-party evidence, not first-person use: no Structurizr workspace has been built here, and the Trial ring requires that, so it stays at Assess. Inner position reflects a very low barrier to trial (Docker Compose, one DSL file), direct applicability to any cloud service documentation need, and strong complementarity with ADR already in this stack. The gate to Trial is a completed workspace covering at least one active project's architecture.

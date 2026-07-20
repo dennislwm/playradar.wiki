@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/DockerSecuritySelfHosting]]"]
 sources: ["https://thenewstack.io/translating-failures-into-service-level-objectives/"]
 radar_quadrant: Techniques
-radar_ring: Adopt
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -35,4 +35,4 @@ The error budget makes SLOs operational. When the budget is healthy, development
 
 ## Radar Assessment
 
-Service-Level Objectives sit in the **Adopt** ring of the **Techniques** quadrant. SLOs are a mature SRE practice introduced at Google and documented widely via the SRE Book (2016). By 2023 they are standard practice in organisations running production services with measurable user traffic. The "translate failures first" framing is a refinement that improves SLO quality by grounding targets in observed failure data rather than arbitrary uptime targets. No novel tooling required — SLOs are a methodology, implemented with existing monitoring infrastructure (Prometheus, Datadog, Grafana).
+Service-Level Objectives sit in the **Assess** ring of the **Techniques** quadrant. SLOs are a mature SRE practice introduced at Google and documented widely via the SRE Book (2016), and by 2023 they are standard practice in organisations running production services with measurable user traffic. That maturity is third-party evidence, not first-person use: SLOs have not been defined or tracked in the user's own service, and the Adopt or Trial ring requires that, so the practice stays at Assess. The "translate failures first" framing is a refinement that improves SLO quality by grounding targets in observed failure data rather than arbitrary uptime targets. No novel tooling required — SLOs are a methodology, implemented with existing monitoring infrastructure (Prometheus, Datadog, Grafana). The gate to Trial is at least one SLO defined and tracked against a real service.

@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/ServiceLevelObjectives]]", "[[radar/techniques/OpenTelemetryGitPerformance]]"]
 sources: ["https://sre.google/resources/practices-and-processes/twenty-years-of-sre-lessons-learned/"]
 radar_quadrant: Techniques
-radar_ring: Adopt
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -34,4 +34,4 @@ The twenty-year summary grounds the abstract [[radar/techniques/ServiceLevelObje
 
 ## Radar Assessment
 
-Twenty Years of SRE Lessons Learned sits in the **Adopt** ring of the **Techniques** quadrant, at inner position. Published by Google SRE (2023-12-01 bookmark). These lessons are not proposals — they are distilled from two decades of production operations at Google scale and have been validated by the broader SRE community since the original SRE Book (2016). Inner Adopt reflects that every production engineering team should apply these principles as a baseline, not as optional improvements. No novel tooling required; the value is in organisational practice and culture.
+Twenty Years of SRE Lessons Learned sits in the **Assess** ring of the **Techniques** quadrant, at inner position. Published by Google SRE (2023-12-01 bookmark). These lessons are distilled from two decades of production operations at Google scale and validated by the broader SRE community since the original SRE Book (2016). That standing is third-party evidence, not first-person use: the principles have not been applied in the user's own operations, and the Adopt ring requires that, so the blip stays at Assess. This entry is closer to absorbed knowledge than to a discrete practice one trials; Assess holds it as a reference until the principles are applied first-person. Inner position reflects broad relevance to any production engineering team.

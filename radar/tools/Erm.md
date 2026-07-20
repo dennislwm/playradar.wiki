@@ -2,11 +2,11 @@
 title: erm
 type: tool
 created: 2026-07-13
-last_updated: 2026-07-13
+last_updated: 2026-07-20
 related: []
 sources: ["https://github.com/dougcalobrisi/erm"]
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: retired
 radar_position: outer
 ---
 
@@ -20,7 +20,7 @@ The tool targets anyone editing spoken-word audio — podcast producers, voice-m
 
 ## Radar Assessment
 
-erm sits in the **Assess** ring of the **Tools** quadrant, at outer position. It is a narrow, single-purpose utility with no first-person production use behind it, which rules out Trial. Outer position reflects that it solves a specific, self-contained problem without connecting to any broader workflow or technique already on this radar — it is worth knowing about but not a technology with wide applicability to current work.
+erm is **retired** from the **Tools** quadrant as disqualified. It entered at Assess/outer on 2026-07-13 as a narrow single-purpose utility. A later first-person evaluation ran the tool against real recordings and found the output poor quality: it did not deliver usable disfluency removal. The disqualified retirement records that verdict so the tool is not revisited. The outer position is auto-derived from the disqualified reason and marks it as known-bad rather than merely niche.
 
 ## References
 

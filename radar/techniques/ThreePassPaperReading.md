@@ -6,7 +6,7 @@ last_updated: 2026-05-21
 related: ["[[radar/techniques/SeniorEngineerHandbook]]", "[[radar/techniques/ExploringGenerativeAI]]"]
 sources: ["http://ccr.sigcomm.org/online/files/p83-keshavA.pdf"]
 radar_quadrant: Techniques
-radar_ring: Adopt
+radar_ring: Assess
 radar_position: inner
 ---
 
@@ -34,4 +34,4 @@ The method applies to any long-form technical document: white papers, RFC specif
 
 ## Radar Assessment
 
-Three-Pass Paper Reading sits in the **Adopt** ring of the **Techniques** quadrant, at inner position. First studied via Keshav's SIGCOMM paper. The technique is widely cited in academic communities and requires no tooling — only the discipline of applying the three-gate structure. Inner Adopt reflects that any practitioner who regularly reads technical literature should apply this method as a default, not as an occasional experiment. Zero cost to adopt; significant compounding return over time.
+Three-Pass Paper Reading sits in the **Assess** ring of the **Techniques** quadrant, at inner position. First studied via Keshav's SIGCOMM paper. The technique is widely cited in academic communities and requires no tooling — only the discipline of applying the three-gate structure. That citation record is third-party evidence, not first-person use: the method has not been adopted as the user's own reading practice, and the Adopt ring requires that, so it stays at Assess. Inner position reflects that any practitioner who regularly reads technical literature could apply this method as a default, at zero cost and with compounding return. The gate to Trial is first-person adoption of the three-pass structure on real papers.
