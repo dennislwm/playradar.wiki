@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-20
+generated: 2026-07-23
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -122,6 +122,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Human-First CLI Design | inner | Evergreen reference directly relevant to CLI-heavy tooling; not yet adopted first-person as a deliberate standard. | [[radar/techniques/HumanFirstCliDesign]] |
 | OpenCLI | outer | Sound idea with a strong OpenAPI precedent, but at version 0.1 and self-described as a proposal from the Spectre.Console org; unratified with limited adoption, so watch rather than build against. | [[radar/techniques/OpenCLI]] |
 | Harness Handbook | outer | Early research artifact (Ruhan Wang, Indiana University, with collaborators) with little adoption. The behavior-to-code tracing method is the reusable idea; novel and unproven in practice, placing it at the outer edge of Assess. | [[radar/techniques/HarnessHandbook]] |
+| Harness Engineering | center | Curated single-author anthology (Ryan Lopopolo, CC-BY-4.0, ~900 stars) framed as a field guide with modest adoption and no productized validation. Center because the transferable value is the framing and vocabulary rather than a runnable artifact. | [[radar/techniques/HarnessEngineering]] |
+| Loop Engineering | center | Blog-sourced workflow pattern (Addy Osmani) absorbed as a Techniques entry; reusable but no first-person production loop yet. Center reflects that the value is the assembled pattern rather than its individually-existing components. | [[radar/techniques/LoopEngineering]] |
+| Apple Guideline-Driven Framework Selection | inner | Compares six iOS/web app-building approaches through Apple App Store review guidelines as the evaluation lens. No first-person production use yet; inner position reflects that the underlying sources (Apple guidelines, each framework issue tracker) are independently verifiable and actionable. | [[radar/techniques/AppleGuidelineDrivenFrameworkSelection]] |
+| Datasette Live-Plus-Static Hosting | inner | Compares four hosting approaches (serverless, persistent VM, self-hosted VPS, static) for a live-plus-static Datasette setup through each platform own published limits, and documents a transform/explore/build/test/deploy pipeline with a mandatory pre-deploy artifact-split stage to prevent sensitive fields reaching the publicly downloadable static SQLite file. No first-person production use yet; inner position reflects that every constraint cited is independently verifiable from platform documentation. | [[radar/techniques/DatasetteHostingConstraints]] |
 
 ## Platforms
 
@@ -331,6 +335,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Conductor | center | Vendor-neutral parallel agent orchestration in a space the radar already tracks via Parallel Coding Agents with tmux. Assess because no first-person production use; center because the product is young (v0.76.0) and pricing, isolation mechanism, and limits are undocumented publicly. | [[radar/tools/Conductor]] |
 | trmnl-telegram | outer | Small niche bridge for one device (11 stars, last push 2025-09); worth exploring, no first-person production use. | [[radar/tools/TrmnlTelegram]] |
 | i-have-adhd | inner | Single-purpose output-styling skill for Claude Code, MIT-licensed and widely starred, but popularity is not production evidence. Directly usable and low-risk to trial in a Claude Code workflow; placement moves only after first-person use. | [[radar/tools/IHaveAdhd]] |
+| claude-obsidian | inner | Mature, heavily adopted single-author PKM tool (MIT, ~9.7k stars, active) with methodology modes and multi-writer locking, but popularity is not first-person production evidence. Inner reflects maturity and low trial barrier; placement moves only after first-person use. | [[radar/tools/ClaudeObsidian]] |
 
 ### Hold
 

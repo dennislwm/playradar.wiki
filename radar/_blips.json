@@ -5568,6 +5568,91 @@
           "rationale": "Single-purpose output-styling skill for Claude Code, MIT-licensed and widely starred, but popularity is not production evidence. Directly usable and low-risk to trial in a Claude Code workflow; placement moves only after first-person use."
         }
       ]
+    },
+    {
+      "name": "claude-obsidian",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A Claude Code plus Obsidian tool that turns dropped-in sources into a self-organizing, cross-linked Markdown knowledge vault and answers questions from everything absorbed; MIT-licensed, ~9.7k stars, based on Karpathy's LLM Wiki pattern.",
+      "wiki_article": "radar/tools/ClaudeObsidian.md",
+      "history": [
+        {
+          "date": "2026-07-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Mature, heavily adopted single-author PKM tool (MIT, ~9.7k stars, active) with methodology modes and multi-writer locking, but popularity is not first-person production evidence. Inner reflects maturity and low trial barrier; placement moves only after first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Harness Engineering",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A named practice of improving AI-agent output by holding the model/agent fixed as a black box and improving the two external levers, context and tools, encoding an organization's nonfunctional requirements and local decisions as retrievable context, examples, tools, and executable checks.",
+      "wiki_article": "radar/techniques/HarnessEngineering.md",
+      "history": [
+        {
+          "date": "2026-07-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Curated single-author anthology (Ryan Lopopolo, CC-BY-4.0, ~900 stars) framed as a field guide with modest adoption and no productized validation. Center because the transferable value is the framing and vocabulary rather than a runnable artifact."
+        }
+      ]
+    },
+    {
+      "name": "Loop Engineering",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Building a system that prompts the agent instead of a human doing it: an autonomous loop that discovers, executes, verifies, and decides next steps, assembled from automations, worktrees, reusable skills, connectors, maker/verifier sub-agents, and persistent state.",
+      "wiki_article": "radar/techniques/LoopEngineering.md",
+      "history": [
+        {
+          "date": "2026-07-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Blog-sourced workflow pattern (Addy Osmani) absorbed as a Techniques entry; reusable but no first-person production loop yet. Center reflects that the value is the assembled pattern rather than its individually-existing components."
+        }
+      ]
+    },
+    {
+      "name": "Apple Guideline-Driven Framework Selection",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A method for choosing a mobile app-building approach (Flet, Toga, Flutter, React Native, or fully native) by evaluating each against Apple App Store review guidelines rather than technical preference alone.",
+      "wiki_article": "radar/techniques/AppleGuidelineDrivenFrameworkSelection.md",
+      "history": [
+        {
+          "date": "2026-07-23",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Compares six iOS/web app-building approaches through Apple App Store review guidelines as the evaluation lens. No first-person production use yet; inner position reflects that the underlying sources (Apple guidelines, each framework issue tracker) are independently verifiable and actionable."
+        }
+      ]
+    },
+    {
+      "name": "Datasette Live-Plus-Static Hosting",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A method for choosing where to host a live login-gated Datasette query layer alongside a public static datasette-lite copy sharing the same SQLite source, evaluated against each hosting platform own published limits, including a pipeline stage that splits sensitive fields out of the file before it reaches the public copy.",
+      "wiki_article": "radar/techniques/DatasetteHostingConstraints.md",
+      "history": [
+        {
+          "date": "2026-07-23",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Compares four hosting approaches (serverless, persistent VM, self-hosted VPS, static) for a live-plus-static Datasette setup through each platform own published limits, and documents a transform/explore/build/test/deploy pipeline with a mandatory pre-deploy artifact-split stage to prevent sensitive fields reaching the publicly downloadable static SQLite file. No first-person production use yet; inner position reflects that every constraint cited is independently verifiable from platform documentation."
+        }
+      ]
     }
   ]
 }
