@@ -14,7 +14,7 @@ Bookmarks file: `api/bookmarks.json` in the `dennislwm/playboard` GitHub reposit
 - Live document: new entries are prepended (newest is index 0, oldest is last).
 - Each object fields: `href`, `description`, `extended`, `meta`, `hash`, `time` (ISO 8601 UTC), `shared`, `toread`, `tags` (space-separated).
 
-Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `last_presented_hash` of the last presented batch's final item. Never present items whose `time` is at or before `last_presented_time`, even if asked to go back.
+Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `last_presented_hash` of the last presented batch's final item. Never present items whose `time` is at or before `last_presented_time`, even if asked to go back. Write it only via `python3 helper/update_cursor.py <last_presented_time> <last_presented_hash>` — never with an inline heredoc. Call it after presenting a batch, never after fetching (fetch must stay re-runnable).
 
 1. Fetch next batch using `python3 helper/fetch_bookmarks.py [batch_size]` from the repo root (reads cursor automatically).
 2. For each item present: timestamp, title, URL, tags, and a radar assessment (proposed quadrant + ring with one-line rationale). Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
@@ -26,7 +26,7 @@ Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `las
    Both sections use the original fetch position number (e.g. 1, 2, 6, 8). Format each item as `- **N.** Title — rationale` (unordered list with bold inline number). Never use markdown ordered list syntax — renderers auto-renumber non-sequential lists, hiding the actual fetch position.
 
 3. Ask the user which items to approve by number (e.g. `2 8`) or elaborate (e.g. `elaborate 5`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
-4. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update cursor silently (no user approval required for cursor writes).
+4. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update the cursor silently via `helper/update_cursor.py` (no user approval required for cursor writes).
 5. After absorbing, immediately fetch and present the next batch. Repeat until the user replies `stop` or no more items remain.
 
 Default batch size is 10. The user may request a different size for the session.

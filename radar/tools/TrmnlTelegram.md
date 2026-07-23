@@ -41,6 +41,34 @@ push a single page but loses navigation. Practical deployment is an always-on
 host, such as a small VPS, a home device, or a hobby-tier container platform,
 using the project's Docker Compose file.
 
+## Trial Path
+
+The intended way to trial this on an always-on host, recorded so the decisions
+do not have to be re-derived later. Not yet executed; running the bot in
+production against this pipeline is the gate to promote this blip to Trial.
+
+The approach is a manual "image-mirror and reconcile" pipeline: because upstream
+ships no published image, a CI job builds the tool's source into a private
+registry image, and a deploy job reconciles it onto the host with an idempotent
+`docker compose up -d`. The build runs off the host, so the small VPS stays a
+pull-only target.
+
+| Decision | Choice | Why |
+|---|---|---|
+| CI platform | GitLab CI on the self-hosted `dbmacm3` runner | Reuses the existing SSH-to-host deploy precedent |
+| Registry | GHCR, image tagged by upstream commit SHA | Traceable, rollback-able; SHA tag enables the skip check |
+| Idempotent build | Skip build+push if the SHA image already exists | Unchanged upstream is a no-op end to end |
+| Trigger | Manual | No push to react to; upstream is third-party |
+| Build source | Build from `src/` in CI | Upstream ships no prebuilt image (`build: ./src/.`) |
+| Deploy auth | SSH as root by key | Non-interactive; sudo has no TTY in a pipeline |
+| Reconcile | `docker compose up -d` against the pinned tag | No-op if current, self-heals if the container died |
+| Reboot survival | `restart: unless-stopped` | Container returns after a host reboot, no pipeline run |
+| Secrets | Bot token + plugin UUID in the lpass `global/env` note | Never baked into the image or the repo |
+
+The runnable pipeline (`.gitlab-ci.yml`, image-based compose, CI/CD variables)
+will live in a separate deployment repository; this section records the
+reasoning, not the executable spec.
+
 ## Why It Matters
 
 The bridge removes the need to hand-build a plugin for the common case of
