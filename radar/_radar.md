@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-23
+generated: 2026-07-28
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -126,6 +126,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Loop Engineering | center | Blog-sourced workflow pattern (Addy Osmani) absorbed as a Techniques entry; reusable but no first-person production loop yet. Center reflects that the value is the assembled pattern rather than its individually-existing components. | [[radar/techniques/LoopEngineering]] |
 | Apple Guideline-Driven Framework Selection | inner | Compares six iOS/web app-building approaches through Apple App Store review guidelines as the evaluation lens. No first-person production use yet; inner position reflects that the underlying sources (Apple guidelines, each framework issue tracker) are independently verifiable and actionable. | [[radar/techniques/AppleGuidelineDrivenFrameworkSelection]] |
 | Datasette Live-Plus-Static Hosting | inner | Compares four hosting approaches (serverless, persistent VM, self-hosted VPS, static) for a live-plus-static Datasette setup through each platform own published limits, and documents a transform/explore/build/test/deploy pipeline with a mandatory pre-deploy artifact-split stage to prevent sensitive fields reaching the publicly downloadable static SQLite file. No first-person production use yet; inner position reflects that every constraint cited is independently verifiable from platform documentation. | [[radar/techniques/DatasetteHostingConstraints]] |
+| Frontier-Edit-Then-Swap |  | Documented technique with measured cost/speed/accuracy tradeoffs from Stencil's blog; no first-person production use yet. | [[radar/techniques/FrontierEditThenSwap]] |
+| Datasette Plugin Authoring | inner | Mature ecosystem with official scaffold and 90+ published examples, but no first-person plugin built yet. | [[radar/techniques/DatasettePluginAuthoring]] |
 
 ## Platforms
 
@@ -336,6 +338,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | trmnl-telegram | outer | Small niche bridge for one device (11 stars, last push 2025-09); worth exploring, no first-person production use. | [[radar/tools/TrmnlTelegram]] |
 | i-have-adhd | inner | Single-purpose output-styling skill for Claude Code, MIT-licensed and widely starred, but popularity is not production evidence. Directly usable and low-risk to trial in a Claude Code workflow; placement moves only after first-person use. | [[radar/tools/IHaveAdhd]] |
 | claude-obsidian | inner | Mature, heavily adopted single-author PKM tool (MIT, ~9.7k stars, active) with methodology modes and multi-writer locking, but popularity is not first-person production evidence. Inner reflects maturity and low trial barrier; placement moves only after first-person use. | [[radar/tools/ClaudeObsidian]] |
+| mcpgrade | outer | New (created 2026-07-18), 19 stars, 7 open issues including unresolved eval-methodology questions (held-out tasks, outcome taxonomy). Worth tracking as a distinct usability-grading layer alongside spec linters, but no first-person use and design still in flux. | [[radar/tools/mcpgrade]] |
+| openworker | inner | New, model-agnostic desktop agent pattern with approval gates; strong early traction but no first-person production use. | [[radar/tools/OpenWorker]] |
+| palmier-io/palmier-pro | inner | Novel AI-agent-as-co-editor pattern via MCP; no first-person production use yet. | [[radar/tools/PalmierPro]] |
+| Berthly | outer | Thin GUI shim over Apple's existing container daemon; fills a real gap but narrow scope and no first-person use. | [[radar/tools/Berthly]] |
 
 ### Hold
 

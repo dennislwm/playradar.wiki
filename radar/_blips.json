@@ -5653,6 +5653,106 @@
           "rationale": "Compares four hosting approaches (serverless, persistent VM, self-hosted VPS, static) for a live-plus-static Datasette setup through each platform own published limits, and documents a transform/explore/build/test/deploy pipeline with a mandatory pre-deploy artifact-split stage to prevent sensitive fields reaching the publicly downloadable static SQLite file. No first-person production use yet; inner position reflects that every constraint cited is independently verifiable from platform documentation."
         }
       ]
+    },
+    {
+      "name": "Frontier-Edit-Then-Swap",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Multi-model agent handoff technique: let a frontier model explore and make its first confident edit, then swap to a cheap model that inherits the exploration trail and edit as in-context example instead of a written plan, avoiding duplicate codebase reads.",
+      "wiki_article": "radar/techniques/FrontierEditThenSwap.md",
+      "history": [
+        {
+          "date": "2026-07-24",
+          "ring": "Assess",
+          "rationale": "Documented technique with measured cost/speed/accuracy tradeoffs from Stencil's blog; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "mcpgrade",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "CLI tool that grades MCP servers on agent-usability - description quality, schema design, naming, token cost, consistency - distinct from spec-compliance linting.",
+      "wiki_article": "radar/tools/mcpgrade.md",
+      "history": [
+        {
+          "date": "2026-07-24",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "New (created 2026-07-18), 19 stars, 7 open issues including unresolved eval-methodology questions (held-out tasks, outcome taxonomy). Worth tracking as a distinct usability-grading layer alongside spec linters, but no first-person use and design still in flux."
+        }
+      ]
+    },
+    {
+      "name": "openworker",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source AI desktop coworker that completes multi-step tasks across 25+ integrated tools rather than just chatting.",
+      "wiki_article": "radar/tools/OpenWorker.md",
+      "history": [
+        {
+          "date": "2026-07-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "New, model-agnostic desktop agent pattern with approval gates; strong early traction but no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "palmier-io/palmier-pro",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source macOS video editor with generative AI on the timeline and an MCP server allowing AI agents to edit the same project.",
+      "wiki_article": "radar/tools/PalmierPro.md",
+      "history": [
+        {
+          "date": "2026-07-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Novel AI-agent-as-co-editor pattern via MCP; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Berthly",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Native macOS GUI for Apple's container tool, giving a Docker Desktop-style experience over the existing container daemon.",
+      "wiki_article": "radar/tools/Berthly.md",
+      "history": [
+        {
+          "date": "2026-07-28",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Thin GUI shim over Apple's existing container daemon; fills a real gap but narrow scope and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Datasette Plugin Authoring",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Hook-based approach to writing Datasette plugins, from one-off plugins-dir files to installable packages via the official cookiecutter scaffold.",
+      "wiki_article": "radar/techniques/DatasettePluginAuthoring.md",
+      "history": [
+        {
+          "date": "2026-07-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Mature ecosystem with official scaffold and 90+ published examples, but no first-person plugin built yet."
+        }
+      ]
     }
   ]
 }
