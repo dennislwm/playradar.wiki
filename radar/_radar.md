@@ -1,5 +1,5 @@
 ---
-generated: 2026-07-28
+generated: 2026-08-10
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -128,6 +128,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Datasette Live-Plus-Static Hosting | inner | Compares four hosting approaches (serverless, persistent VM, self-hosted VPS, static) for a live-plus-static Datasette setup through each platform own published limits, and documents a transform/explore/build/test/deploy pipeline with a mandatory pre-deploy artifact-split stage to prevent sensitive fields reaching the publicly downloadable static SQLite file. No first-person production use yet; inner position reflects that every constraint cited is independently verifiable from platform documentation. | [[radar/techniques/DatasetteHostingConstraints]] |
 | Frontier-Edit-Then-Swap |  | Documented technique with measured cost/speed/accuracy tradeoffs from Stencil's blog; no first-person production use yet. | [[radar/techniques/FrontierEditThenSwap]] |
 | Datasette Plugin Authoring | inner | Mature ecosystem with official scaffold and 90+ published examples, but no first-person plugin built yet. | [[radar/techniques/DatasettePluginAuthoring]] |
+| Custom MCP Server Registration | center | Concrete, currently-accurate steps on two major platforms; no first-person use yet. | [[radar/techniques/CustomMcpServerRegistration]] |
+| Agent-Driven Draw.io Diagramming | center | Two independent implementations across Claude-oriented and GitHub Copilot skills confirm a reproducible cross-platform pattern; no first-person use yet. | [[radar/techniques/AgentDrivenDrawIoDiagramming]] |
+| Prompt-Embedded Style Constraints (ASD-STE100) | outer | Distinct, benchmarked pattern (72.9% STE violation reduction across six Claude models) but single documented instance and no first-person use yet. | [[radar/techniques/PromptEmbeddedStyleConstraints]] |
+| SQLite Production Tuning (WAL, Concurrency, VFS) | outer | Specific, actionable config set but backed only by unverified qualitative performance claims, no benchmark data; no first-person use yet. | [[radar/techniques/SqliteProductionTuning]] |
 
 ## Platforms
 
@@ -195,6 +199,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | agent-vault | inner | Addresses unresolved credential isolation problem in agent deployments. Complements agent-governance-toolkit for complete agent security coverage. Infisical provenance ensures battle-tested secrets backend. Inner position reflects urgency for any production agent deployment. | [[radar/platforms/AgentVault]] |
 | Rayfish | center | Young project (created 2026-06-22, 391 GitHub stars, actively pushed) offering a serverless alternative to NetBird-style mesh VPNs. No first-person production use yet, so center position pending maturity signal. | [[radar/platforms/Rayfish]] |
 | AWS VPC Lattice | inner | Added a Hardening section with CloudFormation examples for six controls beyond auth-policy layering: VPC association security groups (L3/4, distinct from L7 PARC policy), HTTPS listener TLS, SSE-S3 for access log buckets, AccessLogSubscription (confirmed disabled by default), ServiceNetwork-type VPC endpoints for transitive traffic, and control-plane IAM restricting who can modify auth policy. No ring/position change, this is a depth pass; one item (control-plane action names) flagged as verified-by-naming-pattern rather than directly confirmed on an enumerated action list. | [[radar/platforms/AWSVPCLattice]] |
+| cloudflare/cloudflare-os |  | Significant platform entrant for persistent context-connected agent workspaces; no first-person use yet. | [[radar/platforms/CloudflareOs]] |
+| denoland/celld |  | Useful stateful-object model without vendor lock-in; no first-person use yet. | [[radar/platforms/Celld]] |
 
 ## Tools
 
@@ -342,6 +348,19 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | openworker | inner | New, model-agnostic desktop agent pattern with approval gates; strong early traction but no first-person production use. | [[radar/tools/OpenWorker]] |
 | palmier-io/palmier-pro | inner | Novel AI-agent-as-co-editor pattern via MCP; no first-person production use yet. | [[radar/tools/PalmierPro]] |
 | Berthly | outer | Thin GUI shim over Apple's existing container daemon; fills a real gap but narrow scope and no first-person use. | [[radar/tools/Berthly]] |
+| book-to-skill |  | Fast-growing open-source tool (12.7k stars, active maintenance) worth exploring; no first-person production use yet. | [[radar/tools/BookToSkill]] |
+| OpenWiki | outer | Real pain point (stale codebase docs), strong backing and adoption (13.8k stars, MIT, LangChain), but no first-person use yet. | [[radar/tools/OpenWiki]] |
+| SlopCodeBench | outer | Targets a real gap in agent benchmarking (erosion/verbosity under iteration) with institutional backing; no first-person use yet. | [[radar/tools/SlopCodeBench]] |
+| SecretSpec |  | Addresses secrets-provider lock-in with a broad provider ecosystem; no first-person production use yet. | [[radar/tools/SecretSpec]] |
+| TAJD/economist-style-guide-plugin |  | Targets generic AI writing voice with a lightweight install; no first-person use yet. | [[radar/tools/EconomistStyleGuidePlugin]] |
+| AminBlg/SimpleEnglish |  | Well-adopted third-party implementation of ASD-STE100; no first-person use yet, distinct from this wiki own equivalent skill. | [[radar/tools/SimpleEnglish]] |
+| sish |  | Solves the local-tunnel problem without third-party vendor dependency; no first-person use yet. | [[radar/tools/Sish]] |
+| fujitoid/key-amnesia |  | Addresses AI-agent credential exposure with vault + injection + censoring; no first-person use yet. | [[radar/tools/KeyAmnesia]] |
+| jolliai/jolliai |  | Captures decision context from AI coding sessions into commit history automatically; no first-person use yet. | [[radar/tools/Jolliai]] |
+| firecrawl/anydoc |  | Mature high-adoption converter useful for LLM/document ingestion pipelines; no first-person use yet. | [[radar/tools/Anydoc]] |
+| tw93/Mole |  | Very high adoption terminal alternative to paid Mac cleanup GUIs; no first-person use yet. | [[radar/tools/Mole]] |
+| vibingbiochemist/Monoleaf |  | Novel LLM-safe plain-text document model relevant to AI-authored document workflows; no first-person use yet. | [[radar/tools/Monoleaf]] |
+| egorfedorov/claude-context-optimizer |  | Directly applicable to this user own Claude Code usage and cost visibility; no first-person use yet. | [[radar/tools/ClaudeContextOptimizer]] |
 
 ### Hold
 

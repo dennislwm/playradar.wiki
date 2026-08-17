@@ -5753,6 +5753,303 @@
           "rationale": "Mature ecosystem with official scaffold and 90+ published examples, but no first-person plugin built yet."
         }
       ]
+    },
+    {
+      "name": "book-to-skill",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Converts a technical book PDF into a Claude Code skill, giving the assistant a persistent, searchable reference to the book while working.",
+      "wiki_article": "radar/tools/BookToSkill.md",
+      "history": [
+        {
+          "date": "2026-07-30",
+          "ring": "Assess",
+          "rationale": "Fast-growing open-source tool (12.7k stars, active maintenance) worth exploring; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "OpenWiki",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "CLI from LangChain that generates and continuously maintains agent-readable documentation for a codebase, keeping it in sync as code changes.",
+      "wiki_article": "radar/tools/OpenWiki.md",
+      "history": [
+        {
+          "date": "2026-08-01",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Real pain point (stale codebase docs), strong backing and adoption (13.8k stars, MIT, LangChain), but no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Custom MCP Server Registration",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Registering a self-hosted MCP server inside a chat client so the agent can call its tools; the concrete registration steps differ sharply between Claude (short connector flow) and ChatGPT (developer mode, plugin form, per-session activation).",
+      "wiki_article": "radar/techniques/CustomMcpServerRegistration.md",
+      "history": [
+        {
+          "date": "2026-08-01",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Concrete, currently-accurate steps on two major platforms; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Agent-Driven Draw.io Diagramming",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Connecting an agent to Draw.io via the official Draw.io MCP server so it edits native, editable .drawio XML directly instead of producing static diagram images.",
+      "wiki_article": "radar/techniques/AgentDrivenDrawIoDiagramming.md",
+      "history": [
+        {
+          "date": "2026-08-01",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Two independent implementations across Claude-oriented and GitHub Copilot skills confirm a reproducible cross-platform pattern; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Prompt-Embedded Style Constraints (ASD-STE100)",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Embedding a fixed style rule set (e.g. ASD-STE100 Simplified Technical English) directly into agent/system-prompt instructions to eliminate AI-slop writing patterns, rather than filtering output after generation.",
+      "wiki_article": "radar/techniques/PromptEmbeddedStyleConstraints.md",
+      "history": [
+        {
+          "date": "2026-08-01",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Distinct, benchmarked pattern (72.9% STE violation reduction across six Claude models) but single documented instance and no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "SQLite Production Tuning (WAL, Concurrency, VFS)",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Specific PRAGMA and VFS configuration set for running SQLite under real concurrent production traffic: WAL mode, synchronous=NORMAL, passive checkpointing, busy_timeout, cache_size, mmap_size, and replication tools Litestream/LiteFS.",
+      "wiki_article": "radar/techniques/SqliteProductionTuning.md",
+      "history": [
+        {
+          "date": "2026-08-01",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Specific, actionable config set but backed only by unverified qualitative performance claims, no benchmark data; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "SlopCodeBench",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Benchmark scoring coding agents on iterative checkpoints (solve rate, code erosion, verbosity) across accumulating requirement changes rather than one-shot correctness. Produced by SprocketLab with Snorkel AI/DARPA/NSF support.",
+      "wiki_article": "radar/tools/SlopCodeBench.md",
+      "history": [
+        {
+          "date": "2026-08-01",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Targets a real gap in agent benchmarking (erosion/verbosity under iteration) with institutional backing; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "SecretSpec",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Declarative secrets interface separating what an app needs from where secrets are stored, across 27 providers.",
+      "wiki_article": "radar/tools/SecretSpec.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Addresses secrets-provider lock-in with a broad provider ecosystem; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "TAJD/economist-style-guide-plugin",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Claude Code plugin applying The Economist style guide (clarity, precision, brevity) to generated writing.",
+      "wiki_article": "radar/tools/EconomistStyleGuidePlugin.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Targets generic AI writing voice with a lightweight install; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "AminBlg/SimpleEnglish",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Claude Code agent skill enforcing ASD-STE100 Simplified Technical English in generated docs.",
+      "wiki_article": "radar/tools/SimpleEnglish.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Well-adopted third-party implementation of ASD-STE100; no first-person use yet, distinct from this wiki own equivalent skill."
+        }
+      ]
+    },
+    {
+      "name": "sish",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Self-hostable HTTP(S)/WS(S)/TCP tunnel to localhost over SSH, an ngrok alternative.",
+      "wiki_article": "radar/tools/Sish.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Solves the local-tunnel problem without third-party vendor dependency; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "fujitoid/key-amnesia",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "CLI vaulting secrets and injecting them only into child-process env for AI agents, censoring output before the agent sees it.",
+      "wiki_article": "radar/tools/KeyAmnesia.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Addresses AI-agent credential exposure with vault + injection + censoring; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "cloudflare/cloudflare-os",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Hosted agent workspace on Cloudflare Workers for documents, apps, and agents backed by company context and systems.",
+      "wiki_article": "radar/platforms/CloudflareOs.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Significant platform entrant for persistent context-connected agent workspaces; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "jolliai/jolliai",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Automatically turns AI coding sessions into structured development documentation attached to each commit.",
+      "wiki_article": "radar/tools/Jolliai.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Captures decision context from AI coding sessions into commit history automatically; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "denoland/celld",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Self-hosted, distributed Durable Objects programming model, decoupled from Cloudflare vendor lock-in.",
+      "wiki_article": "radar/platforms/Celld.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Useful stateful-object model without vendor lock-in; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "firecrawl/anydoc",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Rust-based converter turning Word, PowerPoint, Excel, PDF, and other office formats into clean Markdown, with Node.js and Python bindings.",
+      "wiki_article": "radar/tools/Anydoc.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Mature high-adoption converter useful for LLM/document ingestion pipelines; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "tw93/Mole",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Terminal tool to clean, uninstall, analyze, optimize, and monitor a Mac.",
+      "wiki_article": "radar/tools/Mole.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Very high adoption terminal alternative to paid Mac cleanup GUIs; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "vibingbiochemist/Monoleaf",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Edits .md files as documents with comments, tracked changes, and metadata stored as plain text in the same file, no hidden model or database.",
+      "wiki_article": "radar/tools/Monoleaf.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Novel LLM-safe plain-text document model relevant to AI-authored document workflows; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "egorfedorov/claude-context-optimizer",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Claude Code plugin tracking token usage and wasted context locally, reporting 30-50% potential API cost savings.",
+      "wiki_article": "radar/tools/ClaudeContextOptimizer.md",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "ring": "Assess",
+          "rationale": "Directly applicable to this user own Claude Code usage and cost visibility; no first-person use yet."
+        }
+      ]
     }
   ]
 }
