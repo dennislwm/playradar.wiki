@@ -6114,6 +6114,36 @@
           "rationale": "Strong external signal (rapid star growth) for more editorial diagram output; no first-person use yet."
         }
       ]
+    },
+    {
+      "name": "aws-cli",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "status": "active",
+      "description": "Official AWS command-line interface, scripting nearly the full surface of AWS service APIs.",
+      "wiki_article": "radar/tools/AwsCli.md",
+      "history": [
+        {
+          "date": "2026-08-17",
+          "ring": "Trial",
+          "rationale": "Confirmed first-person production use at work, clearing the Trial gate; not Adopt since broad, reservation-free use was not established."
+        }
+      ]
+    },
+    {
+      "name": "litellm",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "status": "active",
+      "description": "AI gateway exposing 100+ LLM provider APIs behind a single OpenAI-compatible interface, with cost tracking, guardrails, and load balancing.",
+      "wiki_article": "radar/tools/Litellm.md",
+      "history": [
+        {
+          "date": "2026-08-17",
+          "ring": "Trial",
+          "rationale": "Confirmed first-person use as a gateway for switching between LLM models within AWS Bedrock, clearing the Trial gate; scoped to one integration, not broad reservation-free use."
+        }
+      ]
     }
   ]
 }

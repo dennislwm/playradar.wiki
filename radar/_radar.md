@@ -219,6 +219,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | lpassrc | inner | Varlock (1Password-backed schema-first env manager) retired as superseded on this date, making lpassrc the sole active shell env injection tool in the pipeline. Position unchanged; conviction at inner confirmed. | [[radar/tools/Lpassrc]] |
 | coda-cli | inner | Row-level write surface and template registry confirmed in production use. Outdated CI Docker version and pinned 2022 dependencies are readiness gaps before Adopt. | [[radar/tools/CodaCli]] |
 | ponytail | inner | Installed as Claude Code plugin; ran ponytail-audit on helper/ scripts in this repo, findings applied (trimmed docstrings and loader duplication in add_blip.py and update_blip.py). First-person production use confirmed. | [[radar/tools/Ponytail]] |
+| aws-cli |  | Confirmed first-person production use at work, clearing the Trial gate; not Adopt since broad, reservation-free use was not established. | [[radar/tools/AwsCli]] |
+| litellm |  | Confirmed first-person use as a gateway for switching between LLM models within AWS Bedrock, clearing the Trial gate; scoped to one integration, not broad reservation-free use. | [[radar/tools/Litellm]] |
 
 ### Assess
 
