@@ -6050,6 +6050,70 @@
           "rationale": "Directly applicable to this user own Claude Code usage and cost visibility; no first-person use yet."
         }
       ]
+    },
+    {
+      "name": "TDD in the Agent Loop",
+      "quadrant": "Techniques",
+      "ring": "Hold",
+      "status": "active",
+      "description": "An exploratory study found no clear quality benefit from having agents run TDD inside their own reasoning loop, and non-TDD often scored higher.",
+      "wiki_article": "radar/techniques/TddInAgentLoop.md",
+      "history": [
+        {
+          "date": "2026-08-17",
+          "ring": "Hold",
+          "rationale": "Study evidence shows no discernible benefit over non-TDD agent workflows; incremental TDD locks in early design decisions before full problem shape is known."
+        }
+      ]
+    },
+    {
+      "name": "faaah",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Reuses an existing AI agent subscription seat as a general-purpose AI backend via filesystem request/response files.",
+      "wiki_article": "radar/tools/Faaah.md",
+      "history": [
+        {
+          "date": "2026-08-17",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Very early project (created 2026-08-07), small star count, no first-person use; addresses a narrow seat-vs-API cost niche."
+        }
+      ]
+    },
+    {
+      "name": "modelcontextprotocol/python-sdk",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Official Python SDK for building Model Context Protocol servers and clients, maintained by the modelcontextprotocol org.",
+      "wiki_article": "radar/tools/PythonSdkMcp.md",
+      "history": [
+        {
+          "date": "2026-08-17",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Official first-party SDK for a de facto standard protocol, broad adoption (~24k stars, 422 open issues), but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "diagram-design",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Collection of 29 self-contained HTML+SVG editorial diagram templates for Claude Code, avoiding generic Mermaid output.",
+      "wiki_article": "radar/tools/DiagramDesign.md",
+      "history": [
+        {
+          "date": "2026-08-17",
+          "ring": "Assess",
+          "rationale": "Strong external signal (rapid star growth) for more editorial diagram output; no first-person use yet."
+        }
+      ]
     }
   ]
 }

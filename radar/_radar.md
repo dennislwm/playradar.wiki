@@ -1,5 +1,5 @@
 ---
-generated: 2026-08-10
+generated: 2026-08-17
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -132,6 +132,13 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Agent-Driven Draw.io Diagramming | center | Two independent implementations across Claude-oriented and GitHub Copilot skills confirm a reproducible cross-platform pattern; no first-person use yet. | [[radar/techniques/AgentDrivenDrawIoDiagramming]] |
 | Prompt-Embedded Style Constraints (ASD-STE100) | outer | Distinct, benchmarked pattern (72.9% STE violation reduction across six Claude models) but single documented instance and no first-person use yet. | [[radar/techniques/PromptEmbeddedStyleConstraints]] |
 | SQLite Production Tuning (WAL, Concurrency, VFS) | outer | Specific, actionable config set but backed only by unverified qualitative performance claims, no benchmark data; no first-person use yet. | [[radar/techniques/SqliteProductionTuning]] |
+
+### Hold
+
+
+| Blip | Position | Position Rationale | Article |
+|---|---|---|---|
+| TDD in the Agent Loop |  | Study evidence shows no discernible benefit over non-TDD agent workflows; incremental TDD locks in early design decisions before full problem shape is known. | [[radar/techniques/TddInAgentLoop]] |
 
 ## Platforms
 
@@ -361,6 +368,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | tw93/Mole |  | Very high adoption terminal alternative to paid Mac cleanup GUIs; no first-person use yet. | [[radar/tools/Mole]] |
 | vibingbiochemist/Monoleaf |  | Novel LLM-safe plain-text document model relevant to AI-authored document workflows; no first-person use yet. | [[radar/tools/Monoleaf]] |
 | egorfedorov/claude-context-optimizer |  | Directly applicable to this user own Claude Code usage and cost visibility; no first-person use yet. | [[radar/tools/ClaudeContextOptimizer]] |
+| faaah | outer | Very early project (created 2026-08-07), small star count, no first-person use; addresses a narrow seat-vs-API cost niche. | [[radar/tools/Faaah]] |
+| modelcontextprotocol/python-sdk | inner | Official first-party SDK for a de facto standard protocol, broad adoption (~24k stars, 422 open issues), but no first-person production use yet. | [[radar/tools/PythonSdkMcp]] |
+| diagram-design |  | Strong external signal (rapid star growth) for more editorial diagram output; no first-person use yet. | [[radar/tools/DiagramDesign]] |
 
 ### Hold
 
