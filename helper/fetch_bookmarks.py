@@ -16,7 +16,8 @@ def main():
         cursor = json.load(f)
     cutoff = cursor["last_presented_time"]
 
-    with urllib.request.urlopen(BOOKMARKS_URL) as resp:
+    req = urllib.request.Request(BOOKMARKS_URL, headers={"Cache-Control": "no-cache", "Pragma": "no-cache"})
+    with urllib.request.urlopen(req) as resp:
         data = json.loads(resp.read())
 
     after = [b for b in data if b["time"] > cutoff]

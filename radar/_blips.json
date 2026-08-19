@@ -6144,6 +6144,91 @@
           "rationale": "Confirmed first-person use as a gateway for switching between LLM models within AWS Bedrock, clearing the Trial gate; scoped to one integration, not broad reservation-free use."
         }
       ]
+    },
+    {
+      "name": "Repowise",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A self-hosted codebase intelligence platform combining code health scoring, git-history analytics, automated wiki documentation, and an MCP server that answers why a design decision was made.",
+      "wiki_article": "radar/tools/Repowise.md",
+      "history": [
+        {
+          "date": "2026-08-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Actively maintained, self-hosted, local-first tool with a low-friction pip install trial path. No first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "GQM Software Complexity Assessment",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A five-step Goal-Question-Metric framework for scoring software complexity with cited evidence and confidence levels, used in architecture reviews and pre-refactor baselines.",
+      "wiki_article": "radar/techniques/GqmSoftwareComplexityAssessment.md",
+      "history": [
+        {
+          "date": "2026-08-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Tool-free checklist with a near-zero barrier to first trial. No first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Agent-Orchestrated Codebase Audit",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A four-phase, read-only prompt that constrains an AI agent to inventory, bounded review, validation, and self-audit passes, so a codebase simplification review prioritizes substance over style.",
+      "wiki_article": "radar/techniques/AgentOrchestratedCodebaseAudit.md",
+      "history": [
+        {
+          "date": "2026-08-19",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Copy-pasteable prompt, no dependencies, near-zero cost to trial. No first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "SQL-Exported Ledger Visualization",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A workflow that exports an hledger plain-text ledger to SQLite and visualizes it in Metabase, trading a manual refresh step for reuse of a mature charting tool.",
+      "wiki_article": "radar/techniques/SqlExportedLedgerVisualization.md",
+      "history": [
+        {
+          "date": "2026-08-19",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Composed of existing tools with low technical risk, but requires manual re-export on every ledger change. No first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Foreman",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "An open-source software factory template deploying a four-agent pipeline (classify, plan, implement, review) that turns a ticket into a draft pull request without auto-merging.",
+      "wiki_article": "radar/tools/Foreman.md",
+      "history": [
+        {
+          "date": "2026-08-19",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Six-day-old project with no track record; requires deployment and integration into an issue tracker/CI to get real signal. No first-person use yet."
+        }
+      ]
     }
   ]
 }

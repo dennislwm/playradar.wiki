@@ -1,5 +1,5 @@
 ---
-generated: 2026-08-17
+generated: 2026-08-19
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -132,6 +132,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Agent-Driven Draw.io Diagramming | center | Two independent implementations across Claude-oriented and GitHub Copilot skills confirm a reproducible cross-platform pattern; no first-person use yet. | [[radar/techniques/AgentDrivenDrawIoDiagramming]] |
 | Prompt-Embedded Style Constraints (ASD-STE100) | outer | Distinct, benchmarked pattern (72.9% STE violation reduction across six Claude models) but single documented instance and no first-person use yet. | [[radar/techniques/PromptEmbeddedStyleConstraints]] |
 | SQLite Production Tuning (WAL, Concurrency, VFS) | outer | Specific, actionable config set but backed only by unverified qualitative performance claims, no benchmark data; no first-person use yet. | [[radar/techniques/SqliteProductionTuning]] |
+| GQM Software Complexity Assessment | inner | Tool-free checklist with a near-zero barrier to first trial. No first-person use yet. | [[radar/techniques/GqmSoftwareComplexityAssessment]] |
+| Agent-Orchestrated Codebase Audit | inner | Copy-pasteable prompt, no dependencies, near-zero cost to trial. No first-person use yet. | [[radar/techniques/AgentOrchestratedCodebaseAudit]] |
+| SQL-Exported Ledger Visualization | outer | Composed of existing tools with low technical risk, but requires manual re-export on every ledger change. No first-person use yet. | [[radar/techniques/SqlExportedLedgerVisualization]] |
 
 ### Hold
 
@@ -373,6 +376,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | faaah | outer | Very early project (created 2026-08-07), small star count, no first-person use; addresses a narrow seat-vs-API cost niche. | [[radar/tools/Faaah]] |
 | modelcontextprotocol/python-sdk | inner | Official first-party SDK for a de facto standard protocol, broad adoption (~24k stars, 422 open issues), but no first-person production use yet. | [[radar/tools/PythonSdkMcp]] |
 | diagram-design |  | Strong external signal (rapid star growth) for more editorial diagram output; no first-person use yet. | [[radar/tools/DiagramDesign]] |
+| Repowise | center | Actively maintained, self-hosted, local-first tool with a low-friction pip install trial path. No first-person use yet. | [[radar/tools/Repowise]] |
+| Foreman | outer | Six-day-old project with no track record; requires deployment and integration into an issue tracker/CI to get real signal. No first-person use yet. | [[radar/tools/Foreman]] |
 
 ### Hold
 
