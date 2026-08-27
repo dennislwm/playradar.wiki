@@ -19,4 +19,4 @@ The placement is **Assess** rather than Trial because the underlying need — su
 
 ## References
 
-[herdr-repo]: https://github.com/ogulcancelik/herdr "herdr GitHub repository"
+[herdr-repo]: https://github.com/herdrdev/herdr "herdr GitHub repository"

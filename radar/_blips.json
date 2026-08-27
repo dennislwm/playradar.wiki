@@ -6229,6 +6229,96 @@
           "rationale": "Six-day-old project with no track record; requires deployment and integration into an issue tracker/CI to get real signal. No first-person use yet."
         }
       ]
+    },
+    {
+      "name": "Deterministic Coordination over Agent Adjudication",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Extracting multi-agent coordination and adjudication logic into deterministic code, reserving LLM calls for tasks requiring genuine judgment, to cut token spend.",
+      "wiki_article": "radar/techniques/DeterministicCoordinationOverAgentAdjudication.md",
+      "history": [
+        {
+          "date": "2026-08-27",
+          "ring": "Assess",
+          "rationale": "Documented and demonstrated (8x token reduction in a code-review pipeline) but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Swamp",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "status": "active",
+      "description": "AI automation platform that captures agent-derived problem solutions as versioned, auditable, reusable workflows.",
+      "wiki_article": "radar/platforms/Swamp.md",
+      "history": [
+        {
+          "date": "2026-08-27",
+          "ring": "Assess",
+          "rationale": "Targets a real reuse/auditability gap in agentic workflows; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "nobuzz",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Claude Code skill (/debuzz) that pipes Claude responses through Gemini to strip inflated prose voice, in colleague/manager/director modes.",
+      "wiki_article": "radar/tools/Nobuzz.md",
+      "history": [
+        {
+          "date": "2026-08-27",
+          "ring": "Assess",
+          "rationale": "Small, actively maintained, single-purpose personal-workflow utility; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Saggar",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Native macOS app that tracks and categorizes concurrent terminal sessions by state so the ones needing attention stand out.",
+      "wiki_article": "radar/tools/Saggar.md",
+      "history": [
+        {
+          "date": "2026-08-27",
+          "ring": "Assess",
+          "rationale": "Addresses notification fatigue in agent-heavy terminal workflows; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "cartcut",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Electron-based, layer-driven video editor for motion graphics, built on FFmpeg with Whisper auto-captioning.",
+      "wiki_article": "radar/tools/Cartcut.md",
+      "history": [
+        {
+          "date": "2026-08-27",
+          "ring": "Assess",
+          "rationale": "Active open-source project outside the radar usual dev-tooling focus; included at user request. No first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Loadout",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Native Mac app inventorying Claude Code skills, commands, subagents, plugins, and MCP servers, and tracking real usage via session logs.",
+      "wiki_article": "radar/tools/Loadout.md",
+      "history": [
+        {
+          "date": "2026-08-27",
+          "ring": "Assess",
+          "rationale": "Targets a problem the user directly experiences with Claude Code configuration sprawl; no first-person tool use yet."
+        }
+      ]
     }
   ]
 }

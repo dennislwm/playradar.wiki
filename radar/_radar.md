@@ -1,5 +1,5 @@
 ---
-generated: 2026-08-19
+generated: 2026-08-27
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -135,6 +135,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | GQM Software Complexity Assessment | inner | Tool-free checklist with a near-zero barrier to first trial. No first-person use yet. | [[radar/techniques/GqmSoftwareComplexityAssessment]] |
 | Agent-Orchestrated Codebase Audit | inner | Copy-pasteable prompt, no dependencies, near-zero cost to trial. No first-person use yet. | [[radar/techniques/AgentOrchestratedCodebaseAudit]] |
 | SQL-Exported Ledger Visualization | outer | Composed of existing tools with low technical risk, but requires manual re-export on every ledger change. No first-person use yet. | [[radar/techniques/SqlExportedLedgerVisualization]] |
+| Deterministic Coordination over Agent Adjudication |  | Documented and demonstrated (8x token reduction in a code-review pipeline) but no first-person production use yet. | [[radar/techniques/DeterministicCoordinationOverAgentAdjudication]] |
 
 ### Hold
 
@@ -211,6 +212,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | AWS VPC Lattice | inner | Added a Hardening section with CloudFormation examples for six controls beyond auth-policy layering: VPC association security groups (L3/4, distinct from L7 PARC policy), HTTPS listener TLS, SSE-S3 for access log buckets, AccessLogSubscription (confirmed disabled by default), ServiceNetwork-type VPC endpoints for transitive traffic, and control-plane IAM restricting who can modify auth policy. No ring/position change, this is a depth pass; one item (control-plane action names) flagged as verified-by-naming-pattern rather than directly confirmed on an enumerated action list. | [[radar/platforms/AWSVPCLattice]] |
 | cloudflare/cloudflare-os |  | Significant platform entrant for persistent context-connected agent workspaces; no first-person use yet. | [[radar/platforms/CloudflareOs]] |
 | denoland/celld |  | Useful stateful-object model without vendor lock-in; no first-person use yet. | [[radar/platforms/Celld]] |
+| Swamp |  | Targets a real reuse/auditability gap in agentic workflows; no first-person production use yet. | [[radar/platforms/Swamp]] |
 
 ## Tools
 
@@ -378,6 +380,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | diagram-design |  | Strong external signal (rapid star growth) for more editorial diagram output; no first-person use yet. | [[radar/tools/DiagramDesign]] |
 | Repowise | center | Actively maintained, self-hosted, local-first tool with a low-friction pip install trial path. No first-person use yet. | [[radar/tools/Repowise]] |
 | Foreman | outer | Six-day-old project with no track record; requires deployment and integration into an issue tracker/CI to get real signal. No first-person use yet. | [[radar/tools/Foreman]] |
+| nobuzz |  | Small, actively maintained, single-purpose personal-workflow utility; no first-person production use yet. | [[radar/tools/Nobuzz]] |
+| Saggar |  | Addresses notification fatigue in agent-heavy terminal workflows; no first-person production use yet. | [[radar/tools/Saggar]] |
+| cartcut |  | Active open-source project outside the radar usual dev-tooling focus; included at user request. No first-person production use yet. | [[radar/tools/Cartcut]] |
+| Loadout |  | Targets a problem the user directly experiences with Claude Code configuration sprawl; no first-person tool use yet. | [[radar/tools/Loadout]] |
 
 ### Hold
 
