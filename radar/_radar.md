@@ -1,5 +1,5 @@
 ---
-generated: 2026-08-27
+generated: 2026-08-28
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -384,6 +384,11 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Saggar |  | Addresses notification fatigue in agent-heavy terminal workflows; no first-person production use yet. | [[radar/tools/Saggar]] |
 | cartcut |  | Active open-source project outside the radar usual dev-tooling focus; included at user request. No first-person production use yet. | [[radar/tools/Cartcut]] |
 | Loadout |  | Targets a problem the user directly experiences with Claude Code configuration sprawl; no first-person tool use yet. | [[radar/tools/Loadout]] |
+| Beads | inner | Rapid community traction and referenced as infrastructure for large-scale autonomous agent development. No first-person production use yet. | [[radar/tools/Beads]] |
+| MCP server for Johnny.Decimal | outer | Thin add-on to the existing Johnny.Decimal technique blip rather than a new capability of its own. No first-person production use yet. | [[radar/tools/JohnnyDecimalMcpServer]] |
+| hoop | inner | Explicitly positioned for agents holding production credentials needing a blast-radius limit. Open source, used by publicly listed companies. No first-person production use yet. | [[radar/tools/Hoop]] |
+| Mimik | outer | Documentation-generation convenience tool with no clear tie to coding-agent, security, or memory focus areas yet. | [[radar/tools/Mimik]] |
+| mex | inner | Complements Beads by tracking what the code does rather than what work remains. No first-person production use yet. | [[radar/tools/Mex]] |
 
 ### Hold
 

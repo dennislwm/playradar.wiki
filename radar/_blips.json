@@ -6319,6 +6319,91 @@
           "rationale": "Targets a problem the user directly experiences with Claude Code configuration sprawl; no first-person tool use yet."
         }
       ]
+    },
+    {
+      "name": "Beads",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Task tracker built for AI coding agents, storing tasks with explicit dependency links so an agent can reliably query what work is ready across long multi-session projects.",
+      "wiki_article": "radar/tools/Beads.md",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Rapid community traction and referenced as infrastructure for large-scale autonomous agent development. No first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "MCP server for Johnny.Decimal",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "MCP integration letting an AI assistant query Johnny.Decimal documentation and course material directly through chat instead of manual browsing.",
+      "wiki_article": "radar/tools/JohnnyDecimalMcpServer.md",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Thin add-on to the existing Johnny.Decimal technique blip rather than a new capability of its own. No first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "hoop",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Policy gateway sitting between people or agents and infrastructure, inspecting and optionally blocking or masking commands before they reach databases, servers, or containers.",
+      "wiki_article": "radar/tools/Hoop.md",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Explicitly positioned for agents holding production credentials needing a blast-radius limit. Open source, used by publicly listed companies. No first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Mimik",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Browser extension that observes a workflow and auto-generates an annotated step-by-step guide with screenshots, running locally.",
+      "wiki_article": "radar/tools/Mimik.md",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Documentation-generation convenience tool with no clear tie to coding-agent, security, or memory focus areas yet."
+        }
+      ]
+    },
+    {
+      "name": "mex",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Persistent memory tool for AI coding agents maintaining a live map of a codebase and flagging documentation drift against the actual code.",
+      "wiki_article": "radar/tools/Mex.md",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Complements Beads by tracking what the code does rather than what work remains. No first-person production use yet."
+        }
+      ]
     }
   ]
 }
