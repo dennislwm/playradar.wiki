@@ -1,5 +1,5 @@
 ---
-generated: 2026-08-28
+generated: 2026-09-04
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -389,6 +389,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | hoop | inner | Explicitly positioned for agents holding production credentials needing a blast-radius limit. Open source, used by publicly listed companies. No first-person production use yet. | [[radar/tools/Hoop]] |
 | Mimik | outer | Documentation-generation convenience tool with no clear tie to coding-agent, security, or memory focus areas yet. | [[radar/tools/Mimik]] |
 | mex | inner | Complements Beads by tracking what the code does rather than what work remains. No first-person production use yet. | [[radar/tools/Mex]] |
+| OpenExecutive | center | Young project (created mid-2026) with rapid star growth and an interesting single-persona multi-agent orchestration pattern; no first-person use yet. | [[radar/tools/OpenExecutive]] |
+| Concat | outer | Alpha pre-release with unstable cross-platform support; no first-person use yet. | [[radar/tools/Concat]] |
 
 ### Hold
 

@@ -6404,6 +6404,40 @@
           "rationale": "Complements Beads by tracking what the code does rather than what work remains. No first-person production use yet."
         }
       ]
+    },
+    {
+      "name": "OpenExecutive",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open source multi-agent system giving a single coherent executive persona backed by eight specialist Claude agents (strategy, finance, HR, legal, ops, marketing, product, board).",
+      "wiki_article": "radar/tools/OpenExecutive.md",
+      "history": [
+        {
+          "date": "2026-09-04",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Young project (created mid-2026) with rapid star growth and an interesting single-persona multi-agent orchestration pattern; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Concat",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Free, open source, local-first CapCut alternative built on a native Rust engine; no account, watermark, or subscription. Formerly named WolfCut.",
+      "wiki_article": "radar/tools/Concat.md",
+      "history": [
+        {
+          "date": "2026-09-04",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Alpha pre-release with unstable cross-platform support; no first-person use yet."
+        }
+      ]
     }
   ]
 }
