@@ -816,7 +816,7 @@
       "ring": "Assess",
       "position": "inner",
       "status": "active",
-      "description": "An open-source AWS emulator built with Quarkus Native; wire-compatible with LocalStack (same port, credentials), 138x faster startup, MIT licensed with no auth token or feature gating. 68 AWS services as of 2026-07-11; no VPC Lattice support.",
+      "description": "An open-source AWS emulator built with Quarkus Native; wire-compatible with LocalStack (same port, credentials), 138x faster startup, now 150+ services documented with vendor-published per-feature depth and a 1,925/1,925 SDK-conformance test result.",
       "wiki_article": "radar/tools/Floci.md",
       "history": [
         {
@@ -830,6 +830,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Service coverage grew from 45 to 68 AWS services since first study (2026-05-19). Confirmed via GitHub repo (README + code search) that VPC Lattice is not supported; networking coverage stops at Route53, Cloud Map, ELB v2, CloudFront, and API Gateway. Ring and position unchanged, this is a data refresh, not a promotion."
+        },
+        {
+          "date": "2026-09-06",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Service count grew from 68 to 150+; direct reward/risk/fidelity comparison against MiniStack confirms Floci as the recommended default AWS emulator, given vendor-documented gaps and a checkable SDK-conformance metric."
         }
       ]
     },
@@ -893,9 +899,9 @@
       "name": "MiniStack",
       "quadrant": "Tools",
       "ring": "Assess",
-      "position": "center",
+      "position": "outer",
       "status": "active",
-      "description": "A free, open-source AWS emulator using real infrastructure components \u2014 actual Postgres/MySQL containers for RDS, real Redis for ElastiCache, real Docker for ECS. MIT licensed; 60+ AWS services; 2,400+ SDK tests passing. LocalStack alternative focused on production-fidelity over startup speed.",
+      "description": "A free, open-source AWS emulator using real infrastructure components -- actual Postgres/MySQL containers for RDS, real Redis for ElastiCache -- with 60+ services claimed, several explicitly stubbed (CloudTrail, AWS Config, Backup, Amazon MQ) and \"Full\" ratings unverified against its issue tracker.",
       "wiki_article": "radar/tools/MiniStack.md",
       "history": [
         {
@@ -903,6 +909,12 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "First studied via ministack.org. No personal use. Real-infrastructure approach is distinct from Floci (Quarkus native, 24ms startup); both are free LocalStack alternatives. Center position reflects Floci is the higher-priority trial candidate for CI/CD use cases; MiniStack is relevant when production-fidelity integration tests (real Postgres, real Redis) are the priority. Remaining gate is a project where real container infrastructure fidelity is required."
+        },
+        {
+          "date": "2026-09-06",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Comparison against Floci on reward/risk/fidelity favors Floci; MiniStack service-depth claims are self-reported and unverified, and several services are explicit stubs. Position weakened from center to outer -- still relevant for real-Postgres/Redis-backed integration fidelity."
         }
       ]
     },
@@ -6526,6 +6538,21 @@
           "date": "2026-09-06",
           "ring": "Assess",
           "rationale": "Distinct spec-as-permanent-truth stance vs. prompt-as-disposable-spec pattern in spec-kit/OpenSpec/Verified Spec-Driven Development, but tooling narrowly scoped to Vaadin/Angular/JPA; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "terraform-provider-aws",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "status": "active",
+      "description": "HashiCorp official Terraform provider for AWS; hand-written per-resource coverage since 2017, weekly releases, complementary to the newer Cloud Control API-based awscc provider.",
+      "wiki_article": "radar/tools/TerraformProviderAws.md",
+      "history": [
+        {
+          "date": "2026-09-06",
+          "ring": "Trial",
+          "rationale": "Confirmed first-person use against real AWS infrastructure in dennislwm/awscode (2021, populated terraform.tfstate), plus a LocalStack-backed runbook in dennislwm/examprep-terraform (2024); mature, actively maintained, and wire-compatible with Floci/MiniStack for local emulation."
         }
       ]
     }

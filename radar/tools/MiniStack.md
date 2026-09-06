@@ -2,12 +2,12 @@
 title: MiniStack
 type: tool
 created: 2026-05-19
-last_updated: 2026-05-19
+last_updated: 2026-09-06
 related: ["[[Playradar]]", "[[radar/tools/Floci]]", "[[radar/techniques/LambdaUnitTesting]]"]
 sources: ["https://ministack.org/"]
 radar_quadrant: Tools
 radar_ring: Assess
-radar_position: center
+radar_position: outer
 ---
 
 # MiniStack
@@ -39,6 +39,8 @@ Both MiniStack and Floci emerged as LocalStack alternatives following LocalStack
 
 The choice depends on whether startup speed or infrastructure realism is the higher priority for a given project.
 
+A closer look at per-service depth shows MiniStack's landing page states many services as fully covered (S3, SQS, SNS, DynamoDB, IAM, Route53, EventBridge, Step Functions, and others), but explicitly labels several as stubs with no real behaviour: CloudFront, WAF Classic, CloudTrail (no real event logging), AWS Config (rules not evaluated), Cost & Usage Reports (no real billing data), Backup, and Amazon MQ (no real broker). Unlike Floci's documented SDK-conformance test result, MiniStack's "Full" ratings are self-reported on its own site and have not been independently verified against its issue tracker.
+
 ## Radar Assessment
 
-MiniStack sits in the **Assess** ring of the **Tools** quadrant, at center position. First studied via ministack.org on 2026-05-19; no personal use. The real-infrastructure approach is a distinct and legitimate design choice from Floci, warranting its own blip. Center position reflects that Floci is the higher-priority trial candidate given its startup-speed advantage for CI/CD — MiniStack is worth trialing when production-fidelity integration tests are the primary concern. The remaining gate is a project where real Postgres or Redis container behaviour is necessary.
+MiniStack sits in the **Assess** ring of the **Tools** quadrant, at outer position. First studied via ministack.org on 2026-05-19; no personal use. The real-infrastructure approach is a distinct and legitimate design choice from Floci, warranting its own blip. A direct reward/risk/fidelity comparison against [[radar/tools/Floci]] favours Floci: Floci's gaps are vendor-documented and its service fidelity has a checkable SDK-conformance metric, while MiniStack's broader "Full" claims remain unverified marketing text. Position is moved from center to outer to reflect this — MiniStack remains a legitimate choice specifically when a project needs the highest possible fidelity for real-Postgres/Redis-backed integration tests, but is no longer the co-equal alternative to Floci it was at first study. The remaining gate is a project where real Postgres or Redis container behaviour is necessary.
