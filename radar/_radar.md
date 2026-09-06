@@ -1,5 +1,5 @@
 ---
-generated: 2026-09-04
+generated: 2026-09-06
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -136,6 +136,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Agent-Orchestrated Codebase Audit | inner | Copy-pasteable prompt, no dependencies, near-zero cost to trial. No first-person use yet. | [[radar/techniques/AgentOrchestratedCodebaseAudit]] |
 | SQL-Exported Ledger Visualization | outer | Composed of existing tools with low technical risk, but requires manual re-export on every ledger change. No first-person use yet. | [[radar/techniques/SqlExportedLedgerVisualization]] |
 | Deterministic Coordination over Agent Adjudication |  | Documented and demonstrated (8x token reduction in a code-review pipeline) but no first-person production use yet. | [[radar/techniques/DeterministicCoordinationOverAgentAdjudication]] |
+| Local LLM Memory Sizing |  | Reusable sizing method documented in a third-party local-inference setup write-up; no first-person application yet. | [[radar/techniques/LocalLlmMemorySizing]] |
+| AI Unified Process (AIUP) |  | Distinct spec-as-permanent-truth stance vs. prompt-as-disposable-spec pattern in spec-kit/OpenSpec/Verified Spec-Driven Development, but tooling narrowly scoped to Vaadin/Angular/JPA; no first-person use yet. | [[radar/techniques/AiUnifiedProcess]] |
 
 ### Hold
 
@@ -391,6 +393,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | mex | inner | Complements Beads by tracking what the code does rather than what work remains. No first-person production use yet. | [[radar/tools/Mex]] |
 | OpenExecutive | center | Young project (created mid-2026) with rapid star growth and an interesting single-persona multi-agent orchestration pattern; no first-person use yet. | [[radar/tools/OpenExecutive]] |
 | Concat | outer | Alpha pre-release with unstable cross-platform support; no first-person use yet. | [[radar/tools/Concat]] |
+| archify |  | Active large open-source project with a notable validated-diagram-generation loop; no first-person use yet. | [[radar/tools/Archify]] |
+| LosslessCut |  | Relevant option for personal video editing workflows; no first-person use yet. | [[radar/tools/LosslessCut]] |
+| multi-worker-pm-skill |  | Notable PM-orchestrates-workers pattern with strong safety gating; heavy dependency chain (compound-engineering plugin, Herdr runtime); no first-person use yet. | [[radar/tools/MultiWorkerPmSkill]] |
+| vault-cortex |  | Extends agent-to-Obsidian access seen in ClaudeObsidian with broader search/memory/task features; no first-person use yet. | [[radar/tools/VaultCortex]] |
 
 ### Hold
 
