@@ -6555,6 +6555,142 @@
           "rationale": "Confirmed first-person use against real AWS infrastructure in dennislwm/awscode (2021, populated terraform.tfstate), plus a LocalStack-backed runbook in dennislwm/examprep-terraform (2024); mature, actively maintained, and wire-compatible with Floci/MiniStack for local emulation."
         }
       ]
+    },
+    {
+      "name": "Dynamic Workflow Design Patterns",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A catalog of 20 named, reusable orchestration patterns (fan-out/reduce, adversarial verify, loop-until-dry, etc.) for coordinating many AI agents deterministically.",
+      "wiki_article": "radar/techniques/DynamicWorkflowDesignPatterns.md",
+      "history": [
+        {
+          "date": "2026-09-12",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Systematic, well-organized technique catalog worth exploring; no first-person production use yet, so Assess not Trial."
+        }
+      ]
+    },
+    {
+      "name": "workflows-plugin",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Claude Code plugin packaging the Dynamic Workflow Design Patterns catalog and Anthropic's workflow docs into ready-to-use orchestration tooling.",
+      "wiki_article": "radar/tools/WorkflowsPlugin.md",
+      "history": [
+        {
+          "date": "2026-09-12",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Very early-stage plugin (1 star, 1 open issue); worth watching but minimal adoption signal, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "okf-agent-memory",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Git-native persistent memory for AI coding agents implementing Google OKF v0.2 with embedded sub-300us BM25 search and an embedded MCP server, no external database required.",
+      "wiki_article": "radar/tools/OkfAgentMemory.md",
+      "history": [
+        {
+          "date": "2026-09-12",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong external adoption signal (578 stars, active maintenance, low open-issue count) but no first-person production use, so Assess not Trial."
+        }
+      ]
+    },
+    {
+      "name": "NetHack Learning Environment (NLE)",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Meta AI-originated research harness (pip install nle, latest v1.3.0) that patches NetHack 3.6.7 to expose game state as structured arrays (glyphs, stats, message, inventory) in-process via a Gymnasium API, using a coroutine handoff (fcontext yield/resume) in place of NetHack own blocking terminal I/O -- for building agents to play NetHack programmatically without screen scraping or a separate process/IPC boundary.",
+      "wiki_article": "radar/tools/NetHackLearningEnvironment.md",
+      "history": [
+        {
+          "date": "2026-09-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Verified via source that observations expose glyphs, blstats, message, and inv_* arrays directly (nle/env/base.py), confirming a structured-state API rather than terminal capture. Original facebookresearch/nle is archived; NetHack-LE/nle fork is the actively maintained successor (latest release v1.3.0, bundling NetHack 3.6.7 -- distinct from the user own Homebrew-installed NetHack 5.0.0, an unrelated game version). Deeper review (src/nle.c, win/rl/pynethack.cc, win/rl/winrl.cc) confirmed the mechanism: NetHack own game loop is compiled into libnethack.so with a custom win/rl window port that calls nle_yield() (a fcontext stackful-coroutine switch) instead of blocking on terminal input, so Python and the game loop share one process with no IPC; each environment instance runs its own private ~1MB copy of the library since NetHack state is global. Save/resume is not exposed: reset() always starts a new game and there is no restore-from-save path wired through nle_reset() -- patchable (est. 1-3 days) since NetHack own dorestore() logic already exists in the vendored source, but unverified whether it tolerates re-entry via the coroutine restart. Confirmed via doc/nle/source/deterministic_seeds.rst that NLE also deliberately alters gameplay for reproducibility: separately seedable core/display RNGs, an optional isolated level-generation seed, and an optional fix_moon_phase flag freezing wall-clock-driven effects (moon phase, Friday 13th, night, midnight). Also confirmed via nle/nethack/nethack.py that NLE does not read a ~/.nethackrc config file like standalone NetHack; options are passed as a Python list at construction, defaulting to a built-in preset (e.g. nobones, runmode:teleport) tuned for automated play. Confirmed via CMakeLists.txt that the default HACKDIR is ~/nethackdir.nle, separate from a standalone install own save/lock directory, so both can run concurrently under identical player names with no lock collision. Confirmed via pynethack.cc that misuse (step before reset, oversized config strings) raises catchable Python exceptions rather than corrupting state, though a genuine engine crash still takes down the whole process since there is no isolation. Compared against tmux-based terminal capture as an alternative acquisition method: capture requires re-interpreting ambiguous on-screen symbols, has no turn-completion signal, no episode/reward/seeding structure, and is bound to real terminal rendering speed versus in-process library stepping -- its one advantage is needing no patched engine, so it still works for games without a research API. Also explored driving actions via Claude Code CLI headless mode (claude -p, print mode, no tool permissions, single-word response) under a Pro subscription as a manual policy: no API key or training needed, but per-call latency plus the subscription own rolling usage limits cap this at a single watched playthrough, not a training-scale loop. No first-person production use yet, so Assess rather than Trial."
+        }
+      ]
+    },
+    {
+      "name": "JobNavigator",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Self-hosted (Docker, MIT license) job-hunt automation: scrapes career pages and job boards, scores openings against your resumes with AI, tailors resumes/cover letters, auto-fills applications from a persona, tracks applications, Telegram alerts.",
+      "wiki_article": "radar/tools/JobNavigator.md",
+      "history": [
+        {
+          "date": "2026-09-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Active project (113 stars, 0 open issues, pushed 2026-09-11), self-hosted with no vendor lock-in. No first-person production use yet, so Assess not Trial."
+        }
+      ]
+    },
+    {
+      "name": "Ralph (Autonomous Coding Loop)",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Geoff Huntley own named technique for unattended AI coding agents: clear context every iteration, carry state via files on disk (plan, specs, AGENTS.md) instead of conversation memory, 3 phases (requirements, plan, build) sharing 1 loop mechanism.",
+      "wiki_article": "radar/techniques/RalphAutonomousCodingLoop.md",
+      "history": [
+        {
+          "date": "2026-09-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong community attention (ralph-playbook operational guide has 1000+ stars); related to existing Scaling Long-Running Autonomous Coding and Loop Engineering blips but a distinct named technique. No first-person production use yet, so Assess not Trial."
+        }
+      ]
+    },
+    {
+      "name": "Deterministic-Tool / Agent-Reasoning Partition",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Route anything with one correct answer into plain deterministic tool functions, reserve LLM agent reasoning for genuine judgment calls; chain pipeline stages with typed JSON contracts, treat constraint violations as retryable workflow state, and split evaluation into LLM-as-judge (behavior) plus code-based metrics (accuracy).",
+      "wiki_article": "radar/techniques/DeterministicToolAgentPartition.md",
+      "history": [
+        {
+          "date": "2026-09-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Demonstrated in an AWS Architecture Blog case study (Bedrock AgentCore inventory-forecast-to-purchase-order pipeline); vendor case study evidence, not first-person production use, so Assess not Trial."
+        }
+      ]
+    },
+    {
+      "name": "Keelhaven",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Free, open-source macOS menu-bar app for scheduled, on-device-encrypted backups to user-owned storage (external drive, NAS, S3-compatible) in the standard restic format; no account or subscription. Outside this radar own usual AI-agent scope, absorbed at user request.",
+      "wiki_article": "radar/tools/Keelhaven.md",
+      "history": [
+        {
+          "date": "2026-09-14",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "General-purpose personal backup tool, not AI-agent/LLM tooling -- absorbed at explicit user request despite falling outside this radar own established scope. No first-person production use, so Assess; outer position reflects the scope mismatch."
+        }
+      ]
     }
   ]
 }
