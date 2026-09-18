@@ -6691,6 +6691,68 @@
           "rationale": "General-purpose personal backup tool, not AI-agent/LLM tooling -- absorbed at explicit user request despite falling outside this radar own established scope. No first-person production use, so Assess; outer position reflects the scope mismatch."
         }
       ]
+    },
+    {
+      "name": "KeyCut",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Free cross-platform lossless video editor with a keyframe-based timeline, marker workflow, and per-segment export.",
+      "wiki_article": "radar/tools/KeyCut.md",
+      "history": [
+        {
+          "date": "2026-09-18",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Very new project (published 2026-09-08, 16 stars); differentiated from LosslessCut by a marker/timeline editing model but no first-person use or track record yet."
+        }
+      ]
+    },
+    {
+      "name": "Knap",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Template language that converts JSON data into Markdown, including frontmatter and Obsidian-specific syntax; originated as Obsidian's own templating engine.",
+      "wiki_article": "radar/tools/Knap.md",
+      "history": [
+        {
+          "date": "2026-09-18",
+          "ring": "Assess",
+          "rationale": "Real production pedigree via Obsidian and its plugins, but third-party evidence; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "dbt-charts",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Official dbt Labs tool for declaring charts, KPIs, and tables directly in a dbt project via YAML.",
+      "wiki_article": "radar/tools/DbtCharts.md",
+      "history": [
+        {
+          "date": "2026-09-18",
+          "ring": "Assess",
+          "rationale": "Strong external adoption signal (441 stars, active issue backlog implying real usage) but no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Capsule",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "AI-generated, portable single-file desktop apps (.capsule) bundling an HTML UI and local SQLite data.",
+      "wiki_article": "radar/tools/Capsule.md",
+      "history": [
+        {
+          "date": "2026-09-18",
+          "ring": "Assess",
+          "rationale": "Novel document-as-app model worth tracking; very early (v0.5.2), no first-person use or disclosed production signals."
+        }
+      ]
     }
   ]
 }
