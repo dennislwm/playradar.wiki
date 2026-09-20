@@ -1,5 +1,5 @@
 ---
-generated: 2026-09-18
+generated: 2026-09-20
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -141,6 +141,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Dynamic Workflow Design Patterns | inner | Systematic, well-organized technique catalog worth exploring; no first-person production use yet, so Assess not Trial. | [[radar/techniques/DynamicWorkflowDesignPatterns]] |
 | Ralph (Autonomous Coding Loop) | inner | Strong community attention (ralph-playbook operational guide has 1000+ stars); related to existing Scaling Long-Running Autonomous Coding and Loop Engineering blips but a distinct named technique. No first-person production use yet, so Assess not Trial. | [[radar/techniques/RalphAutonomousCodingLoop]] |
 | Deterministic-Tool / Agent-Reasoning Partition | inner | Demonstrated in an AWS Architecture Blog case study (Bedrock AgentCore inventory-forecast-to-purchase-order pipeline); vendor case study evidence, not first-person production use, so Assess not Trial. | [[radar/techniques/DeterministicToolAgentPartition]] |
+| Propose-Then-Validate Agent Gate | inner | Reusable pattern documented in an AWS Compute Blog airline rebooking example; no first-person production use. | [[radar/techniques/ProposeThenValidateAgentGate]] |
+| Automated Least-Privilege Remediation | inner | Pattern from an AWS Security Blog post; no first-person production use. | [[radar/techniques/AutomatedLeastPrivilegeRemediation]] |
+| Checksum Validation over Regex | outer | Single blog source, narrow scope, no first-person use. | [[radar/techniques/ChecksumValidationOverRegex]] |
+| Narrative-First Presentation | inner | Reusable five-step method from a single essay on martinfowler.com; no first-person use. | [[radar/techniques/NarrativeFirstPresentation]] |
 
 ### Hold
 
@@ -218,6 +222,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | cloudflare/cloudflare-os |  | Significant platform entrant for persistent context-connected agent workspaces; no first-person use yet. | [[radar/platforms/CloudflareOs]] |
 | denoland/celld |  | Useful stateful-object model without vendor lock-in; no first-person use yet. | [[radar/platforms/Celld]] |
 | Swamp |  | Targets a real reuse/auditability gap in agentic workflows; no first-person production use yet. | [[radar/platforms/Swamp]] |
+| Nominatim | inner | Long history and scale as external maturity signals; no first-person production use confirmed. | [[radar/platforms/Nominatim]] |
 
 ## Tools
 
@@ -410,6 +415,12 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Knap |  | Real production pedigree via Obsidian and its plugins, but third-party evidence; no first-person use yet. | [[radar/tools/Knap]] |
 | dbt-charts |  | Strong external adoption signal (441 stars, active issue backlog implying real usage) but no first-person production use. | [[radar/tools/DbtCharts]] |
 | Capsule |  | Novel document-as-app model worth tracking; very early (v0.5.2), no first-person use or disclosed production signals. | [[radar/tools/Capsule]] |
+| SnapEnv | inner | Fills a gap between .env files and heavier secret managers; vendor-site evidence only, server-side decryption and licence unverified. | [[radar/tools/SnapEnv]] |
+| grim | outer | Sensible design on age, but repo created 2026-08-22 with 0 stars and no first-person use. | [[radar/tools/Grim]] |
+| cloudflare/security-audit-skill | inner | Strong external signals (Cloudflare origin, MIT, ~17k stars) but no first-person use. | [[radar/tools/CloudflareSecurityAuditSkill]] |
+| Pizza Bot | inner | Useful inbox framing for async agent work with conservative approval and file-access design; README and repo signals only, no first-person use. | [[radar/tools/PizzaBot]] |
+| jev-ultrafast | center | Repo created 2026-09-16, speed claim unverified, depends on a hosted model service; no first-person use. | [[radar/tools/JevUltrafast]] |
+| laya | center | Fast adoption but repo created 2026-09-18, self-reported benchmarks, documented non-Latin failure mode; no first-person use. | [[radar/tools/Laya]] |
 
 ### Hold
 

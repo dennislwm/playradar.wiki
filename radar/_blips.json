@@ -6753,6 +6753,193 @@
           "rationale": "Novel document-as-app model worth tracking; very early (v0.5.2), no first-person use or disclosed production signals."
         }
       ]
+    },
+    {
+      "name": "Propose-Then-Validate Agent Gate",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "A workflow pattern where agents propose actions and deterministic code validates them, with human callback for edge cases, before any irreversible step executes.",
+      "wiki_article": "radar/techniques/ProposeThenValidateAgentGate.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reusable pattern documented in an AWS Compute Blog airline rebooking example; no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Automated Least-Privilege Remediation",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Routing unused-permission findings into pull requests, issues or staged decommission so IAM tightening flows through normal engineering review.",
+      "wiki_article": "radar/techniques/AutomatedLeastPrivilegeRemediation.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Pattern from an AWS Security Blog post; no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "SnapEnv",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Hosted environment variable manager with a CLI, team roles, per-environment permissions and an append-only audit log.",
+      "wiki_article": "radar/tools/SnapEnv.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Fills a gap between .env files and heavier secret managers; vendor-site evidence only, server-side decryption and licence unverified."
+        }
+      ]
+    },
+    {
+      "name": "grim",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Go CLI that keeps Markdown note vaults age-encrypted on disk and decrypted only into RAM for Obsidian, VS Code, Vim and other editors.",
+      "wiki_article": "radar/tools/Grim.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Sensible design on age, but repo created 2026-08-22 with 0 stars and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Coding-agent skill running a six-phase security audit with independent verification and machine-readable findings.",
+      "wiki_article": "radar/tools/CloudflareSecurityAuditSkill.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong external signals (Cloudflare origin, MIT, ~17k stars) but no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Pizza Bot",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local-first inbox for long-running AI agents, with Unread and Action queues, checkpointed runs, cron and webhook triggers, built on DeepAgents and LangGraph.",
+      "wiki_article": "radar/tools/PizzaBot.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Useful inbox framing for async agent work with conservative approval and file-access design; README and repo signals only, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "jev-ultrafast",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Browser agent using an indexed element table and fixed operations, choosing operation and target in one request to cut per-step latency.",
+      "wiki_article": "radar/tools/JevUltrafast.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Repo created 2026-09-16, speed claim unverified, depends on a hosted model service; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Checksum Validation over Regex",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Validating candidate card numbers with the Luhn checksum in code instead of encoding it in a regular expression, which runs to tens of millions of characters.",
+      "wiki_article": "radar/techniques/ChecksumValidationOverRegex.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Single blog source, narrow scope, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Nominatim",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open source geocoder over OpenStreetMap data providing forward and reverse geocoding, with a public instance and self-hosting.",
+      "wiki_article": "radar/platforms/Nominatim.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Long history and scale as external maturity signals; no first-person production use confirmed."
+        }
+      ]
+    },
+    {
+      "name": "Narrative-First Presentation",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Settling the story before designing slides: big idea, audience persona, story structure, fleshing out, then a storyboard.",
+      "wiki_article": "radar/techniques/NarrativeFirstPresentation.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reusable five-step method from a single essay on martinfowler.com; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "laya",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Generation-free decision engine answering typed choice, score and probability questions in one forward pass, with a language-aware router across checkpoints.",
+      "wiki_article": "radar/tools/Laya.md",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Fast adoption but repo created 2026-09-18, self-reported benchmarks, documented non-Latin failure mode; no first-person use."
+        }
+      ]
     }
   ]
 }
