@@ -1,5 +1,5 @@
 ---
-generated: 2026-09-20
+generated: 2026-09-29
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -421,6 +421,12 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Pizza Bot | inner | Useful inbox framing for async agent work with conservative approval and file-access design; README and repo signals only, no first-person use. | [[radar/tools/PizzaBot]] |
 | jev-ultrafast | center | Repo created 2026-09-16, speed claim unverified, depends on a hosted model service; no first-person use. | [[radar/tools/JevUltrafast]] |
 | laya | center | Fast adoption but repo created 2026-09-18, self-reported benchmarks, documented non-Latin failure mode; no first-person use. | [[radar/tools/Laya]] |
+| jev-review | center | 196 stars within days of creation, keeps data local, but no first-person use and unverified score accuracy. | [[radar/tools/JevReview]] |
+| flokin-md | outer | Pre-release software, small following, no first-person use. | [[radar/tools/FlokinMd]] |
+| nodus | inner | Meaningful early traction and active development, but no first-person production use yet. | [[radar/tools/Nodus]] |
+| jive |  | Graph-based agent planning worth exploring; early-stage, no first-person production use. | [[radar/tools/Jive]] |
+| whiteboard |  | Strong external signals and active development, but no first-person production use yet. | [[radar/tools/Whiteboard]] |
+| treepeat |  | Maintainer-labeled proof of concept; useful duplicate-detection approach worth exploring. | [[radar/tools/Treepeat]] |
 
 ### Hold
 

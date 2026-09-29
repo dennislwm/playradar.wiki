@@ -6940,6 +6940,102 @@
           "rationale": "Fast adoption but repo created 2026-09-18, self-reported benchmarks, documented non-Latin failure mode; no first-person use."
         }
       ]
+    },
+    {
+      "name": "jev-review",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Local MCP plugin giving coding agents a structured software-quality score across correctness, complexity, security, and other dimensions after each implementation slice.",
+      "wiki_article": "radar/tools/JevReview.md",
+      "history": [
+        {
+          "date": "2026-09-22",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "196 stars within days of creation, keeps data local, but no first-person use and unverified score accuracy."
+        }
+      ]
+    },
+    {
+      "name": "flokin-md",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Local-first desktop app that queries a folder of Markdown files as structured data, using frontmatter as columns and a local SQLite projection for SQL access.",
+      "wiki_article": "radar/tools/FlokinMd.md",
+      "history": [
+        {
+          "date": "2026-09-22",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Pre-release software, small following, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "nodus",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local-first desktop research workspace organizing sources, notes, and ideas into per-project vaults, with Zotero integration and optional local-model AI.",
+      "wiki_article": "radar/tools/Nodus.md",
+      "history": [
+        {
+          "date": "2026-09-22",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Meaningful early traction and active development, but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "jive",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Terminal coding agent that plans work as executable DAGs, mixing fast heuristic steps with LLM reasoning to cut model calls.",
+      "wiki_article": "radar/tools/Jive.md",
+      "history": [
+        {
+          "date": "2026-09-29",
+          "ring": "Assess",
+          "rationale": "Graph-based agent planning worth exploring; early-stage, no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "whiteboard",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Open-source local canvas for reviewing AI-agent software design with semantic diffs, agent-rendered diagrams, and decision traceability.",
+      "wiki_article": "radar/tools/Whiteboard.md",
+      "history": [
+        {
+          "date": "2026-09-29",
+          "ring": "Assess",
+          "rationale": "Strong external signals and active development, but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "treepeat",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "Tree-sitter based AST code similarity detector across 15+ languages, with SARIF output for CI.",
+      "wiki_article": "radar/tools/Treepeat.md",
+      "history": [
+        {
+          "date": "2026-09-29",
+          "ring": "Assess",
+          "rationale": "Maintainer-labeled proof of concept; useful duplicate-detection approach worth exploring."
+        }
+      ]
     }
   ]
 }
