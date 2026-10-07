@@ -17,13 +17,15 @@ Bookmarks file: `api/bookmarks.json` in the `dennislwm/playboard` GitHub reposit
 Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `last_presented_hash` of the last presented batch's final item. Never present items whose `time` is at or before `last_presented_time`, even if asked to go back. Write it only via `python3 helper/update_cursor.py <last_presented_time> <last_presented_hash>` — never with an inline heredoc. Call it after presenting a batch, never after fetching (fetch must stay re-runnable).
 
 1. Fetch next batch using `python3 helper/fetch_bookmarks.py [batch_size]` from the repo root (reads cursor automatically).
-2. For each item present: timestamp, title, URL, tags, and a radar assessment (proposed quadrant + ring with one-line rationale). Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
+2. Evaluate every item in the batch; do not pre-filter. Items without a clear radar quadrant may still be presented; if approved, absorb as a standard wiki article (not a blip).
+   - **2a. Fetch details** for each item: WebFetch the URL; for `github.com/<owner>/<repo>` URLs also `gh api repos/<owner>/<repo>` (stars, open issues, created, license).
+   - **2b. Run `/jev noul`** per item ("worth an Assess blip on a technology radar?") and one `/jev choice` across all items ("strongest radar candidate", include an `other` option). State is built from the fetched details only. Standing approval: any number of Jev calls per batch needs no confirmation. Skip the ranking call if the batch has 1 item.
+   - **2c. Classify by noul:** >= 0.5 Consider, < 0.5 Skip. For each Consider item run `/jev choice` for quadrant with options: Techniques (reusable approach or workflow pattern), Platforms (hosted or foundational service), Tools (software used to do a task), Languages (language or framework), none (no clear quadrant; absorb as a standard wiki article if approved). Take the top option. Ring is Assess unless the user's own production use is confirmed. Jev output is advice only.
+   - **2d. Present** two sections using the original fetch position number (e.g. 1, 2, 6, 8):
+     - **Skip**: `- **N.** Title (noul 0.09) — rationale` (unordered list with bold inline number)
+     - **Consider**: table sorted by ranking-choice probability, then noul: `| # | Candidate | Quadrant (p) | Ring | Noul | Rank | Rationale |`
 
-   **Presentation format:** Group into two sections:
-   - **Skip** — items with no radar applicability
-   - **Consider** — items worth assessing
-
-   Both sections use the original fetch position number (e.g. 1, 2, 6, 8). Format each item as `- **N.** Title — rationale` (unordered list with bold inline number). Never use markdown ordered list syntax — renderers auto-renumber non-sequential lists, hiding the actual fetch position.
+   Never use markdown ordered list syntax for items — renderers auto-renumber non-sequential lists, hiding the actual fetch position.
 
 3. Ask the user which items to approve by number (e.g. `2 8`) or elaborate (e.g. `elaborate 5`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
 4. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update the cursor silently via `helper/update_cursor.py` (no user approval required for cursor writes).

@@ -7036,6 +7036,108 @@
           "rationale": "Maintainer-labeled proof of concept; useful duplicate-detection approach worth exploring."
         }
       ]
+    },
+    {
+      "name": "numbat",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Go CLI from Perplexity that observes AI agent activity on endpoints, with local CEL-rule detection, optional pre-action blocking, and forensic reconstruction.",
+      "wiki_article": "radar/tools/Numbat.md",
+      "history": [
+        {
+          "date": "2026-10-07",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Fills an agent-visibility gap with local detection and opt-in blocking from a well-known vendor. No first-person use; detection quality unverified."
+        }
+      ]
+    },
+    {
+      "name": "Ollaya",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source CLI that runs decision models locally, returning calibrated probabilities for typed questions over text or JSON.",
+      "wiki_article": "radar/tools/Ollaya.md",
+      "history": [
+        {
+          "date": "2026-10-07",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Private local classification with no per-token fees is a useful capability. Beta; benchmark claims are vendor-reported; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "cloudflare/cf",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-beta TypeScript CLI for the entire Cloudflare API, designed for agents with command discovery and token-saving JSON output.",
+      "wiki_article": "radar/tools/CloudflareCf.md",
+      "history": [
+        {
+          "date": "2026-10-07",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Vendor-built agent-oriented CLI under daily development. Open beta with 89 open issues and undocumented coverage gaps; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Ledge",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Notebook app with runnable Markdown blocks for shell, Python, SQL and AI prompts, with persistent per-note shells and SSH execution.",
+      "wiki_article": "radar/tools/Ledge.md",
+      "history": [
+        {
+          "date": "2026-10-07",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Mature and free but overlaps existing executable-document tools; ranked last of four candidates in the Jev comparison. No first-person use."
+        }
+      ]
+    },
+    {
+      "name": "tuios",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Go terminal window manager with tiling panes, persistent sessions and a single Inbox for approvals and questions from many coding agents.",
+      "wiki_article": "radar/tools/Tuios.md",
+      "history": [
+        {
+          "date": "2026-10-07",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong adoption (about 5k stars) and daily maintenance for supervising parallel agents. No first-person use."
+        }
+      ]
+    },
+    {
+      "name": "shobr",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Python CLI that automates LinkedIn job search with human approval before applying, driving the user's own browser.",
+      "wiki_article": "radar/tools/Shobr.md",
+      "history": [
+        {
+          "date": "2026-10-07",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Careful human-in-the-loop design, but very new (14 stars) with stated terms-of-service risk. No first-person use."
+        }
+      ]
     }
   ]
 }

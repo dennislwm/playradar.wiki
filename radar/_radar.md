@@ -1,5 +1,5 @@
 ---
-generated: 2026-09-29
+generated: 2026-10-07
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -427,6 +427,12 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | jive |  | Graph-based agent planning worth exploring; early-stage, no first-person production use. | [[radar/tools/Jive]] |
 | whiteboard |  | Strong external signals and active development, but no first-person production use yet. | [[radar/tools/Whiteboard]] |
 | treepeat |  | Maintainer-labeled proof of concept; useful duplicate-detection approach worth exploring. | [[radar/tools/Treepeat]] |
+| numbat | inner | Fills an agent-visibility gap with local detection and opt-in blocking from a well-known vendor. No first-person use; detection quality unverified. | [[radar/tools/Numbat]] |
+| Ollaya | inner | Private local classification with no per-token fees is a useful capability. Beta; benchmark claims are vendor-reported; no first-person use. | [[radar/tools/Ollaya]] |
+| cloudflare/cf | inner | Vendor-built agent-oriented CLI under daily development. Open beta with 89 open issues and undocumented coverage gaps; no first-person use. | [[radar/tools/CloudflareCf]] |
+| Ledge | outer | Mature and free but overlaps existing executable-document tools; ranked last of four candidates in the Jev comparison. No first-person use. | [[radar/tools/Ledge]] |
+| tuios | inner | Strong adoption (about 5k stars) and daily maintenance for supervising parallel agents. No first-person use. | [[radar/tools/Tuios]] |
+| shobr | outer | Careful human-in-the-loop design, but very new (14 stars) with stated terms-of-service risk. No first-person use. | [[radar/tools/Shobr]] |
 
 ### Hold
 
