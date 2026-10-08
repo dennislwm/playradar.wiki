@@ -2,6 +2,7 @@
 title: terraform-provider-aws
 radar_quadrant: Tools
 radar_ring: Trial
+radar_position: inner
 ---
 
 # terraform-provider-aws

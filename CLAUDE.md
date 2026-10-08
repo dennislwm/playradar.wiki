@@ -167,30 +167,26 @@ Format: grouped by quadrant, then by ring (Adopt → Trial → Assess → Hold),
 
 Reviews related blips for implied ring or position changes when a blip is promoted or newly added.
 
-**No argument:** Run `python3 helper/mark_cascaded.py --pending` to list active Trial/Adopt blips awaiting cascade review (those whose latest history entry lacks `cascaded: true`). Present those as cascade candidates for the user to select from. A blip already cascaded at its current state is skipped until its ring or position changes again, which appends a new unflagged history entry and re-surfaces it automatically.
+**No argument:** Run `python3 helper/mark_cascaded.py --pending` to list active Trial/Adopt blips awaiting cascade review (those whose latest history entry lacks `cascaded: true`). Present those as cascade candidates for the user to select from.
 
 **With blip name:** Run a targeted cascade analysis for that blip:
-1. Read the blip's article for wikilinks (explicit related blips).
-2. Run `python3 helper/query_blips.py --keyword <domain terms>` to find related blips in the same problem space.
-3. Classify each related blip:
+1. Candidates = wikilinks in the blip's article plus `python3 helper/query_blips.py --keyword <terms>` hits, with terms taken from the blip's description.
+2. Classify each candidate with one `/jev choice` call (state = source blip and candidate; options = the classes below). Show the probabilities in the table. Jev output is advice only.
 
 | Classification | Action |
 |---|---|
-| **Hold** | Superseded by the named blip; no trial path remains |
-| **Retire (superseded / disqualified / table-stakes)** | Retire with the matching `reason`; meanings per the Blip retirement table |
+| **Hold** | Superseded by the named blip but still usable; no new work starts on it |
+| **Retire (superseded / disqualified / table-stakes)** | Gone or abandoned; retire with the matching `reason` |
 | **Strengthen** | Move position → inner (more conviction, ring unchanged) |
 | **Weaken** | Move position → outer (less conviction, approaching Hold) |
-| **Note** | Document trajectory only; no blip change |
-| **Skip** | Unaffected; different layer or use case |
+| **None** | No blip change; different layer or use case, or trajectory only |
 
-4. Present findings as a table. User approves per blip.
-5. Apply approved changes using `helper/update_blip.py`, then regenerate `_radar.md`.
-6. Mark the cascaded source blip reviewed: `python3 helper/mark_cascaded.py "<blip-name>"`. This sets `cascaded: true` on its latest history entry so it is skipped by `--pending` until it next changes. Only the source blip is flagged, never the related blips examined.
+3. Present findings as a table. User approves per blip.
+4. Apply approved changes using `helper/update_blip.py`, then regenerate `_radar.md`.
+5. Mark the source blip reviewed: `python3 helper/mark_cascaded.py "<blip-name>"`. This sets `cascaded: true` on its latest history entry so it is skipped by `--pending` until it next changes. Only the source blip is flagged, never the related blips examined.
 
 **Rules:**
-- Promote (ring increase) is never a cascade operation — always a separate deliberate decision.
-- Use `helper/query_blips.py` for all blip lookups.
-- `cascaded: true` on a history entry means "this blip's current state was reviewed as a cascade source". Never set it by hand — use `helper/mark_cascaded.py`.
+- Promote (ring increase) is never a cascade operation, always a separate deliberate decision.
 
 ## `/wiki radar` command
 

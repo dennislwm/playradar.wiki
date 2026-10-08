@@ -1,7 +1,7 @@
 ---
 title: Datasette Live-Plus-Static Hosting
 radar_quadrant: Techniques
-radar_ring: Assess
+radar_ring: Trial
 radar_position: inner
 ---
 
@@ -101,7 +101,7 @@ Ranked against the stated requirements (a login-gated live query layer that a pi
 
 ## Radar Assessment
 
-This entry is placed in **Techniques** because its subject is a hosting-decision method — evaluating where to run a live-plus-static data application by reading each platform's own published constraints — rather than any single tool. It is placed in **Assess** because no first-person production deployment has occurred yet; this document reflects research ahead of a hosting decision. Placement is **inner**, reflecting that every constraint cited traces directly to a platform's own documentation and is independently verifiable without requiring production experience to validate.
+This entry is placed in **Techniques** because its subject is a hosting-decision method — evaluating where to run a live-plus-static data application by reading each platform's own published constraints — rather than any single tool. It is placed in **Trial** because the owner has confirmed first-person use: the transform, explore, build, test and deploy pipeline described here is the one run in the owner's own pyholofoil project, with the public static copy reaching GitHub Pages through CI and redaction rules applied per source table. The document began as research ahead of a hosting decision, and the platform limits it cites remain the basis for the choices made. Placement is **inner**, reflecting that every constraint cited traces directly to a platform's own documentation and is independently verifiable, now backed by the owner's own use. The ring is Trial, not Adopt, because the use covers one project rather than broad, reservation-free use.
 
 ## References
 

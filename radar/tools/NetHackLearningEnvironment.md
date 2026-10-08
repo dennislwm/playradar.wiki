@@ -1,7 +1,7 @@
 ---
 title: NetHack Learning Environment (NLE)
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: Trial
 radar_position: inner
 ---
 
@@ -25,7 +25,7 @@ Configuration also works differently from standalone NetHack. A normal install r
 
 NLE originates from a [NeurIPS 2020 paper][nle-paper] and was maintained by Meta AI under `facebookresearch/nle`. That original repository is now archived. Development has moved to a community-maintained fork, [`NetHack-LE/nle`][nle-repo], which as of September 2026 is actively pushed to and carries the same open issue count as the archived original, indicating continuity of maintenance rather than a stalled fork. Anyone adopting NLE today should point at the `NetHack-LE/nle` fork, not the archived Meta AI original.
 
-The practical implication for an agent-building effort: if the goal is a NetHack-playing agent, NLE is the established foundation to build on rather than writing a custom terminal-capture layer. It gives frame-by-frame structured state for free, has an existing ecosystem (a [language wrapper][lang-wrapper] that turns observations into text, and a bundled large-scale dataset of recorded play), and its use in multiple published papers signals a shared, comparable interface for the research and hobbyist community. It has not yet been used first-hand in this radar owner's own work, which is why it sits at Assess rather than Trial.
+The practical implication for an agent-building effort: if the goal is a NetHack-playing agent, NLE is the established foundation to build on rather than writing a custom terminal-capture layer. It gives frame-by-frame structured state for free, has an existing ecosystem (a [language wrapper][lang-wrapper] that turns observations into text, and a bundled large-scale dataset of recorded play), and its use in multiple published papers signals a shared, comparable interface for the research and hobbyist community. It sits at Trial because the radar owner has confirmed first-hand use: NLE drives the owner's own episode-running project, which has accepted decision records for a live turn driver, a per-game record, a gate registry and a pre-action judge. It stays below Adopt because that use is one project and the save/resume and crash-isolation limits above remain open.
 
 A separate route worth naming: an agent's actions do not have to come from a trained model at all. Each observation can be converted to a text description (via the language wrapper) and handed one turn at a time to a general-purpose coding assistant with terminal access, such as Claude Code run in headless mode under an existing subscription, to choose the next move. Wiring this up is a shell-out per step -- print mode with a single-word response and no tool permissions needed for a text-in, text-out choice -- rather than a training integration: no API key, model training, or reward function required. The real constraint is throughput, not code: a subscription-backed call carries several seconds of latency and is bound by the plan's own rolling usage limits, so a NetHack episode running into the thousands of turns realistically caps this at a single watched playthrough, not anything resembling reinforcement-learning-scale stepping.
 

@@ -1,7 +1,7 @@
 ---
 title: i-have-adhd
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: Trial
 radar_position: inner
 ---
 
@@ -41,13 +41,15 @@ interface [[i-have-adhd README][readme]].
 
 ## Radar Assessment
 
-i-have-adhd sits in Tools at Assess, positioned inner. It is a single-purpose
+i-have-adhd sits in Tools at Trial, positioned inner. It is a single-purpose
 output-styling skill for Claude Code, MIT-licensed and widely starred
-[[i-have-adhd repository][repo]]. Popularity is not evidence of production use,
-so the ring stays at Assess. The inner position reflects that it is directly
-usable in a Claude Code workflow, low-risk to trial, and easy to disable. Its
-placement moves only after first-person use confirms the reshaped output holds
-up across real sessions rather than short examples.
+[[i-have-adhd repository][repo]]. The ring rests on the owner's confirmed
+first-person use: the skill is installed and used in the owner's own Claude Code
+sessions, and the owner keeps a local copy of the repository. Popularity is not
+the basis for Trial. The inner position reflects that it is directly usable in a
+Claude Code workflow, low-risk, and easy to disable. It stays below Adopt
+because the use covers one person's sessions and the rules are edited by hand in
+a single file.
 
 ## References
 

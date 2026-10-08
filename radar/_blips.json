@@ -5431,7 +5431,7 @@
     {
       "name": "capcut-cli",
       "quadrant": "Tools",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "Independent MIT-licensed CLI (and typed library) that edits CapCut and JianYing projects by reading and writing their local JSON draft files directly, with no official API: timeline repair, word-level subtitle export, scene-cut detection, text-style presets, and a stdin queue runner for LLM-driven automation.",
@@ -5442,6 +5442,13 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Source-level vetting (v0.13.2, 170 stars, MIT): zero runtime dependencies, no install scripts, no dynamic code execution, no network egress on normal edits (only opt-in translate/asset fetch), and writes a snapshot before each edit. Strongest of four CapCut automation tools evaluated and the only one simultaneously licensed, dependency-free, network-quiet by default, and cross-platform (macOS + Windows). Inner reflects near-zero adoption cost and direct fit with existing video-pipeline blips. No first-person production use yet, so Assess not Trial; gate is a completed edit on a real draft after a read-only schema check."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Owner confirmed first-person use in own CapCut reel work (capcut skill and reel format decisions accepted).",
+          "cascaded": true
         }
       ]
     },
@@ -5567,7 +5574,7 @@
     {
       "name": "i-have-adhd",
       "quadrant": "Tools",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "A Claude Code plugin that reshapes the assistant's responses to be answer-first and low-noise via 10 formatting rules (numbered steps, one next action, lists capped at 5, no closing phrases); marketed as ADHD-friendly but useful to anyone wanting direct output.",
@@ -5578,6 +5585,13 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Single-purpose output-styling skill for Claude Code, MIT-licensed and widely starred, but popularity is not production evidence. Directly usable and low-risk to trial in a Claude Code workflow; placement moves only after first-person use."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Owner confirmed first-person use: the skill is installed and used in the owner Claude Code sessions.",
+          "cascaded": true
         }
       ]
     },
@@ -5652,7 +5666,7 @@
     {
       "name": "Datasette Live-Plus-Static Hosting",
       "quadrant": "Techniques",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "A method for choosing where to host a live login-gated Datasette query layer alongside a public static datasette-lite copy sharing the same SQLite source, evaluated against each hosting platform own published limits, including a pipeline stage that splits sensitive fields out of the file before it reaches the public copy.",
@@ -5663,6 +5677,13 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Compares four hosting approaches (serverless, persistent VM, self-hosted VPS, static) for a live-plus-static Datasette setup through each platform own published limits, and documents a transform/explore/build/test/deploy pipeline with a mandatory pre-deploy artifact-split stage to prevent sensitive fields reaching the publicly downloadable static SQLite file. No first-person production use yet; inner position reflects that every constraint cited is independently verifiable from platform documentation."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Owner confirmed first-person use: the transform, explore, build, test and deploy pipeline runs in the pyholofoil project, with the public static copy reaching GitHub Pages and per-table redaction.",
+          "cascaded": true
         }
       ]
     },
@@ -5836,7 +5857,7 @@
       "name": "Prompt-Embedded Style Constraints (ASD-STE100)",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "position": "outer",
+      "position": "inner",
       "status": "active",
       "description": "Embedding a fixed style rule set (e.g. ASD-STE100 Simplified Technical English) directly into agent/system-prompt instructions to eliminate AI-slop writing patterns, rather than filtering output after generation.",
       "wiki_article": "radar/techniques/PromptEmbeddedStyleConstraints.md",
@@ -5846,6 +5867,12 @@
           "ring": "Assess",
           "position": "outer",
           "rationale": "Distinct, benchmarked pattern (72.9% STE violation reduction across six Claude models) but single documented instance and no first-person use yet."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Cascade from i-have-adhd promotion to Trial: both embed fixed output-style rules in agent instructions, and the owner uses one in daily sessions. Ring stays Assess; no first-person use of this technique itself."
         }
       ]
     },
@@ -6138,7 +6165,8 @@
         {
           "date": "2026-08-17",
           "ring": "Trial",
-          "rationale": "Confirmed first-person production use at work, clearing the Trial gate; not Adopt since broad, reservation-free use was not established."
+          "rationale": "Confirmed first-person production use at work, clearing the Trial gate; not Adopt since broad, reservation-free use was not established.",
+          "cascaded": true
         }
       ]
     },
@@ -6154,8 +6182,16 @@
           "date": "2026-08-17",
           "ring": "Trial",
           "rationale": "Confirmed first-person use as a gateway for switching between LLM models within AWS Bedrock, clearing the Trial gate; scoped to one integration, not broad reservation-free use."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "center",
+          "rationale": "Position set. Further first-person use in litellm-podman-mac (Postgres, Redis, budgets) and litellm-mcp; ADR-05 credential scoping shows reservations, so center rather than inner.",
+          "cascaded": true
         }
-      ]
+      ],
+      "position": "center"
     },
     {
       "name": "Repowise",
@@ -6553,8 +6589,16 @@
           "date": "2026-09-06",
           "ring": "Trial",
           "rationale": "Confirmed first-person use against real AWS infrastructure in dennislwm/awscode (2021, populated terraform.tfstate), plus a LocalStack-backed runbook in dennislwm/examprep-terraform (2024); mature, actively maintained, and wire-compatible with Floci/MiniStack for local emulation."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Position set. Pinned ~> 6.63 in the 19awsandbox project; first-person use continues.",
+          "cascaded": true
         }
-      ]
+      ],
+      "position": "inner"
     },
     {
       "name": "Dynamic Workflow Design Patterns",
@@ -6610,7 +6654,7 @@
     {
       "name": "NetHack Learning Environment (NLE)",
       "quadrant": "Tools",
-      "ring": "Assess",
+      "ring": "Trial",
       "position": "inner",
       "status": "active",
       "description": "Meta AI-originated research harness (pip install nle, latest v1.3.0) that patches NetHack 3.6.7 to expose game state as structured arrays (glyphs, stats, message, inventory) in-process via a Gymnasium API, using a coroutine handoff (fcontext yield/resume) in place of NetHack own blocking terminal I/O -- for building agents to play NetHack programmatically without screen scraping or a separate process/IPC boundary.",
@@ -6621,6 +6665,13 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Verified via source that observations expose glyphs, blstats, message, and inv_* arrays directly (nle/env/base.py), confirming a structured-state API rather than terminal capture. Original facebookresearch/nle is archived; NetHack-LE/nle fork is the actively maintained successor (latest release v1.3.0, bundling NetHack 3.6.7 -- distinct from the user own Homebrew-installed NetHack 5.0.0, an unrelated game version). Deeper review (src/nle.c, win/rl/pynethack.cc, win/rl/winrl.cc) confirmed the mechanism: NetHack own game loop is compiled into libnethack.so with a custom win/rl window port that calls nle_yield() (a fcontext stackful-coroutine switch) instead of blocking on terminal input, so Python and the game loop share one process with no IPC; each environment instance runs its own private ~1MB copy of the library since NetHack state is global. Save/resume is not exposed: reset() always starts a new game and there is no restore-from-save path wired through nle_reset() -- patchable (est. 1-3 days) since NetHack own dorestore() logic already exists in the vendored source, but unverified whether it tolerates re-entry via the coroutine restart. Confirmed via doc/nle/source/deterministic_seeds.rst that NLE also deliberately alters gameplay for reproducibility: separately seedable core/display RNGs, an optional isolated level-generation seed, and an optional fix_moon_phase flag freezing wall-clock-driven effects (moon phase, Friday 13th, night, midnight). Also confirmed via nle/nethack/nethack.py that NLE does not read a ~/.nethackrc config file like standalone NetHack; options are passed as a Python list at construction, defaulting to a built-in preset (e.g. nobones, runmode:teleport) tuned for automated play. Confirmed via CMakeLists.txt that the default HACKDIR is ~/nethackdir.nle, separate from a standalone install own save/lock directory, so both can run concurrently under identical player names with no lock collision. Confirmed via pynethack.cc that misuse (step before reset, oversized config strings) raises catchable Python exceptions rather than corrupting state, though a genuine engine crash still takes down the whole process since there is no isolation. Compared against tmux-based terminal capture as an alternative acquisition method: capture requires re-interpreting ambiguous on-screen symbols, has no turn-completion signal, no episode/reward/seeding structure, and is bound to real terminal rendering speed versus in-process library stepping -- its one advantage is needing no patched engine, so it still works for games without a research API. Also explored driving actions via Claude Code CLI headless mode (claude -p, print mode, no tool permissions, single-word response) under a Pro subscription as a manual policy: no API key or training needed, but per-call latency plus the subscription own rolling usage limits cap this at a single watched playthrough, not a training-scale loop. No first-person production use yet, so Assess rather than Trial."
+        },
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Owner confirmed first-person use: NLE drives the owner own pynle episode-running project and its nethack agent project.",
+          "cascaded": true
         }
       ]
     },
@@ -7238,6 +7289,59 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "Established VM environment manager, relevant to agent sandboxing; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Datasette",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source tool that publishes data as an explorable website and JSON API, with plugins, canned queries and per-table permissions.",
+      "wiki_article": "radar/tools/Datasette.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Owner confirmed first-person use as the exploration and serving layer of the pyholofoil pipeline, with several plugins.",
+          "cascaded": true
+        }
+      ]
+    },
+    {
+      "name": "Flutter with drift",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "Flutter single-codebase app framework paired with drift, a typed reactive SQLite persistence library for Dart.",
+      "wiki_article": "radar/languages/FlutterWithDrift.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Owner confirmed first-person use as the stack of the holovault mobile app.",
+          "cascaded": true
+        }
+      ]
+    },
+    {
+      "name": "AWS Bedrock AgentCore",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Managed AWS platform of modular services (runtime, memory, gateway, identity, observability, policy) for deploying and operating AI agents.",
+      "wiki_article": "radar/platforms/AwsBedrockAgentCore.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Vendor documentation and owner study notes only; no first-person production use."
         }
       ]
     }

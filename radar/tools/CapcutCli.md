@@ -6,7 +6,7 @@ last_updated: 2026-07-16
 related: ["[[radar/techniques/MCPServerVetting]]", "[[radar/techniques/DetectionThenIdentityVideoPipeline]]", "[[radar/tools/FireRedOpenStoryline]]"]
 sources: ["https://github.com/renezander030/capcut-cli"]
 radar_quadrant: Tools
-radar_ring: Assess
+radar_ring: Trial
 radar_position: inner
 ---
 
@@ -91,18 +91,21 @@ separated the licensed, dependency-free tool from stale forks and networked serv
 
 ## Radar Assessment
 
-capcut-cli sits in the **Assess** ring of the **Tools** quadrant, at inner position. First
+capcut-cli sits in the **Trial** ring of the **Tools** quadrant, at inner position. The
+ring was raised from Assess on 2026-10-08 on the owner's confirmation of first-person use in
+the owner's own CapCut reel work, where the accepted decision records name a CapCut skill and
+a reel format. The earlier Assess assessment follows. First
 studied on 2026-07-16 through source-level review, then installed (v0.13.2) and exercised the
 same day: `doctor` passed on macOS, read-only inspection parsed the user's real CapCut 3.3.0
 drafts, and a mutation-and-undo cycle (`add-text` then `restore`) was validated on a throwaway
 draft. Inner position reflects near-zero adoption cost (single npm install, zero runtime
 dependencies, MIT licence) and direct applicability to existing video-pipeline work on this
 radar. It is the strongest of four CapCut automation tools evaluated, the only one that is
-simultaneously licensed, dependency-free, network-quiet by default, and cross-platform. It
-remains in Assess rather than Trial because no real project has been edited through to an
-exported deliverable; the install, schema-recognition, and undo-safety checks that precede
-that step are now done. The remaining gate for Trial is one of the user's own drafts edited
-via capcut-cli and rendered to a finished video.
+simultaneously licensed, dependency-free, network-quiet by default, and cross-platform. At
+the time of that assessment no real project had been edited through to an exported
+deliverable, and the Trial gate was one of the user's own drafts edited via capcut-cli and
+rendered to a finished video. That gate is now met by the owner's confirmation. The ring stays
+at Trial rather than Adopt because full-quality rendering remains a manual step in CapCut.
 
 ## References
 

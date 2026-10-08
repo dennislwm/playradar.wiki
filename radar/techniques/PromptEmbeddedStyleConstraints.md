@@ -2,7 +2,7 @@
 title: Prompt-Embedded Style Constraints (ASD-STE100)
 radar_quadrant: Techniques
 radar_ring: Assess
-radar_position: outer
+radar_position: inner
 ---
 
 # Prompt-Embedded Style Constraints (ASD-STE100)
@@ -15,9 +15,9 @@ Benchmarks the project published across six Claude models measured a 72.9% reduc
 
 ## Radar Assessment
 
-Placed in **Techniques / Assess / outer**.
+Placed in **Techniques / Assess / inner**.
 
-The technique of embedding a fixed style rule set directly in agent or system-prompt instructions, rather than filtering output after the fact, is a distinct and reusable pattern, and this project's own benchmark numbers give it more grounding than an unverified claim. It has not been applied in the user's own workflow, so it stays at Assess. Outer position reflects that this is a single documented instance of the pattern, not one already proven to generalize beyond aerospace-style technical writing.
+The technique of embedding a fixed style rule set directly in agent or system-prompt instructions, rather than filtering output after the fact, is a distinct and reusable pattern, and this project's own benchmark numbers give it more grounding than an unverified claim. It has not been applied in the user's own workflow, so it stays at Assess. The position moved from outer to inner on 2026-10-08, after the related i-have-adhd skill, which also embeds a fixed output-style rule set in agent instructions, was promoted to Trial on the owner's own use. That use supports the pattern in general; it is not use of an ASD-STE100 rule set, so the ring stays at Assess. The pattern is still documented by a single project and not proven to generalize beyond aerospace-style technical writing.
 
 Trial gate: apply an ASD-STE100 or similar prompt-embedded rule set to the user's own agent or writing workflow and confirm it holds up in practice.
 
