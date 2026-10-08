@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-07
+generated: 2026-10-08
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -145,6 +145,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Automated Least-Privilege Remediation | inner | Pattern from an AWS Security Blog post; no first-person production use. | [[radar/techniques/AutomatedLeastPrivilegeRemediation]] |
 | Checksum Validation over Regex | outer | Single blog source, narrow scope, no first-person use. | [[radar/techniques/ChecksumValidationOverRegex]] |
 | Narrative-First Presentation | inner | Reusable five-step method from a single essay on martinfowler.com; no first-person use. | [[radar/techniques/NarrativeFirstPresentation]] |
+| SREGym Typed-Judgment Diagnosis | inner | Worked example of keeping workflow control in code with bounded model judgments and an audit trail; benchmark reference, no first-person use. | [[radar/techniques/SregymTypedJudgmentDiagnosis]] |
 
 ### Hold
 
@@ -433,6 +434,11 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Ledge | outer | Mature and free but overlaps existing executable-document tools; ranked last of four candidates in the Jev comparison. No first-person use. | [[radar/tools/Ledge]] |
 | tuios | inner | Strong adoption (about 5k stars) and daily maintenance for supervising parallel agents. No first-person use. | [[radar/tools/Tuios]] |
 | shobr | outer | Careful human-in-the-loop design, but very new (14 stars) with stated terms-of-service risk. No first-person use. | [[radar/tools/Shobr]] |
+| strands-decider | inner | Fast calibrated decision step between code and a full LLM; young, self-reported benchmarks, no first-person use. | [[radar/tools/StrandsDecider]] |
+| easl | center | Distinctive shared visual workspace for agents; evidence is the project site only, Apple Silicon only, no first-person use. | [[radar/tools/Easl]] |
+| agent-manager | inner | tmux-native agent supervisor with worktrees and review; overlaps herdr and Conductor, no first-person use. | [[radar/tools/AgentManager]] |
+| hyperconsciousness | inner | Controlled, auditable memory sharing between a person and agents; developer alpha, no audit, no first-person use. | [[radar/tools/Hyperconsciousness]] |
+| Vagrant | center | Established VM environment manager, relevant to agent sandboxing; no first-person use. | [[radar/tools/Vagrant]] |
 
 ### Hold
 

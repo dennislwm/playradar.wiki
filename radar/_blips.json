@@ -7138,6 +7138,108 @@
           "rationale": "Careful human-in-the-loop design, but very new (14 stars) with stated terms-of-service risk. No first-person use."
         }
       ]
+    },
+    {
+      "name": "strands-decider",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Small fast system-one decision model for agentic workflows that picks between options, answers yes/no, or rates on a scale with a calibrated confidence.",
+      "wiki_article": "radar/tools/StrandsDecider.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Fast calibrated decision step between code and a full LLM; young, self-reported benchmarks, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "easl",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Free native Mac app giving coding agents a shared infinite board with terminals, code tiles, call graphs, diff review and click-to-prompt.",
+      "wiki_article": "radar/tools/Easl.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Distinctive shared visual workspace for agents; evidence is the project site only, Apple Silicon only, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "agent-manager",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Go tmux terminal UI managing multiple AI coding agents with live status, quick prompts, git worktrees and diff review.",
+      "wiki_article": "radar/tools/AgentManager.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "tmux-native agent supervisor with worktrees and review; overlaps herdr and Conductor, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "SREGym Typed-Judgment Diagnosis",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Diagnosis pattern where code deterministically collects evidence, a typed-judgment model answers a few narrow questions, and code assembles the conclusion.",
+      "wiki_article": "radar/techniques/SregymTypedJudgmentDiagnosis.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Worked example of keeping workflow control in code with bounded model judgments and an audit trail; benchmark reference, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "hyperconsciousness",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Encrypted, append-only knowledge store for humans and AI agents with scoped, expiring access grants and an MCP server.",
+      "wiki_article": "radar/tools/Hyperconsciousness.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Controlled, auditable memory sharing between a person and agents; developer alpha, no audit, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Vagrant",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "HashiCorp command-line tool for building and managing reproducible, disposable virtual machine environments from a Vagrantfile.",
+      "wiki_article": "radar/tools/Vagrant.md",
+      "history": [
+        {
+          "date": "2026-10-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Established VM environment manager, relevant to agent sandboxing; no first-person use."
+        }
+      ]
     }
   ]
 }
