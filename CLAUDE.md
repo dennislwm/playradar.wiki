@@ -257,11 +257,11 @@ present -\> confirm -\> write pattern used everywhere else in this file.
    `../02claude-code/.claude/templates/wiki-project-CLAUDE.md` and the
    target's CLAUDE.md side by side. Compare:
    - Presence of `Requirements.md` / `Decisions.md` + `decisions/` /
-     `Conventions.md` / `Tests.md` / `Deferred.md` / `Implementation.md` /
+     `Conventions.md` / `Deferred.md` / `Implementation.md` /
      `Home.md` -- or functional equivalents already doing that job under a
      different name (e.g. an existing spec doc with task/status tables)
    - Presence of `create scaffold` / `check scaffold` / `triage` /
-     `add req` / `add test` subcommands in the target's own CLAUDE.md
+     `add req` subcommands in the target's own CLAUDE.md
    - Any project document (spec, plan, schema reference) that exists in the
      repo but isn't surfaced or pointed to from CLAUDE.md
    - Wording drift from the canonical template's phrasing not explained by a
@@ -273,12 +273,12 @@ present -\> confirm -\> write pattern used everywhere else in this file.
    not currently surfaced. Per "show structure before writing," this is the
    confirmation point.
 5. This command **only ever writes the target's `CLAUDE.md`**. It never
-   creates `Requirements.md`, `Decisions.md`, `Tests.md`, or any other file
+   creates `Requirements.md`, `Decisions.md`, or any other file
    -- bulk-generating those from existing content is premature scaffolding.
    Those files come into existence later, on their own triggers:
-   - `Requirements.md` / `Tests.md`: created on first real `add req` /
-     `add test` call for this wiki (the command creates the file with a
-     header row if it doesn't exist yet, then appends the row).
+   - `Requirements.md`: created on first real `add req` call for this wiki
+     (the command creates the file with a header row if it doesn't exist
+     yet, then appends the row).
    - `Decisions.md` / `Conventions.md` / `Deferred.md` / `Implementation.md`
      / `Home.md`: no dedicated creation command -- they come into existence
      the first time the "Wiki artifact placement" ladder actually routes
