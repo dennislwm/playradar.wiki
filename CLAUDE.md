@@ -246,7 +246,9 @@ present -\> confirm -\> write pattern used everywhere else in this file.
    audit.
 2. Determine applicability: does the target have real ongoing implementation
    surface (multiple scripts, an active pipeline, a spec/plan document) that
-   the canonical template would meaningfully track? If not -- personal-wiki
+   the canonical template would meaningfully track? Put it to Jev first (row
+   A of the template's "Jev-assisted decisions"; advice only, 0.5 or above is
+   applicable). If not -- personal-wiki
    pattern by design (e.g. `20itinerary.wiki`, which intentionally uses the
    generic `/wiki` skill taxonomy instead) -- report "not applicable" and
    stop here. Never treat template-absence as a gap on a wiki that was never
