@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-08
+generated: 2026-10-14
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -441,6 +441,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | agent-manager | inner | tmux-native agent supervisor with worktrees and review; overlaps herdr and Conductor, no first-person use. | [[radar/tools/AgentManager]] |
 | hyperconsciousness | inner | Controlled, auditable memory sharing between a person and agents; developer alpha, no audit, no first-person use. | [[radar/tools/Hyperconsciousness]] |
 | Vagrant | center | Established VM environment manager, relevant to agent sandboxing; no first-person use. | [[radar/tools/Vagrant]] |
+| TanStack Intent |  | Alpha CLI for shipping versioned Agent Skills with npm packages; 350 stars, MIT. No first-person use yet. | [[radar/tools/TanStackIntent]] |
 
 ### Hold
 

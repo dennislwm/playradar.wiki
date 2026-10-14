@@ -7344,6 +7344,21 @@
           "rationale": "Vendor documentation and owner study notes only; no first-person production use."
         }
       ]
+    },
+    {
+      "name": "TanStack Intent",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "status": "active",
+      "description": "CLI from TanStack that lets library maintainers generate, validate and ship Agent Skills inside npm packages, and lets consumers discover them from installed dependencies.",
+      "wiki_article": "radar/tools/TanStackIntent.md",
+      "history": [
+        {
+          "date": "2026-10-14",
+          "ring": "Assess",
+          "rationale": "Alpha CLI for shipping versioned Agent Skills with npm packages; 350 stars, MIT. No first-person use yet."
+        }
+      ]
     }
   ]
 }
