@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-14
+generated: 2026-10-17
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -225,6 +225,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Swamp |  | Targets a real reuse/auditability gap in agentic workflows; no first-person production use yet. | [[radar/platforms/Swamp]] |
 | Nominatim | inner | Long history and scale as external maturity signals; no first-person production use confirmed. | [[radar/platforms/Nominatim]] |
 | AWS Bedrock AgentCore | inner | Vendor documentation and owner study notes only; no first-person production use. | [[radar/platforms/AwsBedrockAgentCore]] |
+| Atlassian Teamwork Graph | center | Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use. | [[radar/platforms/AtlassianTeamworkGraph]] |
 
 ## Tools
 
@@ -442,6 +443,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | hyperconsciousness | inner | Controlled, auditable memory sharing between a person and agents; developer alpha, no audit, no first-person use. | [[radar/tools/Hyperconsciousness]] |
 | Vagrant | center | Established VM environment manager, relevant to agent sandboxing; no first-person use. | [[radar/tools/Vagrant]] |
 | TanStack Intent |  | Alpha CLI for shipping versioned Agent Skills with npm packages; 350 stars, MIT. No first-person use yet. | [[radar/tools/TanStackIntent]] |
+| Plannotator | center | Strong adoption signals (9469 stars, Apache-2.0) and a concrete workflow gap addressed; no first-person production use yet. | [[radar/tools/Plannotator]] |
+| BetterWispr | center | Cheap to try and local-first, but the project is days old and has no first-person production use. | [[radar/tools/BetterWispr]] |
 
 ### Hold
 

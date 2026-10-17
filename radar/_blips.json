@@ -7359,6 +7359,57 @@
           "rationale": "Alpha CLI for shipping versioned Agent Skills with npm packages; 350 stars, MIT. No first-person use yet."
         }
       ]
+    },
+    {
+      "name": "Plannotator",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Local review tool that puts a human approval and annotation step in front of AI coding agents plans and code changes, returning structured feedback to the agent.",
+      "wiki_article": "radar/tools/Plannotator.md",
+      "history": [
+        {
+          "date": "2026-10-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Strong adoption signals (9469 stars, Apache-2.0) and a concrete workflow gap addressed; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "BetterWispr",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Free open-source macOS dictation app that transcribes speech on-device into any application, with voice commands and meeting notes.",
+      "wiki_article": "radar/tools/BetterWispr.md",
+      "history": [
+        {
+          "date": "2026-10-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Cheap to try and local-first, but the project is days old and has no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Atlassian Teamwork Graph",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Atlassian unified data layer linking Jira, Confluence and external tool data, exposed through a GraphQL API and connectors for AI context.",
+      "wiki_article": "radar/platforms/AtlassianTeamworkGraph.md",
+      "history": [
+        {
+          "date": "2026-10-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use."
+        }
+      ]
     }
   ]
 }
