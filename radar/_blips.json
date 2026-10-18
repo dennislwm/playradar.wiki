@@ -7410,6 +7410,40 @@
           "rationale": "Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use."
         }
       ]
+    },
+    {
+      "name": "Per-Agent Execution Role Isolation",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Give each deployed AI agent its own narrowly scoped cloud execution role so one compromised agent cannot reach other agents, their logs, memory or secrets.",
+      "wiki_article": "radar/techniques/PerAgentExecutionRoleIsolation.md",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Zenity Labs AgentCorruption research on AWS Bedrock AgentCore shows a default role spanning all agents in a region; third-party evidence only, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "AgentsInTheCloud",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source setup for running coding agents (Claude Code, Pi) on a user-owned server in isolated per-task environments, with a mobile interface.",
+      "wiki_article": "radar/tools/AgentsInTheCloud.md",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "MIT-licensed project created 2026-06-08 with 160 stars that addresses laptop-bound agent work; no first-person production use."
+        }
+      ]
     }
   ]
 }

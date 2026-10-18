@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-17
+generated: 2026-10-18
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -146,6 +146,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Checksum Validation over Regex | outer | Single blog source, narrow scope, no first-person use. | [[radar/techniques/ChecksumValidationOverRegex]] |
 | Narrative-First Presentation | inner | Reusable five-step method from a single essay on martinfowler.com; no first-person use. | [[radar/techniques/NarrativeFirstPresentation]] |
 | SREGym Typed-Judgment Diagnosis | inner | Worked example of keeping workflow control in code with bounded model judgments and an audit trail; benchmark reference, no first-person use. | [[radar/techniques/SregymTypedJudgmentDiagnosis]] |
+| Per-Agent Execution Role Isolation | inner | Zenity Labs AgentCorruption research on AWS Bedrock AgentCore shows a default role spanning all agents in a region; third-party evidence only, no first-person use. | [[radar/techniques/PerAgentExecutionRoleIsolation]] |
 
 ### Hold
 
@@ -445,6 +446,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | TanStack Intent |  | Alpha CLI for shipping versioned Agent Skills with npm packages; 350 stars, MIT. No first-person use yet. | [[radar/tools/TanStackIntent]] |
 | Plannotator | center | Strong adoption signals (9469 stars, Apache-2.0) and a concrete workflow gap addressed; no first-person production use yet. | [[radar/tools/Plannotator]] |
 | BetterWispr | center | Cheap to try and local-first, but the project is days old and has no first-person production use. | [[radar/tools/BetterWispr]] |
+| AgentsInTheCloud | inner | MIT-licensed project created 2026-06-08 with 160 stars that addresses laptop-bound agent work; no first-person production use. | [[radar/tools/AgentsInTheCloud]] |
 
 ### Hold
 
