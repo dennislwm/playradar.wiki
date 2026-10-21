@@ -7444,6 +7444,74 @@
           "rationale": "MIT-licensed project created 2026-06-08 with 160 stars that addresses laptop-bound agent work; no first-person production use."
         }
       ]
+    },
+    {
+      "name": "Understand-Anything",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Claude Code plugin that builds an interactive knowledge graph of a codebase using a multi-agent pipeline, with search, chat, diff impact analysis, and onboarding tours.",
+      "wiki_article": "radar/tools/UnderstandAnything.md",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Concrete codebase-comprehension tool with strong adoption (about 87k stars, MIT); no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Sill",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Open-source Swift app that streams any Mac window to an iPhone or iPad with touch, Pencil, trackpad and keyboard input, using direct encrypted connections and no servers.",
+      "wiki_article": "radar/tools/Sill.md",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Serverless design solves a clear problem, but pre-1.0, Apple-only, and early versions were unencrypted; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "TextFold",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Tool that folds papers, web pages, files, and AI replies into five levels of detail, from a topic map to the original text, with desktop app, pip package, and agent plugins.",
+      "wiki_article": "radar/tools/TextFold.md",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Useful reading aid with agent integrations, but only weeks old (about 401 stars); no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Convention-Rule Diff Review",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Encode team conventions as named-mistake rules stored beside the code, score each agent diff against them with a decision model, and test the rules with labeled cases and a margin metric.",
+      "wiki_article": "radar/techniques/ConventionRuleDiffReview.md",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reusable review pattern documented by the author team with measured rule margins; no first-person production use."
+        }
+      ]
     }
   ]
 }

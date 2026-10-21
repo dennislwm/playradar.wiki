@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-18
+generated: 2026-10-21
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -147,6 +147,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Narrative-First Presentation | inner | Reusable five-step method from a single essay on martinfowler.com; no first-person use. | [[radar/techniques/NarrativeFirstPresentation]] |
 | SREGym Typed-Judgment Diagnosis | inner | Worked example of keeping workflow control in code with bounded model judgments and an audit trail; benchmark reference, no first-person use. | [[radar/techniques/SregymTypedJudgmentDiagnosis]] |
 | Per-Agent Execution Role Isolation | inner | Zenity Labs AgentCorruption research on AWS Bedrock AgentCore shows a default role spanning all agents in a region; third-party evidence only, no first-person use. | [[radar/techniques/PerAgentExecutionRoleIsolation]] |
+| Convention-Rule Diff Review | inner | Reusable review pattern documented by the author team with measured rule margins; no first-person production use. | [[radar/techniques/ConventionRuleDiffReview]] |
 
 ### Hold
 
@@ -447,6 +448,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Plannotator | center | Strong adoption signals (9469 stars, Apache-2.0) and a concrete workflow gap addressed; no first-person production use yet. | [[radar/tools/Plannotator]] |
 | BetterWispr | center | Cheap to try and local-first, but the project is days old and has no first-person production use. | [[radar/tools/BetterWispr]] |
 | AgentsInTheCloud | inner | MIT-licensed project created 2026-06-08 with 160 stars that addresses laptop-bound agent work; no first-person production use. | [[radar/tools/AgentsInTheCloud]] |
+| Understand-Anything | center | Concrete codebase-comprehension tool with strong adoption (about 87k stars, MIT); no first-person production use yet. | [[radar/tools/UnderstandAnything]] |
+| Sill | outer | Serverless design solves a clear problem, but pre-1.0, Apple-only, and early versions were unencrypted; no first-person use. | [[radar/tools/Sill]] |
+| TextFold | outer | Useful reading aid with agent integrations, but only weeks old (about 401 stars); no first-person use. | [[radar/tools/TextFold]] |
 
 ### Hold
 
