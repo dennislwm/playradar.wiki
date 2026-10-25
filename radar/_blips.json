@@ -7512,6 +7512,91 @@
           "rationale": "Reusable review pattern documented by the author team with measured rule margins; no first-person production use."
         }
       ]
+    },
+    {
+      "name": "WordPress",
+      "quadrant": "Platforms",
+      "ring": "Trial",
+      "position": "inner",
+      "status": "active",
+      "description": "Open source publishing platform with a REST API and per-application credentials for scripted site administration.",
+      "wiki_article": "radar/platforms/WordPress.md",
+      "history": [
+        {
+          "date": "2026-10-25",
+          "ring": "Trial",
+          "position": "inner",
+          "rationale": "Operator runs the production transfiguration.sg site on WordPress and uses its REST API with an Application Password from admin helper scripts to upload compressed images. Not Adopt: single site, single automation path, no dev deployment yet."
+        }
+      ]
+    },
+    {
+      "name": "Hindsight",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "MIT-licensed agent memory server with retain, recall and reflect operations over memory banks, backed by PostgreSQL with pgvector.",
+      "wiki_article": "radar/platforms/Hindsight.md",
+      "history": [
+        {
+          "date": "2026-10-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Mature (about 53.5k stars, packages, Helm chart, managed cloud) with a clear Docker trial path, but no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Checkpointed Scoring Pipeline",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Audit content in independently checkpointed stages: deterministic score, then language model analysis, then reports and trend record, so retries resume without repeating paid inference.",
+      "wiki_article": "radar/techniques/CheckpointedScoringPipeline.md",
+      "history": [
+        {
+          "date": "2026-10-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Concrete, transferable pattern separating deterministic scoring from paid analysis; one vendor implementation and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Eregion Job Finding Agent",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local single-user job-search agent that scores postings against a resume, tailors documents and fills application forms with human approval before submit.",
+      "wiki_article": "radar/tools/EregionJobFindingAgent.md",
+      "history": [
+        {
+          "date": "2026-10-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Tests, user guide and evaluation report with a human approval gate, but created 2026-09-13, scoring accuracy unmeasured and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "backlog-ranker",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "CLI that ranks GitHub or Linear issues from a YAML rubric, using a decision model for narrow questions and code for weighting.",
+      "wiki_article": "radar/tools/BacklogRanker.md",
+      "history": [
+        {
+          "date": "2026-10-25",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Idea follows the deterministic-tool partition; project is days old with no releases and no first-person use."
+        }
+      ]
     }
   ]
 }

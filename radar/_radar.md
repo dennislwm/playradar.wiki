@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-21
+generated: 2026-10-25
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -148,6 +148,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | SREGym Typed-Judgment Diagnosis | inner | Worked example of keeping workflow control in code with bounded model judgments and an audit trail; benchmark reference, no first-person use. | [[radar/techniques/SregymTypedJudgmentDiagnosis]] |
 | Per-Agent Execution Role Isolation | inner | Zenity Labs AgentCorruption research on AWS Bedrock AgentCore shows a default role spanning all agents in a region; third-party evidence only, no first-person use. | [[radar/techniques/PerAgentExecutionRoleIsolation]] |
 | Convention-Rule Diff Review | inner | Reusable review pattern documented by the author team with measured rule margins; no first-person production use. | [[radar/techniques/ConventionRuleDiffReview]] |
+| Checkpointed Scoring Pipeline | inner | Concrete, transferable pattern separating deterministic scoring from paid analysis; one vendor implementation and no first-person use. | [[radar/techniques/CheckpointedScoringPipeline]] |
 
 ### Hold
 
@@ -172,6 +173,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Blip | Position | Position Rationale | Article |
 |---|---|---|---|
 | Cloudflare Tunnel | inner | cloudflared running as a macOS launchd service tunneling the archiveso service in production. Trial gate cleared: deployed tunnel fronting a self-hosted service. | [[radar/platforms/CloudflareTunnel]] |
+| WordPress | inner | Operator runs the production transfiguration.sg site on WordPress and uses its REST API with an Application Password from admin helper scripts to upload compressed images. Not Adopt: single site, single automation path, no dev deployment yet. | [[radar/platforms/WordPress]] |
 
 ### Assess
 
@@ -228,6 +230,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Nominatim | inner | Long history and scale as external maturity signals; no first-person production use confirmed. | [[radar/platforms/Nominatim]] |
 | AWS Bedrock AgentCore | inner | Vendor documentation and owner study notes only; no first-person production use. | [[radar/platforms/AwsBedrockAgentCore]] |
 | Atlassian Teamwork Graph | center | Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use. | [[radar/platforms/AtlassianTeamworkGraph]] |
+| Hindsight | inner | Mature (about 53.5k stars, packages, Helm chart, managed cloud) with a clear Docker trial path, but no first-person production use. | [[radar/platforms/Hindsight]] |
 
 ## Tools
 
@@ -451,6 +454,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Understand-Anything | center | Concrete codebase-comprehension tool with strong adoption (about 87k stars, MIT); no first-person production use yet. | [[radar/tools/UnderstandAnything]] |
 | Sill | outer | Serverless design solves a clear problem, but pre-1.0, Apple-only, and early versions were unencrypted; no first-person use. | [[radar/tools/Sill]] |
 | TextFold | outer | Useful reading aid with agent integrations, but only weeks old (about 401 stars); no first-person use. | [[radar/tools/TextFold]] |
+| Eregion Job Finding Agent | inner | Tests, user guide and evaluation report with a human approval gate, but created 2026-09-13, scoring accuracy unmeasured and no first-person use. | [[radar/tools/EregionJobFindingAgent]] |
+| backlog-ranker | inner | Idea follows the deterministic-tool partition; project is days old with no releases and no first-person use. | [[radar/tools/BacklogRanker]] |
 
 ### Hold
 
