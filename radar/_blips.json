@@ -7597,6 +7597,57 @@
           "rationale": "Idea follows the deterministic-tool partition; project is days old with no releases and no first-person use."
         }
       ]
+    },
+    {
+      "name": "ImageFlow",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Native macOS node-based image editor with 200+ GPU-accelerated nodes, sold as a one-time purchase.",
+      "wiki_article": "radar/tools/ImageFlow.md",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "No first-person use; license unnamed, requires macOS 26, peripheral to radar focus. Included at user request."
+        }
+      ]
+    },
+    {
+      "name": "ADRs4AI",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Method and toolset that turns AI-session thinking into ADRs with open questions and recommendations, via a repo template, VS Code extension with MCP server, and iOS client.",
+      "wiki_article": "radar/tools/ADRs4AI.md",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Addresses loss of decision context between AI sessions; early maturity, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "PaperPilot",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Local-first Rust PDF and document toolkit exposed as an MCP server, CLI, WASM tool, desktop app and REST API.",
+      "wiki_article": "radar/tools/PaperPilot.md",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Local-first agent PDF tooling; v0.6, weeks old, no first-person use."
+        }
+      ]
     }
   ]
 }

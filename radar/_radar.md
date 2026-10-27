@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-25
+generated: 2026-10-27
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -456,6 +456,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | TextFold | outer | Useful reading aid with agent integrations, but only weeks old (about 401 stars); no first-person use. | [[radar/tools/TextFold]] |
 | Eregion Job Finding Agent | inner | Tests, user guide and evaluation report with a human approval gate, but created 2026-09-13, scoring accuracy unmeasured and no first-person use. | [[radar/tools/EregionJobFindingAgent]] |
 | backlog-ranker | inner | Idea follows the deterministic-tool partition; project is days old with no releases and no first-person use. | [[radar/tools/BacklogRanker]] |
+| ImageFlow | outer | No first-person use; license unnamed, requires macOS 26, peripheral to radar focus. Included at user request. | [[radar/tools/ImageFlow]] |
+| ADRs4AI | center | Addresses loss of decision context between AI sessions; early maturity, no first-person use. | [[radar/tools/ADRs4AI]] |
+| PaperPilot | center | Local-first agent PDF tooling; v0.6, weeks old, no first-person use. | [[radar/tools/PaperPilot]] |
 
 ### Hold
 
