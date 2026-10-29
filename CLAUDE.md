@@ -170,7 +170,7 @@ Reviews related blips for implied ring or position changes when a blip is promot
 **No argument:** Run `python3 helper/mark_cascaded.py --pending` to list active Trial/Adopt blips awaiting cascade review (those whose latest history entry lacks `cascaded: true`). Present those as cascade candidates for the user to select from.
 
 **With blip name:** Run a targeted cascade analysis for that blip:
-1. Candidates = wikilinks in the blip's article plus `python3 helper/query_blips.py --keyword <terms>` hits, with terms taken from the blip's description.
+1. Candidates = wikilinks in the blip's article plus `python3 helper/query_blips.py --keyword <terms>` hits plus `/recall "<terms>"` hits under `radar/`, with terms taken from the blip's description.
 2. Classify each candidate with one `/jev choice` call (state = source blip and candidate; options = the classes below). Show the probabilities in the table. Jev output is advice only.
 
 | Classification | Action |

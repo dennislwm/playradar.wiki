@@ -7686,8 +7686,8 @@
     {
       "name": "bm25s",
       "quadrant": "Tools",
-      "ring": "Assess",
-      "position": "inner",
+      "ring": "Trial",
+      "position": "center",
       "status": "active",
       "description": "Fast in-process BM25 keyword search library for Python using precomputed sparse scores, with a CLI and MCP server.",
       "wiki_article": "radar/tools/Bm25s.md",
@@ -7697,6 +7697,13 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Keyword retrieval complements vector RAG blips; author-reported benchmarks, no first-person use."
+        },
+        {
+          "date": "2026-10-29",
+          "ring": "Trial",
+          "position": "center",
+          "rationale": "Powers the /recall skill; first-person use confirmed by the user. Two open issues (#203, #214) keep it at center.",
+          "cascaded": true
         }
       ]
     },
@@ -7731,6 +7738,23 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Treats video like software with diffs and tests; single-author account, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Measure Before You Vectorize",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Start local retrieval with fast keyword search, log the queries it misses with their scores, and add a hybrid or vector layer only when the log shows the upkeep is justified.",
+      "wiki_article": "radar/techniques/MeasureBeforeYouVectorize.md",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "First-person spike on 441 articles: keyword search matched hybrid at top three; hybrid gained only in top ten at about five times the install size; no production use."
         }
       ]
     }

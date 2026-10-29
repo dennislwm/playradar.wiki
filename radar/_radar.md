@@ -151,6 +151,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Checkpointed Scoring Pipeline | inner | Concrete, transferable pattern separating deterministic scoring from paid analysis; one vendor implementation and no first-person use. | [[radar/techniques/CheckpointedScoringPipeline]] |
 | Touch ID SSH Keys | inner | Hardware-backed key protection with no backup tradeoff; no first-person use yet. | [[radar/techniques/TouchIdSshKeys]] |
 | Code-Rendered Localized Video | inner | Treats video like software with diffs and tests; single-author account, no first-person use. | [[radar/techniques/CodeRenderedLocalizedVideo]] |
+| Measure Before You Vectorize | inner | First-person spike on 441 articles: keyword search matched hybrid at top three; hybrid gained only in top ten at about five times the install size; no production use. | [[radar/techniques/MeasureBeforeYouVectorize]] |
 
 ### Hold
 
@@ -251,6 +252,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | terraform-provider-aws | inner | Position set. Pinned ~> 6.63 in the 19awsandbox project; first-person use continues. | [[radar/tools/TerraformProviderAws]] |
 | NetHack Learning Environment (NLE) | inner | Owner confirmed first-person use: NLE drives the owner own pynle episode-running project and its nethack agent project. | [[radar/tools/NetHackLearningEnvironment]] |
 | Datasette | inner | Owner confirmed first-person use as the exploration and serving layer of the pyholofoil pipeline, with several plugins. | [[radar/tools/Datasette]] |
+| bm25s | center | Powers the /recall skill; first-person use confirmed by the user. Two open issues (#203, #214) keep it at center. | [[radar/tools/Bm25s]] |
 
 ### Assess
 
@@ -462,7 +464,6 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | ADRs4AI | center | Addresses loss of decision context between AI sessions; early maturity, no first-person use. | [[radar/tools/ADRs4AI]] |
 | PaperPilot | center | Local-first agent PDF tooling; v0.6, weeks old, no first-person use. | [[radar/tools/PaperPilot]] |
 | Nietzschian Debugger | inner | Reverses the AI-assistant contract to build debugging skill; early adoption and no first-person use. | [[radar/tools/NietzschianDebugger]] |
-| bm25s | inner | Keyword retrieval complements vector RAG blips; author-reported benchmarks, no first-person use. | [[radar/tools/Bm25s]] |
 | LEANN | inner | Strong adoption and clear storage tradeoff; overlaps existing RAG blips; self-reported benchmarks, no first-person use. | [[radar/tools/LEANN]] |
 
 ### Hold
