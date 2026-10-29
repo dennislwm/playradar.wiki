@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-27
+generated: 2026-10-29
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -149,6 +149,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Per-Agent Execution Role Isolation | inner | Zenity Labs AgentCorruption research on AWS Bedrock AgentCore shows a default role spanning all agents in a region; third-party evidence only, no first-person use. | [[radar/techniques/PerAgentExecutionRoleIsolation]] |
 | Convention-Rule Diff Review | inner | Reusable review pattern documented by the author team with measured rule margins; no first-person production use. | [[radar/techniques/ConventionRuleDiffReview]] |
 | Checkpointed Scoring Pipeline | inner | Concrete, transferable pattern separating deterministic scoring from paid analysis; one vendor implementation and no first-person use. | [[radar/techniques/CheckpointedScoringPipeline]] |
+| Touch ID SSH Keys | inner | Hardware-backed key protection with no backup tradeoff; no first-person use yet. | [[radar/techniques/TouchIdSshKeys]] |
 
 ### Hold
 
@@ -459,6 +460,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | ImageFlow | outer | No first-person use; license unnamed, requires macOS 26, peripheral to radar focus. Included at user request. | [[radar/tools/ImageFlow]] |
 | ADRs4AI | center | Addresses loss of decision context between AI sessions; early maturity, no first-person use. | [[radar/tools/ADRs4AI]] |
 | PaperPilot | center | Local-first agent PDF tooling; v0.6, weeks old, no first-person use. | [[radar/tools/PaperPilot]] |
+| Nietzschian Debugger | inner | Reverses the AI-assistant contract to build debugging skill; early adoption and no first-person use. | [[radar/tools/NietzschianDebugger]] |
 
 ### Hold
 

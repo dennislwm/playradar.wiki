@@ -7648,6 +7648,40 @@
           "rationale": "Local-first agent PDF tooling; v0.6, weeks old, no first-person use."
         }
       ]
+    },
+    {
+      "name": "Nietzschian Debugger",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Python CLI debugger that withholds fixes and asks Socratic questions to expose faulty assumptions, with a predict mode that runs code to check the developer's answer.",
+      "wiki_article": "radar/tools/NietzschianDebugger.md",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reverses the AI-assistant contract to build debugging skill; early adoption and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Touch ID SSH Keys",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Keeping an SSH private key non-extractable in the macOS Secure Enclave so every ssh or git push requires Touch ID.",
+      "wiki_article": "radar/techniques/TouchIdSshKeys.md",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Hardware-backed key protection with no backup tradeoff; no first-person use yet."
+        }
+      ]
     }
   ]
 }
