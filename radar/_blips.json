@@ -7682,6 +7682,57 @@
           "rationale": "Hardware-backed key protection with no backup tradeoff; no first-person use yet."
         }
       ]
+    },
+    {
+      "name": "bm25s",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Fast in-process BM25 keyword search library for Python using precomputed sparse scores, with a CLI and MCP server.",
+      "wiki_article": "radar/tools/Bm25s.md",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Keyword retrieval complements vector RAG blips; author-reported benchmarks, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "LEANN",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local vector index and RAG toolkit for personal data that stores a pruned graph and recomputes embeddings on demand to cut storage.",
+      "wiki_article": "radar/tools/LEANN.md",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong adoption and clear storage tradeoff; overlaps existing RAG blips; self-reported benchmarks, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Code-Rendered Localized Video",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Defining a short video as code (a frame function returning SVG, encoded with FFmpeg) so a coding agent can edit it, tests can check it, and one source yields many localized versions.",
+      "wiki_article": "radar/techniques/CodeRenderedLocalizedVideo.md",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Treats video like software with diffs and tests; single-author account, no first-person use."
+        }
+      ]
     }
   ]
 }

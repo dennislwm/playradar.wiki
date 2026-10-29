@@ -150,6 +150,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Convention-Rule Diff Review | inner | Reusable review pattern documented by the author team with measured rule margins; no first-person production use. | [[radar/techniques/ConventionRuleDiffReview]] |
 | Checkpointed Scoring Pipeline | inner | Concrete, transferable pattern separating deterministic scoring from paid analysis; one vendor implementation and no first-person use. | [[radar/techniques/CheckpointedScoringPipeline]] |
 | Touch ID SSH Keys | inner | Hardware-backed key protection with no backup tradeoff; no first-person use yet. | [[radar/techniques/TouchIdSshKeys]] |
+| Code-Rendered Localized Video | inner | Treats video like software with diffs and tests; single-author account, no first-person use. | [[radar/techniques/CodeRenderedLocalizedVideo]] |
 
 ### Hold
 
@@ -461,6 +462,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | ADRs4AI | center | Addresses loss of decision context between AI sessions; early maturity, no first-person use. | [[radar/tools/ADRs4AI]] |
 | PaperPilot | center | Local-first agent PDF tooling; v0.6, weeks old, no first-person use. | [[radar/tools/PaperPilot]] |
 | Nietzschian Debugger | inner | Reverses the AI-assistant contract to build debugging skill; early adoption and no first-person use. | [[radar/tools/NietzschianDebugger]] |
+| bm25s | inner | Keyword retrieval complements vector RAG blips; author-reported benchmarks, no first-person use. | [[radar/tools/Bm25s]] |
+| LEANN | inner | Strong adoption and clear storage tradeoff; overlaps existing RAG blips; self-reported benchmarks, no first-person use. | [[radar/tools/LEANN]] |
 
 ### Hold
 
