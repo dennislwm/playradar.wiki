@@ -7757,6 +7757,159 @@
           "rationale": "First-person spike on 441 articles: keyword search matched hybrid at top three; hybrid gained only in top ten at about five times the install size; no production use."
         }
       ]
+    },
+    {
+      "name": "Agent Background Call Suppression",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Measuring an agent tool's hidden background model calls by source and disabling those that do not serve the task, using a launch-time hook.",
+      "wiki_article": "radar/techniques/AgentBackgroundCallSuppression.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reusable audit-and-suppress habit with reported 8-26% savings; fragile, vendor-internal mechanism and no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Eval-Gated Subagent Consolidation",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Folding router-plus-specialist sub-agents into a single agent loop one step at a time, scoring each change on the same eval before and after.",
+      "wiki_article": "radar/techniques/EvalGatedSubagentConsolidation.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Distinct pattern applying evals to architecture decisions; vendor reference kit with two real-model runs and no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Dossier",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Self-hosted single-user job search app that drafts tailored resumes and cover letters from a profile using only its facts and flags gaps.",
+      "wiki_article": "radar/tools/Dossier.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Facts-only drafting with gap flags; weeks-old project, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "TokenEconomizer",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source plugin for coding agents that cuts token cost through learned repo micro-skills, unused tool pruning and failure-loop redirects.",
+      "wiki_article": "radar/tools/TokenEconomizer.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Authors report 18-31% lower cost across five agent-model combinations; results are self-reported and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Kensaku",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local-first desktop launcher searching file names, document text, OCR and meaning, with a read-only MCP server for agents.",
+      "wiki_article": "radar/tools/Kensaku.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Local index with read-only agent access; week-old project, self-reported benchmarks, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Steel",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Browser infrastructure for AI agents: an API for cloud browser sessions over CDP with profiles, live viewing, human takeover and stealth, with an open-source self-hostable server.",
+      "wiki_article": "radar/platforms/Steel.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Hosted browser fleet for agents with open-source server; vendor-sourced claims and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Persistent Multi-Agent Game Harness",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Running LLM agent teams in a game world through action tools, per-agent persistent state and per-agent shell sandboxes.",
+      "wiki_article": "radar/techniques/PersistentMultiAgentGameHarness.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reusable pattern from a days-old reference harness; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Security Domain Partitioning",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Splitting a digital life into isolated domains, such as VMs with trust levels, a disposable browsing domain and an offline vault.",
+      "wiki_article": "radar/techniques/SecurityDomainPartitioning.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Long-standing pattern from a 2011 design post; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "overtone-captions",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open caption format, CLI and Video.js plugin that cut word-timed captions per aspect ratio from one file.",
+      "wiki_article": "radar/tools/OvertoneCaptions.md",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Addresses vertical-video caption breaks; days-old project, small self-run benchmark, no first-person use."
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-29
+generated: 2026-10-31
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -152,6 +152,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Touch ID SSH Keys | inner | Hardware-backed key protection with no backup tradeoff; no first-person use yet. | [[radar/techniques/TouchIdSshKeys]] |
 | Code-Rendered Localized Video | inner | Treats video like software with diffs and tests; single-author account, no first-person use. | [[radar/techniques/CodeRenderedLocalizedVideo]] |
 | Measure Before You Vectorize | inner | First-person spike on 441 articles: keyword search matched hybrid at top three; hybrid gained only in top ten at about five times the install size; no production use. | [[radar/techniques/MeasureBeforeYouVectorize]] |
+| Agent Background Call Suppression | inner | Reusable audit-and-suppress habit with reported 8-26% savings; fragile, vendor-internal mechanism and no first-person production use. | [[radar/techniques/AgentBackgroundCallSuppression]] |
+| Eval-Gated Subagent Consolidation | inner | Distinct pattern applying evals to architecture decisions; vendor reference kit with two real-model runs and no first-person production use. | [[radar/techniques/EvalGatedSubagentConsolidation]] |
+| Persistent Multi-Agent Game Harness | inner | Reusable pattern from a days-old reference harness; no first-person use. | [[radar/techniques/PersistentMultiAgentGameHarness]] |
+| Security Domain Partitioning | inner | Long-standing pattern from a 2011 design post; no first-person use. | [[radar/techniques/SecurityDomainPartitioning]] |
 
 ### Hold
 
@@ -234,6 +238,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | AWS Bedrock AgentCore | inner | Vendor documentation and owner study notes only; no first-person production use. | [[radar/platforms/AwsBedrockAgentCore]] |
 | Atlassian Teamwork Graph | center | Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use. | [[radar/platforms/AtlassianTeamworkGraph]] |
 | Hindsight | inner | Mature (about 53.5k stars, packages, Helm chart, managed cloud) with a clear Docker trial path, but no first-person production use. | [[radar/platforms/Hindsight]] |
+| Steel | inner | Hosted browser fleet for agents with open-source server; vendor-sourced claims and no first-person use. | [[radar/platforms/Steel]] |
 
 ## Tools
 
@@ -465,6 +470,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | PaperPilot | center | Local-first agent PDF tooling; v0.6, weeks old, no first-person use. | [[radar/tools/PaperPilot]] |
 | Nietzschian Debugger | inner | Reverses the AI-assistant contract to build debugging skill; early adoption and no first-person use. | [[radar/tools/NietzschianDebugger]] |
 | LEANN | inner | Strong adoption and clear storage tradeoff; overlaps existing RAG blips; self-reported benchmarks, no first-person use. | [[radar/tools/LEANN]] |
+| Dossier | inner | Facts-only drafting with gap flags; weeks-old project, no first-person use. | [[radar/tools/Dossier]] |
+| TokenEconomizer | inner | Authors report 18-31% lower cost across five agent-model combinations; results are self-reported and no first-person use. | [[radar/tools/TokenEconomizer]] |
+| Kensaku | inner | Local index with read-only agent access; week-old project, self-reported benchmarks, no first-person use. | [[radar/tools/Kensaku]] |
+| overtone-captions | inner | Addresses vertical-video caption breaks; days-old project, small self-run benchmark, no first-person use. | [[radar/tools/OvertoneCaptions]] |
 
 ### Hold
 
