@@ -7910,6 +7910,57 @@
           "rationale": "Addresses vertical-video caption breaks; days-old project, small self-run benchmark, no first-person use."
         }
       ]
+    },
+    {
+      "name": "qmd",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "On-device command-line search engine for Markdown notes and docs, with keyword, semantic and hybrid modes, local reranking, an MCP server and a Claude Code plugin.",
+      "wiki_article": "radar/tools/Qmd.md",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Large community (about 30.8k stars) and an MCP path for agents; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "PMS",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Lightweight local-first hybrid search engine and web clipper for personal Markdown, combining BM25 and vector search with Reciprocal Rank Fusion on a single SQLite file.",
+      "wiki_article": "radar/tools/PMS.md",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Sound CPU-only approach and a lighter alternative to qmd, but days old with 3 commits and no users; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "BAMA",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Staged agent-skill workflow that takes an AI coding agent from cloning an app idea to a tested native macOS app in Swift and SwiftUI, one user story per commit.",
+      "wiki_article": "radar/techniques/BAMA.md",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reusable checkpointed build workflow with about 1.3k stars; quadrant a near split with Tools; no first-person use."
+        }
+      ]
     }
   ]
 }

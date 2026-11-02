@@ -1,5 +1,5 @@
 ---
-generated: 2026-10-31
+generated: 2026-11-02
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -156,6 +156,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Eval-Gated Subagent Consolidation | inner | Distinct pattern applying evals to architecture decisions; vendor reference kit with two real-model runs and no first-person production use. | [[radar/techniques/EvalGatedSubagentConsolidation]] |
 | Persistent Multi-Agent Game Harness | inner | Reusable pattern from a days-old reference harness; no first-person use. | [[radar/techniques/PersistentMultiAgentGameHarness]] |
 | Security Domain Partitioning | inner | Long-standing pattern from a 2011 design post; no first-person use. | [[radar/techniques/SecurityDomainPartitioning]] |
+| BAMA | center | Reusable checkpointed build workflow with about 1.3k stars; quadrant a near split with Tools; no first-person use. | [[radar/techniques/BAMA]] |
 
 ### Hold
 
@@ -474,6 +475,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | TokenEconomizer | inner | Authors report 18-31% lower cost across five agent-model combinations; results are self-reported and no first-person use. | [[radar/tools/TokenEconomizer]] |
 | Kensaku | inner | Local index with read-only agent access; week-old project, self-reported benchmarks, no first-person use. | [[radar/tools/Kensaku]] |
 | overtone-captions | inner | Addresses vertical-video caption breaks; days-old project, small self-run benchmark, no first-person use. | [[radar/tools/OvertoneCaptions]] |
+| qmd | inner | Large community (about 30.8k stars) and an MCP path for agents; no first-person use yet. | [[radar/tools/Qmd]] |
+| PMS | outer | Sound CPU-only approach and a lighter alternative to qmd, but days old with 3 commits and no users; no first-person use. | [[radar/tools/PMS]] |
 
 ### Hold
 
