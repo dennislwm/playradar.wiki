@@ -33,6 +33,34 @@ Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `las
 
 Default batch size is 10. The user may request a different size for the session.
 
+## Backlog workflow (`/wiki backlog`)
+
+Backlog file: `backlog/backlog.json` -- an object with one key `items`, newest first. A work queue, not a radar article, so it does not conflict with "exclusively a technology radar". Separate from bookmarks and the radar: no remote, no cursor, never merged with either.
+
+Axes (quadrant is the goal, fixed at capture; ring is the only axis that moves; skipping a stage is allowed):
+
+| Quadrant | Ring stages |
+|---|---|
+| Identify (find out what or which) | Capture, Gather, Confirm, Close |
+| Evaluate (decide whether to use something) | Capture, Gather, Compare, Decide, Close |
+| Build (change or make something the user owns) | Capture, Scope, Build, Verify, Close |
+| Watch (wait until it matures, then look again) | Capture, Watching, Reassess, Close |
+
+- `position`: Quick, Medium or Deep -- the work left in the current stage. Re-estimate it at every ring change; `null` at Close.
+- `scope`: `personal` or `work`.
+- Required keys: `id`, `text` (the user's words, verbatim, never edited), `name` (reworded action title), `quadrant`, `scope`, `ring`, `position`, `created`, `updated`, `history`. Optional: `url`, `related`, `revisit_when` (Watch items should have one), `result`, `article`.
+
+Command:
+- `/wiki backlog` with no text: list items grouped by quadrant and ring with `jq`. Read-only.
+- `/wiki backlog <text>`: the text is either a new item or an instruction about an existing one (e.g. `3 to Decide, answer found`). If it could be either, ask in plain text before drafting.
+
+Flow, for every write:
+1. Draft the record. Run `/jev choice` for quadrant, then ring (from that quadrant's stages), position and scope. Jev output is advice only.
+2. Print the complete record as a code block (for a ring change: old and new state).
+3. Ask in plain text: `Write this? yes / edit / no`. Do not use `AskUserQuestion`. No silent writes.
+4. On `yes`, call `python3 helper/backlog.py add '<json>'` or `python3 helper/backlog.py move <id> <ring> <position|-> '<note>'`. Never edit `backlog.json` by hand or with an inline script. Self-check: `python3 helper/test_backlog.py`.
+5. A rejection is recorded with a note at the deciding stage, then moved to Close.
+
 ## Radar absorption protocol
 
 This wiki is exclusively a technology radar. Articles go in `radar/<quadrant>/`. Blips persist to `radar/_blips.json`.

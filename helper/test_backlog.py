@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Self-check for helper/backlog.py: python3 helper/test_backlog.py"""
+
+import json
+import os
+import subprocess
+import sys
+import tempfile
+
+SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "backlog.py")
+ITEM = {"text": "t", "name": "n", "quadrant": "Identify", "scope": "work", "ring": "Gather", "position": "Quick"}
+
+
+def run(*args):
+    return subprocess.run([sys.executable, SCRIPT, *args], capture_output=True, text=True).returncode
+
+
+with tempfile.TemporaryDirectory() as d:
+    os.chdir(d)
+    assert run("add", json.dumps(ITEM)) == 0
+    assert run("add", json.dumps({**ITEM, "ring": "Compare"})) != 0  # Compare is not an Identify stage
+    assert run("add", json.dumps({**ITEM, "scope": "both"})) != 0
+    assert run("move", "1", "Close", "Quick", "x") != 0  # position must be null at Close
+    assert run("move", "1", "Close", "-", "answer recorded") == 0
+    item = json.load(open("backlog/backlog.json"))["items"][0]
+    assert item["ring"] == "Close" and item["position"] is None and len(item["history"]) == 2
+print("ok")

@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "text": "holovault app currently does not allow user to edit a record to include a serial number or other values",
+      "name": "Allow editing a holovault record to add a serial number",
+      "quadrant": "Build",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Deep",
+      "id": 3,
+      "created": "2026-11-02T08:08:09Z",
+      "updated": "2026-11-02T08:08:09Z",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "is bm25s the best solution for recalling information or are there other possible graph candidates that have faster performance and better context linking?",
+      "name": "Compare recall options against bm25s",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Compare",
+      "position": "Deep",
+      "related": [
+        "bm25s",
+        "qmd",
+        "LEANN"
+      ],
+      "id": 2,
+      "created": "2026-11-02T08:08:09Z",
+      "updated": "2026-11-02T08:08:09Z",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "Compare",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "new tenant inherits a source repo code with bare minimum templates, find out which source repo it uses",
+      "name": "Identify the source repo of a new tenant's inherited code",
+      "quadrant": "Identify",
+      "scope": "work",
+      "ring": "Gather",
+      "position": "Quick",
+      "id": 1,
+      "created": "2026-11-02T08:08:08Z",
+      "updated": "2026-11-02T08:08:08Z",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "Gather",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    }
+  ]
+}
