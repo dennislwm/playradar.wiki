@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "text": "update the wbs doc in shared box weekly or whenever I update the OneNote table",
+      "name": "Keep the WBS doc in shared box in sync with the OneNote table",
+      "quadrant": "Watch",
+      "scope": "work",
+      "ring": "When",
+      "position": "Quick",
+      "revisit_when": "weekly or onenote table is updated",
+      "id": 4,
+      "created": "2026-11-02T08:47:24Z",
+      "updated": "2026-11-02T08:47:24Z",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "ring": "When",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "holovault app currently does not allow user to edit a record to include a serial number or other values",
       "name": "Allow editing a holovault record to add a serial number",
       "quadrant": "Build",

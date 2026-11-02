@@ -44,14 +44,15 @@ Axes (quadrant is the goal, fixed at capture; ring is the only axis that moves; 
 | Identify (find out what or which) | Capture, Gather, Confirm, Close |
 | Evaluate (decide whether to use something) | Capture, Gather, Compare, Decide, Close |
 | Build (change or make something the user owns) | Capture, Scope, Build, Verify, Close |
-| Watch (wait until it matures, then look again) | Capture, Watching, Reassess, Close |
+| Watch (wait for a trigger, a period or an event, then act: until it matures, or to keep something the user owns up to date) | Capture, When, Reassess, Close |
 
 - `position`: Quick, Medium or Deep -- the work left in the current stage. Re-estimate it at every ring change; `null` at Close.
 - `scope`: `personal` or `work`.
-- Required keys: `id`, `text` (the user's words, verbatim, never edited), `name` (reworded action title), `quadrant`, `scope`, `ring`, `position`, `created`, `updated`, `history`. Optional: `url`, `related`, `revisit_when` (Watch items should have one), `result`, `article`.
+- Required keys: `id`, `text` (the user's words, verbatim, never edited), `name` (reworded action title), `quadrant`, `scope`, `ring`, `position`, `created`, `updated`, `history`. Optional: `url`, `related`, `revisit_when` (free-text trigger, a period or an event, e.g. `weekly or onenote table is updated`; required at the When ring), `result`, `article`.
 
 Command:
-- `/wiki backlog` with no text: list items grouped by quadrant and ring with `jq`. Read-only.
+- `/wiki backlog` with no text: list items as a markdown table with columns, in this order, name, id, quadrant, ring, position, scope, age (days since `created`), last activity (days since `updated`). Read-only. Run exactly this, never a rewritten variant:
+  `jq -r '"| Name | Id | Quadrant | Ring | Position | Scope | Age | Last activity |", "|---|---|---|---|---|---|---|---|", (.items | sort_by([.quadrant,.ring])[] | "| \(.name) | \(.id) | \(.quadrant) | \(.ring) | \(.position // "-") | \(.scope) | \(((now - (.created|fromdateiso8601))/86400)|floor)d | \(((now - (.updated|fromdateiso8601))/86400)|floor)d ago |")' backlog/backlog.json`
 - `/wiki backlog <text>`: the text is either a new item or an instruction about an existing one (e.g. `3 to Decide, answer found`). If it could be either, ask in plain text before drafting.
 
 Flow, for every write:

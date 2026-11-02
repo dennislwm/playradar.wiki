@@ -17,7 +17,7 @@ RINGS = {
     "Identify": ["Capture", "Gather", "Confirm", "Close"],
     "Evaluate": ["Capture", "Gather", "Compare", "Decide", "Close"],
     "Build": ["Capture", "Scope", "Build", "Verify", "Close"],
-    "Watch": ["Capture", "Watching", "Reassess", "Close"],
+    "Watch": ["Capture", "When", "Reassess", "Close"],
 }
 SCOPES = {"personal", "work"}
 POSITIONS = {"Quick", "Medium", "Deep"}
@@ -29,6 +29,8 @@ def check(i):
         sys.exit(f"Error: quadrant {i['quadrant']!r}, expected one of {sorted(RINGS)}")
     if i["ring"] not in RINGS[i["quadrant"]]:
         sys.exit(f"Error: ring {i['ring']!r} is not a {i['quadrant']} stage, expected one of {RINGS[i['quadrant']]}")
+    if i["ring"] == "When" and not i.get("revisit_when"):
+        sys.exit("Error: revisit_when (the trigger, a period or an event) is required at the When ring")
     if i["scope"] not in SCOPES:
         sys.exit(f"Error: scope {i['scope']!r}, expected one of {sorted(SCOPES)}")
     if (i["position"] is None) != (i["ring"] == "Close") or (i["position"] and i["position"] not in POSITIONS):
