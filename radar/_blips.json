@@ -7961,6 +7961,108 @@
           "rationale": "Reusable checkpointed build workflow with about 1.3k stars; quadrant a near split with Tools; no first-person use."
         }
       ]
+    },
+    {
+      "name": "Scoped Automated Refactoring Rollout",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Introducing an automated refactoring tool into a legacy codebase in small reviewable steps: one directory, one version jump, per-rule review, then enforce in the build.",
+      "wiki_article": "radar/techniques/ScopedAutomatedRefactoringRollout.md",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Documented reusable pattern from a Rector legacy-PHP post; no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "File-Passing Small-Model Solve Pipeline",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Solving one programming problem with several fresh-context small models that hand off only through files, with a script deciding pass or fail.",
+      "wiki_article": "radar/techniques/FilePassingSmallModelSolvePipeline.md",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reusable structure, but evidence is a self-reported benchmark on ten problems; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "memdoor",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Apache-2.0 coding agent and YAML workflow runner that works with local or keyed models, with check-gated, resumable steps.",
+      "wiki_article": "radar/tools/Memdoor.md",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Young and self-benchmarked; check-gated resumable workflows worth exploring; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "dsh-superagent-prototype",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Research-prototype proactive coding agent for one GitHub repository that acts on allow-listed requests or team rules and replies with pull requests.",
+      "wiki_article": "radar/tools/DshSuperagentPrototype.md",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Very new research prototype with involved setup; allowlist and observe-mode controls worth studying; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Full-Context Design, Fresh-Context Review",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Drafting a specification with a full-context agent, then reviewing it with fresh-context reviewers and a human approving trade-offs before build.",
+      "wiki_article": "radar/techniques/FullContextDesignFreshContextReview.md",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Clear reusable pattern with strong adoption of the Google EGM implementation; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "humanizer",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Agent skill that rewrites AI-generated text to remove recognisable AI tells using a 26-pattern checklist.",
+      "wiki_article": "radar/tools/Humanizer.md",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Popular packaged skill with self-reported test results; quadrant a near split with Techniques; no first-person use."
+        }
+      ]
     }
   ]
 }

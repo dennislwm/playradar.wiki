@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-02
+generated: 2026-11-04
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -157,6 +157,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Persistent Multi-Agent Game Harness | inner | Reusable pattern from a days-old reference harness; no first-person use. | [[radar/techniques/PersistentMultiAgentGameHarness]] |
 | Security Domain Partitioning | inner | Long-standing pattern from a 2011 design post; no first-person use. | [[radar/techniques/SecurityDomainPartitioning]] |
 | BAMA | center | Reusable checkpointed build workflow with about 1.3k stars; quadrant a near split with Tools; no first-person use. | [[radar/techniques/BAMA]] |
+| Scoped Automated Refactoring Rollout | inner | Documented reusable pattern from a Rector legacy-PHP post; no first-person production use. | [[radar/techniques/ScopedAutomatedRefactoringRollout]] |
+| File-Passing Small-Model Solve Pipeline | center | Reusable structure, but evidence is a self-reported benchmark on ten problems; no first-person use. | [[radar/techniques/FilePassingSmallModelSolvePipeline]] |
+| Full-Context Design, Fresh-Context Review | inner | Clear reusable pattern with strong adoption of the Google EGM implementation; no first-person use. | [[radar/techniques/FullContextDesignFreshContextReview]] |
 
 ### Hold
 
@@ -477,6 +480,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | overtone-captions | inner | Addresses vertical-video caption breaks; days-old project, small self-run benchmark, no first-person use. | [[radar/tools/OvertoneCaptions]] |
 | qmd | inner | Large community (about 30.8k stars) and an MCP path for agents; no first-person use yet. | [[radar/tools/Qmd]] |
 | PMS | outer | Sound CPU-only approach and a lighter alternative to qmd, but days old with 3 commits and no users; no first-person use. | [[radar/tools/PMS]] |
+| memdoor | center | Young and self-benchmarked; check-gated resumable workflows worth exploring; no first-person use. | [[radar/tools/Memdoor]] |
+| dsh-superagent-prototype | outer | Very new research prototype with involved setup; allowlist and observe-mode controls worth studying; no first-person use. | [[radar/tools/DshSuperagentPrototype]] |
+| humanizer | center | Popular packaged skill with self-reported test results; quadrant a near split with Techniques; no first-person use. | [[radar/tools/Humanizer]] |
 
 ### Hold
 
