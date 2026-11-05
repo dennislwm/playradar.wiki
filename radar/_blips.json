@@ -8063,6 +8063,40 @@
           "rationale": "Popular packaged skill with self-reported test results; quadrant a near split with Techniques; no first-person use."
         }
       ]
+    },
+    {
+      "name": "ctxd",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open-source tool that exposes chosen local folders to AI agents as bounded, path-addressed reads over CLI, REST and MCP.",
+      "wiki_article": "radar/tools/Ctxd.md",
+      "history": [
+        {
+          "date": "2026-11-05",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Documented design for current, bounded agent file access; early repo with no releases and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Bottleneck-Driven Async Crawler Scaling",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Scale a crawler by fixing one bottleneck at a time: bounded asyncio window, shared HTTP session, multiprocessing once CPU-bound, guided by system metrics.",
+      "wiki_article": "radar/techniques/BottleneckDrivenAsyncCrawlerScaling.md",
+      "history": [
+        {
+          "date": "2026-11-05",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Generalisable pattern from a single third-party write-up; no first-person use."
+        }
+      ]
     }
   ]
 }

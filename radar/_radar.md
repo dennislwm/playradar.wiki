@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-04
+generated: 2026-11-05
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -160,6 +160,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Scoped Automated Refactoring Rollout | inner | Documented reusable pattern from a Rector legacy-PHP post; no first-person production use. | [[radar/techniques/ScopedAutomatedRefactoringRollout]] |
 | File-Passing Small-Model Solve Pipeline | center | Reusable structure, but evidence is a self-reported benchmark on ten problems; no first-person use. | [[radar/techniques/FilePassingSmallModelSolvePipeline]] |
 | Full-Context Design, Fresh-Context Review | inner | Clear reusable pattern with strong adoption of the Google EGM implementation; no first-person use. | [[radar/techniques/FullContextDesignFreshContextReview]] |
+| Bottleneck-Driven Async Crawler Scaling | center | Generalisable pattern from a single third-party write-up; no first-person use. | [[radar/techniques/BottleneckDrivenAsyncCrawlerScaling]] |
 
 ### Hold
 
@@ -483,6 +484,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | memdoor | center | Young and self-benchmarked; check-gated resumable workflows worth exploring; no first-person use. | [[radar/tools/Memdoor]] |
 | dsh-superagent-prototype | outer | Very new research prototype with involved setup; allowlist and observe-mode controls worth studying; no first-person use. | [[radar/tools/DshSuperagentPrototype]] |
 | humanizer | center | Popular packaged skill with self-reported test results; quadrant a near split with Techniques; no first-person use. | [[radar/tools/Humanizer]] |
+| ctxd | center | Documented design for current, bounded agent file access; early repo with no releases and no first-person use. | [[radar/tools/Ctxd]] |
 
 ### Hold
 

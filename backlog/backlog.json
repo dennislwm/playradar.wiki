@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "text": "which sites should agentcore browser be allowed to access?",
+      "name": "Identify the sites AgentCore Browser should be allowed to access",
+      "quadrant": "Identify",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 7,
+      "created": "2026-11-05T09:13:28Z",
+      "updated": "2026-11-05T09:13:28Z",
+      "history": [
+        {
+          "date": "2026-11-05",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "should agentcore code interpreter be allowed access to AWS services?",
+      "name": "Decide whether AgentCore Code Interpreter gets AWS service access",
+      "quadrant": "Evaluate",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 6,
+      "created": "2026-11-05T09:09:53Z",
+      "updated": "2026-11-05T09:09:53Z",
+      "history": [
+        {
+          "date": "2026-11-05",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "enable git cli in studio and access to gitlab prod",
+      "name": "Enable git CLI in studio and access to GitLab prod",
+      "quadrant": "Build",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Deep",
+      "id": 5,
+      "created": "2026-11-04T13:00:11Z",
+      "updated": "2026-11-04T13:00:11Z",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "update the wbs doc in shared box weekly or whenever I update the OneNote table",
       "name": "Keep the WBS doc in shared box in sync with the OneNote table",
       "quadrant": "Watch",
