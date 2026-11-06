@@ -161,6 +161,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | File-Passing Small-Model Solve Pipeline | center | Reusable structure, but evidence is a self-reported benchmark on ten problems; no first-person use. | [[radar/techniques/FilePassingSmallModelSolvePipeline]] |
 | Full-Context Design, Fresh-Context Review | inner | Clear reusable pattern with strong adoption of the Google EGM implementation; no first-person use. | [[radar/techniques/FullContextDesignFreshContextReview]] |
 | Bottleneck-Driven Async Crawler Scaling | center | Generalisable pattern from a single third-party write-up; no first-person use. | [[radar/techniques/BottleneckDrivenAsyncCrawlerScaling]] |
+| Comparison Content as Data with Drift-Scout Agents | center | Reusable pattern documented by PostHog; single vendor source and no first-person use yet. | [[radar/techniques/ComparisonContentAsDataWithDriftScoutAgents]] |
 
 ### Hold
 
@@ -494,6 +495,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Vibium | center | Open-standard BiDi alternative to CDP tools; some commands need the development build; no first-person use. | [[radar/tools/Vibium]] |
 | typesafe-computer-use | outer | Beta, depends on a hosted classifier, author-reported cost and latency only; no first-person use. | [[radar/tools/TypesafeComputerUse]] |
 | Agent Browser Protocol | outer | Unverified headline benchmark, 490 stars, last push 2026-06-06, no releases; no first-person use. | [[radar/tools/AgentBrowserProtocol]] |
+| Gauge CLI | outer | Addresses a real gap but the repository is two weeks old; no first-person use yet. | [[radar/tools/GaugeCli]] |
 
 ### Hold
 

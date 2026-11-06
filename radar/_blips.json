@@ -8262,6 +8262,57 @@
           "rationale": "Unverified headline benchmark, 490 stars, last push 2026-06-06, no releases; no first-person use."
         }
       ]
+    },
+    {
+      "name": "Cedar",
+      "quadrant": "Languages",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open-source authorization policy language in Rust that keeps access rules separate from application code, with a schema validator and a WebAssembly binding.",
+      "wiki_article": "radar/languages/Cedar.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Clear problem and Apache-2.0 open-source maturity (about 1.8k stars); no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Comparison Content as Data with Drift-Scout Agents",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Keep competitor comparison pages accurate by storing claims in one data file per competitor and using scout agents to flag drift, with a human opening the fix PR.",
+      "wiki_article": "radar/techniques/ComparisonContentAsDataWithDriftScoutAgents.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reusable pattern documented by PostHog; single vendor source and no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Gauge CLI",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Open-source CLI that runs real coding agents in Docker against your Skill, CLI, SDK, MCP or docs and compares before/after batches to improve agent experience.",
+      "wiki_article": "radar/tools/GaugeCli.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Addresses a real gap but the repository is two weeks old; no first-person use yet."
+        }
+      ]
     }
   ]
 }
