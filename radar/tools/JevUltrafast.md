@@ -2,7 +2,7 @@
 title: jev-ultrafast
 type: tool
 created: 2026-09-20
-last_updated: 2026-09-20
+last_updated: 2026-11-06
 related: ["[[browser-use]]", "[[Chrome DevTools MCP]]", "[[pydoll]]"]
 sources: ["https://github.com/browser-use/jev-ultrafast"]
 radar_quadrant: Tools
@@ -28,7 +28,7 @@ Running the demo needs an API key for TypeSafe's Jev service and a key for the t
 
 ## Radar Assessment
 
-jev-ultrafast is placed in **Assess** at the center position. The repository is MIT licensed and had about 10,500 stars and 64 open issues when checked, but it was created on 2026-09-16, the headline speed is unverified, and it depends on an external hosted model service. There is no first-person use.
+jev-ultrafast is placed in **Assess** at the center position. The repository is MIT licensed and had about 24,200 stars and 210 open issues when checked on 2026-11-06, but it was created on 2026-09-16, the headline speed is unverified, and it depends on an external hosted model service. There is no first-person use.
 
 ## References
 

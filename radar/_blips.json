@@ -4157,7 +4157,7 @@
       "ring": "Assess",
       "position": "inner",
       "status": "active",
-      "description": "CLI tool by Simon Willison for AI agents to interact with the web in a structured, safe-by-default manner. Fetches URLs and returns clean Markdown, follows links, and interacts with forms \u2014 JavaScript off and cookies non-persistent by default.",
+      "description": "Go command-line tool by Simon Willison that drives a persistent headless Chrome over the DevTools Protocol, and can attach to an existing Chrome on a debug port.",
       "wiki_article": "radar/tools/Rodney.md",
       "history": [
         {
@@ -4165,6 +4165,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Fills a real gap in agent tooling with well-considered safe-by-default design; developers building agents with web research capabilities should be evaluating it now."
+        },
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Description corrected against the README: a persistent headless Chrome driver, not a Markdown fetcher. Ring and position unchanged."
         }
       ]
     },
@@ -6921,6 +6927,12 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "Repo created 2026-09-16, speed claim unverified, depends on a hosted model service; no first-person use."
+        },
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Re-checked: 24.2k stars, 210 open issues, MIT; speed claim still rests on one author-run benchmark; scored 2.94 of 4 on performance but 0.20 on replace against claude-in-chrome. No change."
         }
       ]
     },
@@ -8095,6 +8107,159 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "Generalisable pattern from a single third-party write-up; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "agent-browser",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Command-line browser tool for AI agents that controls Chrome over the DevTools Protocol, returns compact page snapshots with element references, and can attach to a running Chrome.",
+      "wiki_article": "radar/tools/AgentBrowser.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Closest match to a skill driving a user own Chrome (attach via --auto-connect, skill and MCP server); no published accuracy evidence and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "chrome-cdp-skill",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Agent skill with a Node CLI that connects to the live, logged-in Chrome through its remote debugging socket, including tabs already open.",
+      "wiki_article": "radar/tools/ChromeCdpSkill.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Built for the person own signed-in Chrome; small project, last push 2026-06-28, unbenchmarked 100+ tabs claim; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Stagehand",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "TypeScript, Python and Go SDK from Browserbase that mixes natural-language act, observe and extract steps with Playwright-style page code.",
+      "wiki_article": "radar/tools/Stagehand.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Mature SDK, but local mode launches its own Chrome and it is an SDK rather than a skill; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "BrowserOS",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Free open-source browser that agents drive with the person logged-in accounts, with Chrome login import and an MCP link to coding agents.",
+      "wiki_article": "radar/tools/BrowserOS.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "A separate browser to switch to rather than an add-on, AGPL-3.0, control mechanism not stated; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Lightpanda",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Headless browser written from scratch in Zig for AI agents and automation, serving CDP and WebDriver BiDi with an MCP server.",
+      "wiki_article": "radar/tools/Lightpanda.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Separate lightweight engine with a project-published memory and speed benchmark; cannot drive the user own Chrome; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Obscura",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Rust headless browser engine running V8, serving CDP and an MCP server, aimed at agents and scraping.",
+      "wiki_article": "radar/tools/Obscura.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Separate lightweight engine with self-reported benchmarks and a short history; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Vibium",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Verification layer for coding agents offering browser automation as a CLI skill and MCP server over WebDriver BiDi.",
+      "wiki_article": "radar/tools/Vibium.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Open-standard BiDi alternative to CDP tools; some commands need the development build; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "typesafe-computer-use",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "macOS command-line computer-use tool that reads the screen by text recognition and the accessibility tree and uses a small TypeSafe classifier to choose each action.",
+      "wiki_article": "radar/tools/TypesafeComputerUse.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Beta, depends on a hosted classifier, author-reported cost and latency only; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Agent Browser Protocol",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Chromium fork with an HTTP and MCP server inside the browser process for deterministic agent automation without a DevTools Protocol session.",
+      "wiki_article": "radar/tools/AgentBrowserProtocol.md",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Unverified headline benchmark, 490 stars, last push 2026-06-06, no releases; no first-person use."
         }
       ]
     }

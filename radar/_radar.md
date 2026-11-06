@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-05
+generated: 2026-11-06
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -364,7 +364,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | vibe | outer | macOS-native alternative to Docker Sandboxes for agent isolation. Outer: Docker Sandboxes covers the need for most; vibe suits Docker-free macOS environments aligned with Apple Native Containers. See also Apple Native Containers blip. | [[radar/tools/Vibe]] |
 | Vibetunnel | inner | Remote monitoring of long-running agent sessions is a real workflow need with no equivalent on the radar. Inner: evaluate for async Claude Code workflows. Complements Jules, continuous-claude, and Ariana in the unsupervised agent toolkit. | [[radar/tools/Vibetunnel]] |
 | markdown.new | outer | Zero-friction single-URL Markdown extraction; Firecrawl covers the same category with greater capability, so this occupies the convenience end of the spectrum. | [[radar/tools/MarkdownNew]] |
-| rodney | inner | Fills a real gap in agent tooling with well-considered safe-by-default design; developers building agents with web research capabilities should be evaluating it now. | [[radar/tools/Rodney]] |
+| rodney | inner | Description corrected against the README: a persistent headless Chrome driver, not a Markdown fetcher. Ring and position unchanged. | [[radar/tools/Rodney]] |
 | execute_code_py | center | Constrained tool environments are an emerging agent safety and focus technique; most valuable in computational and analytical contexts where side effects must be eliminated. | [[radar/tools/ExecuteCodePy]] |
 | CLI-Anything | center | Practical bridge for agent-driven automation of tools with no API; useful for legacy or complex CLIs. Early-stage, quality of LLM-driven command generation on unfamiliar CLIs unproven at scale. | [[radar/tools/CliAnything]] |
 | sentrysearch | outer | Demonstrates a genuinely new capability — semantic video retrieval via multimodal embeddings — but is a small personal demo rather than a production-grade tool. Technique is worth exploring; implementation requires a more mature foundation for production use. | [[radar/tools/Sentrysearch]] |
@@ -442,7 +442,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | grim | outer | Sensible design on age, but repo created 2026-08-22 with 0 stars and no first-person use. | [[radar/tools/Grim]] |
 | cloudflare/security-audit-skill | inner | Strong external signals (Cloudflare origin, MIT, ~17k stars) but no first-person use. | [[radar/tools/CloudflareSecurityAuditSkill]] |
 | Pizza Bot | inner | Useful inbox framing for async agent work with conservative approval and file-access design; README and repo signals only, no first-person use. | [[radar/tools/PizzaBot]] |
-| jev-ultrafast | center | Repo created 2026-09-16, speed claim unverified, depends on a hosted model service; no first-person use. | [[radar/tools/JevUltrafast]] |
+| jev-ultrafast | center | Re-checked: 24.2k stars, 210 open issues, MIT; speed claim still rests on one author-run benchmark; scored 2.94 of 4 on performance but 0.20 on replace against claude-in-chrome. No change. | [[radar/tools/JevUltrafast]] |
 | laya | center | Fast adoption but repo created 2026-09-18, self-reported benchmarks, documented non-Latin failure mode; no first-person use. | [[radar/tools/Laya]] |
 | jev-review | center | 196 stars within days of creation, keeps data local, but no first-person use and unverified score accuracy. | [[radar/tools/JevReview]] |
 | flokin-md | outer | Pre-release software, small following, no first-person use. | [[radar/tools/FlokinMd]] |
@@ -485,6 +485,15 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | dsh-superagent-prototype | outer | Very new research prototype with involved setup; allowlist and observe-mode controls worth studying; no first-person use. | [[radar/tools/DshSuperagentPrototype]] |
 | humanizer | center | Popular packaged skill with self-reported test results; quadrant a near split with Techniques; no first-person use. | [[radar/tools/Humanizer]] |
 | ctxd | center | Documented design for current, bounded agent file access; early repo with no releases and no first-person use. | [[radar/tools/Ctxd]] |
+| agent-browser | inner | Closest match to a skill driving a user own Chrome (attach via --auto-connect, skill and MCP server); no published accuracy evidence and no first-person use. | [[radar/tools/AgentBrowser]] |
+| chrome-cdp-skill | inner | Built for the person own signed-in Chrome; small project, last push 2026-06-28, unbenchmarked 100+ tabs claim; no first-person use. | [[radar/tools/ChromeCdpSkill]] |
+| Stagehand | center | Mature SDK, but local mode launches its own Chrome and it is an SDK rather than a skill; no first-person use. | [[radar/tools/Stagehand]] |
+| BrowserOS | center | A separate browser to switch to rather than an add-on, AGPL-3.0, control mechanism not stated; no first-person use. | [[radar/tools/BrowserOS]] |
+| Lightpanda | center | Separate lightweight engine with a project-published memory and speed benchmark; cannot drive the user own Chrome; no first-person use. | [[radar/tools/Lightpanda]] |
+| Obscura | center | Separate lightweight engine with self-reported benchmarks and a short history; no first-person use. | [[radar/tools/Obscura]] |
+| Vibium | center | Open-standard BiDi alternative to CDP tools; some commands need the development build; no first-person use. | [[radar/tools/Vibium]] |
+| typesafe-computer-use | outer | Beta, depends on a hosted classifier, author-reported cost and latency only; no first-person use. | [[radar/tools/TypesafeComputerUse]] |
+| Agent Browser Protocol | outer | Unverified headline benchmark, 490 stars, last push 2026-06-06, no releases; no first-person use. | [[radar/tools/AgentBrowserProtocol]] |
 
 ### Hold
 
