@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "text": "create a lookup metadata table in holovault at build time that can be referenced by the app at run time",
+      "name": "Create a build-time lookup metadata table in holovault for run-time use",
+      "quadrant": "Build",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Deep",
+      "id": 8,
+      "created": "2026-11-07T02:56:51Z",
+      "updated": "2026-11-07T02:56:51Z",
+      "history": [
+        {
+          "date": "2026-11-07",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "which sites should agentcore browser be allowed to access?",
       "name": "Identify the sites AgentCore Browser should be allowed to access",
       "quadrant": "Identify",
@@ -82,17 +101,23 @@
       "name": "Allow editing a holovault record to add a serial number",
       "quadrant": "Build",
       "scope": "personal",
-      "ring": "Capture",
-      "position": "Deep",
+      "ring": "Close",
+      "position": null,
       "id": 3,
       "created": "2026-11-02T08:08:09Z",
-      "updated": "2026-11-02T08:08:09Z",
+      "updated": "2026-11-07T02:53:51Z",
       "history": [
         {
           "date": "2026-11-02",
           "ring": "Capture",
           "position": "Deep",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-07",
+          "ring": "Close",
+          "position": null,
+          "note": "implemented; verified by opening the app, editing a serial number and saving it"
         }
       ]
     },
