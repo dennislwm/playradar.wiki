@@ -8313,6 +8313,70 @@
           "rationale": "Addresses a real gap but the repository is two weeks old; no first-person use yet."
         }
       ]
+    },
+    {
+      "name": "Proof-Driven Development",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Proving the formalizable parts of agent-written code against a recorded intent artifact, and labelling the rest as empirical evidence.",
+      "wiki_article": "radar/techniques/ProofDrivenDevelopment.md",
+      "history": [
+        {
+          "date": "2026-11-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reusable approach from a GitHub Next research prototype (PDD Kit); one research source, Rust only, no released tool, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "sqlite-graph-memory",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "position": "center",
+      "status": "active",
+      "description": "MCP server and CLI giving coding agents graph-RAG memory over markdown notes, using local embeddings and wikilink expansion. The index is numpy and pickle files; SQLite holds only an optional per-turn ledger.",
+      "wiki_article": "radar/tools/SqliteGraphMemory.md",
+      "history": [
+        {
+          "date": "2026-11-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Early pilot (14 stars, MIT) relevant to notes-plus-agents workflows; graph mode does not beat vector-only on the public benchmark; no first-person use."
+        },
+        {
+          "date": "2026-11-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Source-verified how it runs: one MCP tool (memory_recall), launched by Claude Code as a stdio child process, retrieval agent-initiated, indexing manual, embeddings local. Compared with bm25s (jev score, 14 axes): mean 2.02 vs 2.38, no ring change. Still no first-person use."
+        },
+        {
+          "date": "2026-11-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Installed globally and indexed radar/ (1434 chunks from 477 files; 1.5 GB local model; no leak outside ~/.sgm). On one paraphrased query it found 8 of 8 relevant notes against 2 of 5 for bm25s, a single query. Limits found: the index files are numpy and pickle, not SQLite; one index directory holds one notes folder, and indexing a second folder replaces the first (tested on a copy); the MCP server searches that one index from any project. Still no first-person production use."
+        },
+        {
+          "date": "2026-11-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Corrected the description (index is numpy and pickle, not SQLite) and added the one-notes-folder-per-index limit to the article. Still no first-person production use."
+        },
+        {
+          "date": "2026-11-08",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Install steps (current): 1) uv tool install sqlite-graph-memory with the lite extra on Python 3.12; 2) claude mcp add -s user sgm -e BRAIN_INDEX_DIR=.sgm/index -e SGM_MODEL_CACHE=$HOME/.sgm/models -e TURNSTATE_DB=$HOME/.sgm/turnstate.db -- sqlite-graph-memory, registered once globally; 3) export BRAIN_INDEX_DIR=.sgm/index and SGM_MODEL_CACHE=$HOME/.sgm/models in ~/.bash_profile so sgm-index uses the same paths; 4) add .sgm/ to the global git ignore (~/.config/git/ignore) because the index holds note text; 5) run sgm-index . from each wiki root, one index per wiki, never from a subfolder. The first run downloads about 1.5 GB into ~/.sgm/models. Replaces the earlier central ~/.sgm/index setup, where a second folder would have replaced the first. Not yet verified: that Claude Code starts the server in the project directory so each project finds its own index."
+        },
+        {
+          "date": "2026-11-08",
+          "ring": "Trial",
+          "position": "center",
+          "rationale": "Promoted from Assess on the user's confirmation of production use of sgm; the workflow was not specified in the session. Installed globally with a per-project index; recall verified on the radar wiki. Limits remain: one index per notes folder, no exclude option, manual reindex, and a single paraphrased test against bm25s."
+        }
+      ]
     }
   ]
 }

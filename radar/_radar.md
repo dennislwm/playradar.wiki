@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-06
+generated: 2026-11-08
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -162,6 +162,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Full-Context Design, Fresh-Context Review | inner | Clear reusable pattern with strong adoption of the Google EGM implementation; no first-person use. | [[radar/techniques/FullContextDesignFreshContextReview]] |
 | Bottleneck-Driven Async Crawler Scaling | center | Generalisable pattern from a single third-party write-up; no first-person use. | [[radar/techniques/BottleneckDrivenAsyncCrawlerScaling]] |
 | Comparison Content as Data with Drift-Scout Agents | center | Reusable pattern documented by PostHog; single vendor source and no first-person use yet. | [[radar/techniques/ComparisonContentAsDataWithDriftScoutAgents]] |
+| Proof-Driven Development | center | Reusable approach from a GitHub Next research prototype (PDD Kit); one research source, Rust only, no released tool, no first-person use. | [[radar/techniques/ProofDrivenDevelopment]] |
 
 ### Hold
 
@@ -264,6 +265,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | NetHack Learning Environment (NLE) | inner | Owner confirmed first-person use: NLE drives the owner own pynle episode-running project and its nethack agent project. | [[radar/tools/NetHackLearningEnvironment]] |
 | Datasette | inner | Owner confirmed first-person use as the exploration and serving layer of the pyholofoil pipeline, with several plugins. | [[radar/tools/Datasette]] |
 | bm25s | center | Powers the /recall skill; first-person use confirmed by the user. Two open issues (#203, #214) keep it at center. | [[radar/tools/Bm25s]] |
+| sqlite-graph-memory | center | Promoted from Assess on the user's confirmation of production use of sgm; the workflow was not specified in the session. Installed globally with a per-project index; recall verified on the radar wiki. Limits remain: one index per notes folder, no exclude option, manual reindex, and a single paraphrased test against bm25s. | [[radar/tools/SqliteGraphMemory]] |
 
 ### Assess
 
