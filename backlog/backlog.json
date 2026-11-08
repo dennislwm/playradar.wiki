@@ -132,8 +132,8 @@
       "name": "Compare recall options against bm25s",
       "quadrant": "Evaluate",
       "scope": "personal",
-      "ring": "Compare",
-      "position": "Deep",
+      "ring": "Decide",
+      "position": "Quick",
       "related": [
         "bm25s",
         "qmd",
@@ -141,13 +141,19 @@
       ],
       "id": 2,
       "created": "2026-11-02T08:08:09Z",
-      "updated": "2026-11-02T08:08:09Z",
+      "updated": "2026-11-08T07:43:32Z",
       "history": [
         {
           "date": "2026-11-02",
           "ring": "Compare",
           "position": "Deep",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-08",
+          "ring": "Decide",
+          "position": "Quick",
+          "note": "sgm (sqlite-graph-memory) installed as a skill, already used by wiki cascade via memory_recall, and verified better than bm25s. Answer found; decide whether to adopt sgm over bm25s."
         }
       ]
     },
