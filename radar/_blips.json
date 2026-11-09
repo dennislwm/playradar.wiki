@@ -8377,6 +8377,23 @@
           "rationale": "Promoted from Assess on the user's confirmation of production use of sgm; the workflow was not specified in the session. Installed globally with a per-project index; recall verified on the radar wiki. Limits remain: one index per notes folder, no exclude option, manual reindex, and a single paraphrased test against bm25s."
         }
       ]
+    },
+    {
+      "name": "codex-plugin-cc",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "OpenAI plugin that lets Claude Code users run Codex reviews and delegate tasks to Codex from inside Claude Code.",
+      "wiki_article": "radar/tools/CodexPluginCc.md",
+      "history": [
+        {
+          "date": "2026-11-09",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "No first-person production use; strong external adoption (34,995 stars) offset by 544 open issues, review-gate usage drain risk and second-vendor subscription dependency."
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-08
+generated: 2026-11-09
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -498,6 +498,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | typesafe-computer-use | outer | Beta, depends on a hosted classifier, author-reported cost and latency only; no first-person use. | [[radar/tools/TypesafeComputerUse]] |
 | Agent Browser Protocol | outer | Unverified headline benchmark, 490 stars, last push 2026-06-06, no releases; no first-person use. | [[radar/tools/AgentBrowserProtocol]] |
 | Gauge CLI | outer | Addresses a real gap but the repository is two weeks old; no first-person use yet. | [[radar/tools/GaugeCli]] |
+| codex-plugin-cc | center | No first-person production use; strong external adoption (34,995 stars) offset by 544 open issues, review-gate usage drain risk and second-vendor subscription dependency. | [[radar/tools/CodexPluginCc]] |
 
 ### Hold
 
