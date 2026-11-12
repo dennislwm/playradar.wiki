@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "text": "the skill sgm does not setup codex",
+      "name": "Make the sgm skill set up Codex",
+      "quadrant": "Build",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 9,
+      "created": "2026-11-12T00:15:43Z",
+      "updated": "2026-11-12T00:15:43Z",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "create a lookup metadata table in holovault at build time that can be referenced by the app at run time",
       "name": "Create a build-time lookup metadata table in holovault for run-time use",
       "quadrant": "Build",
