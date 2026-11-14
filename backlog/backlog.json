@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "text": "move Claude off my dbmacm3 onto a dedicated VPS",
+      "name": "Move Claude from dbmacm3 to a dedicated VPS",
+      "quadrant": "Build",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 10,
+      "created": "2026-11-14T04:18:55Z",
+      "updated": "2026-11-14T04:18:55Z",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "the skill sgm does not setup codex",
       "name": "Make the sgm skill set up Codex",
       "quadrant": "Build",
