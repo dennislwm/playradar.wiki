@@ -20,11 +20,14 @@ with tempfile.TemporaryDirectory() as d:
     assert run("add", json.dumps(ITEM)) == 0
     assert run("add", json.dumps({**ITEM, "ring": "Compare"})) != 0  # Compare is not an Identify stage
     assert run("add", json.dumps({**ITEM, "scope": "both"})) != 0
+    assert run("related", "1", '["a"]') == 0 and run("related", "1", '["a","b"]') == 0
+    assert run("related", "1", '"a"') != 0 and run("related", "99", '["a"]') != 0
+    assert json.load(open("backlog/backlog.json"))["items"][0]["related"] == ["a", "b"]  # merged, no duplicate
     assert run("move", "1", "Close", "Quick", "x") != 0  # position must be null at Close
     assert run("move", "1", "Close", "-", "answer recorded") == 0
     WATCH = {**ITEM, "quadrant": "Watch", "ring": "When"}
     assert run("add", json.dumps(WATCH)) != 0  # When needs a trigger
     assert run("add", json.dumps({**WATCH, "revisit_when": "weekly or onenote table is updated"})) == 0
     item = next(i for i in json.load(open("backlog/backlog.json"))["items"] if i["id"] == 1)
-    assert item["ring"] == "Close" and item["position"] is None and len(item["history"]) == 2
+    assert item["ring"] == "Close" and item["position"] is None and item["history"][-1]["note"] == "answer recorded"
 print("ok")

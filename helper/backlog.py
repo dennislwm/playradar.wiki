@@ -5,6 +5,7 @@
       keys: text name quadrant scope ring position (null at Close)
       optional: url related revisit_when result article
   python3 helper/backlog.py move <id> <ring> <position|-> '<note>'
+  python3 helper/backlog.py related <id> '<json list of blip names>'   (merges, no duplicates)
 """
 
 import json
@@ -62,6 +63,17 @@ def main(argv):
         item["updated"] = now
         item["history"].append({"date": now[:10], "ring": item["ring"], "position": item["position"], "note": argv[4]})
         msg = f"Moved item {item['id']} to {item['ring']}/{item['position']}"
+    elif argv[:1] == ["related"] and len(argv) == 3:
+        item = next((i for i in data["items"] if i["id"] == int(argv[1])), None)
+        if item is None:
+            sys.exit(f"Error: no item with id {argv[1]}")
+        new = json.loads(argv[2])
+        if not isinstance(new, list) or not all(isinstance(n, str) for n in new):
+            sys.exit("Error: related must be a JSON list of strings")
+        item["related"] = list(dict.fromkeys((item.get("related") or []) + new))
+        item["updated"] = now
+        item["history"].append({"date": now[:10], "ring": item["ring"], "position": item["position"], "note": f"related: {', '.join(new)}"})
+        msg = f"Item {item['id']} related: {item['related']}"
     else:
         sys.exit(__doc__)
     with open(PATH, "w") as f:

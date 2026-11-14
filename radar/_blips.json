@@ -6893,6 +6893,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Strong external signals (Cloudflare origin, MIT, ~17k stars) but no first-person use."
+        },
+        {
+          "date": "2026-11-12",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Companion Cloudflare post (2026-06-18) describes the multi-agent harness the skill seeded; orchestrator unreleased; no first-person use."
         }
       ]
     },
@@ -8392,6 +8398,227 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "No first-person production use; strong external adoption (34,995 stars) offset by 544 open issues, review-gate usage drain risk and second-vendor subscription dependency."
+        }
+      ]
+    },
+    {
+      "name": "AIHawk",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Open-source Python bot that reads a resume, searches many job sources, scores postings with an LLM and auto-submits applications in a real browser.",
+      "wiki_article": "radar/tools/AIHawk.md",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Very popular (32k stars, MIT, active) but auto-submits at scale, reported LinkedIn cease-and-desist (third-party), Singapore coverage unconfirmed. No first-person use, so Assess not Trial."
+        }
+      ]
+    },
+    {
+      "name": "Remote Locked-Down Agent Execution",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Running a coding agent on a dedicated VPS with no inbound ports, reached through a tunnel, with per-session worktrees, scoped CLAUDE.md files and a staged design-and-review routine.",
+      "wiki_article": "radar/techniques/RemoteLockedDownAgentExecution.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Documented in one practitioner blog post; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "codex-security",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "OpenAI CLI and TypeScript SDK that finds, validates and patches security vulnerabilities, with SARIF export and a GitHub Action.",
+      "wiki_article": "radar/tools/CodexSecurity.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong external adoption; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "secretive",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "macOS app that keeps SSH keys in the Mac Secure Enclave so they cannot be exported, with Touch ID gating.",
+      "wiki_article": "radar/tools/Secretive.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Mature and focused; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "aws-emulator",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Local emulator of the AWS APIs for build and test without an AWS account; server and embedded Rust modes.",
+      "wiki_article": "radar/tools/AwsEmulator.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Young project, build and test only; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "reveal.js",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "HTML presentation framework that builds slide decks as web pages, with Markdown, PDF export and speaker notes.",
+      "wiki_article": "radar/tools/RevealJs.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Long-lived and widely adopted; no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "Socratic LLM Tutoring",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Instructing an LLM to teach by questioning: diagnostic, skill map, one question at a time, spaced review and a final assessment.",
+      "wiki_article": "radar/techniques/SocraticLlmTutoring.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "One short skill file in a new repository; no outcome data and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "ember-cloudflare",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source Slack and Campfire inspired team chat that deploys with one click into the user own Cloudflare account, using Durable Objects and R2.",
+      "wiki_article": "radar/tools/EmberCloudflare.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Month-old project with self-reported cost and testing claims; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "t3code",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Desktop, web and phone control plane for coding agents (Claude Code, Codex, Cursor, OpenCode, ACP agents) with a git worktree per thread.",
+      "wiki_article": "radar/tools/T3Code.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Very strong adoption, overlaps other Assess blips; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "sure",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Self-hosted personal finance app, a community fork of Maybe Finance, run with Docker on Rails, Postgres and Redis.",
+      "wiki_article": "radar/tools/Sure.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Active community fork at the edge of radar scope; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "open-net-worth",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Self-hosted personal finance app with an AI agent that works a local ledger and can place trades, using per-tool permission levels and confirm cards.",
+      "wiki_article": "radar/tools/OpenNetWorth.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "One-month-old project with promotional README; useful permission pattern; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Tests as Data",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Writing customer-level tests as text tables or a small DSL with printers, approved scenarios and protected test data, so agent-written code can be checked readably.",
+      "wiki_article": "radar/techniques/TestsAsData.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Single practitioner article with anecdotal evidence; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Agent CLIs in VS Code Dev Containers",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Per-repo devcontainer.json running Claude Code, Codex and Copilot CLI with persistent config volumes to control what an agent has installed and can reach.",
+      "wiki_article": "radar/tools/AgentCliDevContainers.md",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Single post, partial isolation per its own caveats; no first-person use."
         }
       ]
     }

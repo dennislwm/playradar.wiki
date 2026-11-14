@@ -28,7 +28,7 @@ Cursor file: `radar/_bookmark_cursor.json` tracks `last_presented_time` and `las
    Never use markdown ordered list syntax for items — renderers auto-renumber non-sequential lists, hiding the actual fetch position.
 
 3. Ask the user which items to approve by number (e.g. `2 8`) or elaborate (e.g. `elaborate 5`) or `none`. Do not use `AskUserQuestion` — plain text prompt only.
-4. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update the cursor silently via `helper/update_cursor.py` (no user approval required for cursor writes).
+4. Before absorbing, restate "Absorbing: [title] (N)" for each approved number to confirm the mapping. Then absorb and update the cursor silently via `helper/update_cursor.py` (no user approval required for cursor writes). Then run "After absorbing a blip".
 5. After absorbing, immediately fetch and present the next batch. Repeat until the user replies `stop` or no more items remain.
 
 Default batch size is 10. The user may request a different size for the session.
@@ -54,6 +54,7 @@ Command:
 - `/wiki backlog` with no text: list items as a markdown table with columns, in this order, name, id, quadrant, ring, position, scope, age (days since `created`), last activity (days since `updated`). Read-only. Run exactly this, never a rewritten variant:
   `jq -r '"| Name | Id | Quadrant | Ring | Position | Scope | Age | Last activity |", "|---|---|---|---|---|---|---|---|", (.items | sort_by([.quadrant,.ring])[] | "| \(.name) | \(.id) | \(.quadrant) | \(.ring) | \(.position // "-") | \(.scope) | \(((now - (.created|fromdateiso8601))/86400)|floor)d | \(((now - (.updated|fromdateiso8601))/86400)|floor)d ago |")' backlog/backlog.json`
 - `/wiki backlog <text>`: the text is either a new item or an instruction about an existing one (e.g. `3 to Decide, answer found`). If it could be either, ask in plain text before drafting.
+- `related <id> '<json list>'` (`python3 helper/backlog.py related <id> '["<blip>"]'`): adds blip names to an existing item's `related`, merged without duplicates.
 
 Flow, for every write:
 1. Draft the record. Run `/jev choice` for quadrant, then ring (from that quadrant's stages), position and scope. Jev output is advice only.
@@ -61,6 +62,13 @@ Flow, for every write:
 3. Ask in plain text: `Write this? yes / edit / no`. Do not use `AskUserQuestion`. No silent writes.
 4. On `yes`, call `python3 helper/backlog.py add '<json>'` or `python3 helper/backlog.py move <id> <ring> <position|-> '<note>'`. Never edit `backlog.json` by hand or with an inline script. Self-check: `python3 helper/test_backlog.py`.
 5. A rejection is recorded with a note at the deciding stage, then moved to Close.
+
+## After absorbing a blip
+
+Run after every blip added or promoted.
+
+1. Related backlog: one `/jev choice` per blip (options: each open backlog item by id, plus `none`; open = ring not Close). If the top option is an item at 0.5 or above, print "Link <blip> -> item N? yes / no". On `yes`, run `python3 helper/backlog.py related <id> '["<blip>"]'`.
+2. New backlog entry: for blips not linked in step 1, run `/jev noul` ("does this justify a follow-up work-queue item?"). List blips at 0.6 or above in one line each. Draft a record only for the numbers the user names, using the Backlog workflow Flow.
 
 ## Radar absorption protocol
 

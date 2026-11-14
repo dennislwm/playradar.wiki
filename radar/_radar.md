@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-09
+generated: 2026-11-14
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -163,6 +163,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Bottleneck-Driven Async Crawler Scaling | center | Generalisable pattern from a single third-party write-up; no first-person use. | [[radar/techniques/BottleneckDrivenAsyncCrawlerScaling]] |
 | Comparison Content as Data with Drift-Scout Agents | center | Reusable pattern documented by PostHog; single vendor source and no first-person use yet. | [[radar/techniques/ComparisonContentAsDataWithDriftScoutAgents]] |
 | Proof-Driven Development | center | Reusable approach from a GitHub Next research prototype (PDD Kit); one research source, Rust only, no released tool, no first-person use. | [[radar/techniques/ProofDrivenDevelopment]] |
+| Remote Locked-Down Agent Execution | inner | Documented in one practitioner blog post; no first-person production use yet. | [[radar/techniques/RemoteLockedDownAgentExecution]] |
+| Socratic LLM Tutoring | inner | One short skill file in a new repository; no outcome data and no first-person use. | [[radar/techniques/SocraticLlmTutoring]] |
+| Tests as Data | inner | Single practitioner article with anecdotal evidence; no first-person use. | [[radar/techniques/TestsAsData]] |
 
 ### Hold
 
@@ -443,7 +446,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Capsule |  | Novel document-as-app model worth tracking; very early (v0.5.2), no first-person use or disclosed production signals. | [[radar/tools/Capsule]] |
 | SnapEnv | inner | Fills a gap between .env files and heavier secret managers; vendor-site evidence only, server-side decryption and licence unverified. | [[radar/tools/SnapEnv]] |
 | grim | outer | Sensible design on age, but repo created 2026-08-22 with 0 stars and no first-person use. | [[radar/tools/Grim]] |
-| cloudflare/security-audit-skill | inner | Strong external signals (Cloudflare origin, MIT, ~17k stars) but no first-person use. | [[radar/tools/CloudflareSecurityAuditSkill]] |
+| cloudflare/security-audit-skill | inner | Companion Cloudflare post (2026-06-18) describes the multi-agent harness the skill seeded; orchestrator unreleased; no first-person use. | [[radar/tools/CloudflareSecurityAuditSkill]] |
 | Pizza Bot | inner | Useful inbox framing for async agent work with conservative approval and file-access design; README and repo signals only, no first-person use. | [[radar/tools/PizzaBot]] |
 | jev-ultrafast | center | Re-checked: 24.2k stars, 210 open issues, MIT; speed claim still rests on one author-run benchmark; scored 2.94 of 4 on performance but 0.20 on replace against claude-in-chrome. No change. | [[radar/tools/JevUltrafast]] |
 | laya | center | Fast adoption but repo created 2026-09-18, self-reported benchmarks, documented non-Latin failure mode; no first-person use. | [[radar/tools/Laya]] |
@@ -499,6 +502,16 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Agent Browser Protocol | outer | Unverified headline benchmark, 490 stars, last push 2026-06-06, no releases; no first-person use. | [[radar/tools/AgentBrowserProtocol]] |
 | Gauge CLI | outer | Addresses a real gap but the repository is two weeks old; no first-person use yet. | [[radar/tools/GaugeCli]] |
 | codex-plugin-cc | center | No first-person production use; strong external adoption (34,995 stars) offset by 544 open issues, review-gate usage drain risk and second-vendor subscription dependency. | [[radar/tools/CodexPluginCc]] |
+| AIHawk | outer | Very popular (32k stars, MIT, active) but auto-submits at scale, reported LinkedIn cease-and-desist (third-party), Singapore coverage unconfirmed. No first-person use, so Assess not Trial. | [[radar/tools/AIHawk]] |
+| codex-security | inner | Strong external adoption; no first-person production use yet. | [[radar/tools/CodexSecurity]] |
+| secretive | inner | Mature and focused; no first-person production use yet. | [[radar/tools/Secretive]] |
+| aws-emulator | inner | Young project, build and test only; no first-person production use yet. | [[radar/tools/AwsEmulator]] |
+| reveal.js | inner | Long-lived and widely adopted; no first-person production use yet. | [[radar/tools/RevealJs]] |
+| ember-cloudflare | inner | Month-old project with self-reported cost and testing claims; no first-person use. | [[radar/tools/EmberCloudflare]] |
+| t3code | inner | Very strong adoption, overlaps other Assess blips; no first-person use. | [[radar/tools/T3Code]] |
+| sure | inner | Active community fork at the edge of radar scope; no first-person use. | [[radar/tools/Sure]] |
+| open-net-worth | inner | One-month-old project with promotional README; useful permission pattern; no first-person use. | [[radar/tools/OpenNetWorth]] |
+| Agent CLIs in VS Code Dev Containers | inner | Single post, partial isolation per its own caveats; no first-person use. | [[radar/tools/AgentCliDevContainers]] |
 
 ### Hold
 

@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "text": "tests as data",
+      "name": "Decide whether Tests as Data fits my agent-written tests",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "url": "https://martinfowler.com/articles/tests-as-data.html",
+      "related": [
+        "Tests as Data"
+      ],
+      "id": 12,
+      "created": "2026-11-14T09:18:43Z",
+      "updated": "2026-11-14T09:18:43Z",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "codex-security",
+      "name": "Decide whether to run codex-security on my repos",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Quick",
+      "url": "https://github.com/openai/codex-security",
+      "related": [
+        "codex-security"
+      ],
+      "id": 11,
+      "created": "2026-11-14T09:18:43Z",
+      "updated": "2026-11-14T09:18:43Z",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "ring": "Capture",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "move Claude off my dbmacm3 onto a dedicated VPS",
       "name": "Move Claude from dbmacm3 to a dedicated VPS",
       "quadrant": "Build",
@@ -9,14 +55,23 @@
       "position": "Medium",
       "id": 10,
       "created": "2026-11-14T04:18:55Z",
-      "updated": "2026-11-14T04:18:55Z",
+      "updated": "2026-11-14T09:20:21Z",
       "history": [
         {
           "date": "2026-11-14",
           "ring": "Capture",
           "position": "Medium",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-14",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "related: Remote Locked-Down Agent Execution"
         }
+      ],
+      "related": [
+        "Remote Locked-Down Agent Execution"
       ]
     },
     {
@@ -91,14 +146,23 @@
       "position": "Medium",
       "id": 6,
       "created": "2026-11-05T09:09:53Z",
-      "updated": "2026-11-05T09:09:53Z",
+      "updated": "2026-11-14T09:20:22Z",
       "history": [
         {
           "date": "2026-11-05",
           "ring": "Capture",
           "position": "Medium",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-14",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "related: aws-emulator"
         }
+      ],
+      "related": [
+        "aws-emulator"
       ]
     },
     {
