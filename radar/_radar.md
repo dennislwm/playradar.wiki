@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-14
+generated: 2026-11-16
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -512,6 +512,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | sure | inner | Active community fork at the edge of radar scope; no first-person use. | [[radar/tools/Sure]] |
 | open-net-worth | inner | One-month-old project with promotional README; useful permission pattern; no first-person use. | [[radar/tools/OpenNetWorth]] |
 | Agent CLIs in VS Code Dev Containers | inner | Single post, partial isolation per its own caveats; no first-person use. | [[radar/tools/AgentCliDevContainers]] |
+| rVPN-core | center | Self-reported stealth design, no first-person use and no independent audit. | [[radar/tools/RVPNCore]] |
 
 ### Hold
 

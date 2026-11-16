@@ -8621,6 +8621,23 @@
           "rationale": "Single post, partial isolation per its own caveats; no first-person use."
         }
       ]
+    },
+    {
+      "name": "rVPN-core",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Rust stealth VPN with end-to-end encryption (X3DH and Double Ratchet) that disguises traffic as HTTPS behind a decoy website.",
+      "wiki_article": "radar/tools/RVPNCore.md",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Self-reported stealth design, no first-person use and no independent audit."
+        }
+      ]
     }
   ]
 }
