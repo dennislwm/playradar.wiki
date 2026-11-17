@@ -8638,6 +8638,91 @@
           "rationale": "Self-reported stealth design, no first-person use and no independent audit."
         }
       ]
+    },
+    {
+      "name": "Primer",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Experimental Wharton Generative AI Labs runtime that plays config-defined voice AI experiences for educators, with installable Roleplay and Teachback modules.",
+      "wiki_article": "radar/platforms/Primer.md",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Experimental education-focused runtime with one commit on main, no releases and a single voice vendor dependency; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "kiri",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Rust container runtime for macOS, Windows and Linux that runs containers in one small VM and speaks the Docker Engine API.",
+      "wiki_article": "radar/tools/Kiri.md",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Docker-compatible lightweight runtime with self-published benchmarks, created 2026-11-02; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "agentest",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Offline Python CLI that grades recorded AI-agent traces against 130 deterministic checks with no LLM judge, usable as a CI gate.",
+      "wiki_article": "radar/tools/Agentest.md",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Deterministic agent-trace testing launched 2026-11-15 with 12 stars and promotional README; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Home Repo Pattern",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Keep one repository holding skills, AGENTS.md and shared docs, with pointers to other repos, and run coding agents from it to work across many repositories.",
+      "wiki_article": "radar/techniques/HomeRepoPattern.md",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Single blog post describing a cross-repo agent workflow; no independent evidence or first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Reviewing LLM-Written IAM Policies",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Review checklist for agent-written AWS IAM policies: avoid Deny in identity policies, use permissions boundaries only for delegated administrators, skip needless sts:GetCallerIdentity Allow.",
+      "wiki_article": "radar/techniques/ReviewingLlmWrittenIamPolicies.md",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "One author blog post with no tool and no independent evidence; no first-person use."
+        }
+      ]
     }
   ]
 }

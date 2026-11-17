@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-16
+generated: 2026-11-17
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -166,6 +166,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Remote Locked-Down Agent Execution | inner | Documented in one practitioner blog post; no first-person production use yet. | [[radar/techniques/RemoteLockedDownAgentExecution]] |
 | Socratic LLM Tutoring | inner | One short skill file in a new repository; no outcome data and no first-person use. | [[radar/techniques/SocraticLlmTutoring]] |
 | Tests as Data | inner | Single practitioner article with anecdotal evidence; no first-person use. | [[radar/techniques/TestsAsData]] |
+| Home Repo Pattern | center | Single blog post describing a cross-repo agent workflow; no independent evidence or first-person use. | [[radar/techniques/HomeRepoPattern]] |
+| Reviewing LLM-Written IAM Policies | center | One author blog post with no tool and no independent evidence; no first-person use. | [[radar/techniques/ReviewingLlmWrittenIamPolicies]] |
 
 ### Hold
 
@@ -249,6 +251,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Atlassian Teamwork Graph | center | Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use. | [[radar/platforms/AtlassianTeamworkGraph]] |
 | Hindsight | inner | Mature (about 53.5k stars, packages, Helm chart, managed cloud) with a clear Docker trial path, but no first-person production use. | [[radar/platforms/Hindsight]] |
 | Steel | inner | Hosted browser fleet for agents with open-source server; vendor-sourced claims and no first-person use. | [[radar/platforms/Steel]] |
+| Primer | outer | Experimental education-focused runtime with one commit on main, no releases and a single voice vendor dependency; no first-person use. | [[radar/platforms/Primer]] |
 
 ## Tools
 
@@ -513,6 +516,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | open-net-worth | inner | One-month-old project with promotional README; useful permission pattern; no first-person use. | [[radar/tools/OpenNetWorth]] |
 | Agent CLIs in VS Code Dev Containers | inner | Single post, partial isolation per its own caveats; no first-person use. | [[radar/tools/AgentCliDevContainers]] |
 | rVPN-core | center | Self-reported stealth design, no first-person use and no independent audit. | [[radar/tools/RVPNCore]] |
+| kiri | center | Docker-compatible lightweight runtime with self-published benchmarks, created 2026-11-02; no first-person use. | [[radar/tools/Kiri]] |
+| agentest | center | Deterministic agent-trace testing launched 2026-11-15 with 12 stars and promotional README; no first-person use. | [[radar/tools/Agentest]] |
 
 ### Hold
 

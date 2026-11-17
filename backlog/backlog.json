@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "text": "Home Repo",
+      "name": "Decide whether a home repo suits running agents across my many wiki repos",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Quick",
+      "url": "https://www.aihero.dev/the-home-repo-pattern",
+      "related": [
+        "Home Repo Pattern"
+      ],
+      "id": 14,
+      "created": "2026-11-17T00:37:13Z",
+      "updated": "2026-11-17T00:37:13Z",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Capture",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "IAM",
+      "name": "Decide whether to add an IAM review checklist for agent-written policies",
+      "quadrant": "Evaluate",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Quick",
+      "url": "https://engseclabs.com/blog/things-llms-get-wrong-about-aws-iam/",
+      "related": [
+        "Reviewing LLM-Written IAM Policies"
+      ],
+      "id": 13,
+      "created": "2026-11-17T00:37:13Z",
+      "updated": "2026-11-17T00:37:13Z",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "ring": "Capture",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "tests as data",
       "name": "Decide whether Tests as Data fits my agent-written tests",
       "quadrant": "Evaluate",
