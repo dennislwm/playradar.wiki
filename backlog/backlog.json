@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "text": "Yab",
+      "name": "Decide whether Yab suits my browser and agent workflow",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Quick",
+      "url": "https://yetanotherbrowser.com/",
+      "related": [
+        "Yab"
+      ],
+      "id": 15,
+      "created": "2026-11-18T00:35:16Z",
+      "updated": "2026-11-18T00:35:16Z",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "ring": "Capture",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "Home Repo",
       "name": "Decide whether a home repo suits running agents across my many wiki repos",
       "quadrant": "Evaluate",

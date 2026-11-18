@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-17
+generated: 2026-11-18
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -518,6 +518,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | rVPN-core | center | Self-reported stealth design, no first-person use and no independent audit. | [[radar/tools/RVPNCore]] |
 | kiri | center | Docker-compatible lightweight runtime with self-published benchmarks, created 2026-11-02; no first-person use. | [[radar/tools/Kiri]] |
 | agentest | center | Deterministic agent-trace testing launched 2026-11-15 with 12 stars and promotional README; no first-person use. | [[radar/tools/Agentest]] |
+| Yab | center | Free early-version (0.47.10) Mac browser tied to agent tooling; evidence is vendor marketing only, no license or source stated, no first-person use. | [[radar/tools/Yab]] |
 
 ### Hold
 

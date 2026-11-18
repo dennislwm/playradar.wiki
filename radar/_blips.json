@@ -8723,6 +8723,23 @@
           "rationale": "One author blog post with no tool and no independent evidence; no first-person use."
         }
       ]
+    },
+    {
+      "name": "Yab",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Free macOS browser with Arc-style spaces and split view that drives the user's own Claude or ChatGPT in tabs and can be controlled by Claude Code, Codex and Cursor via MCP or a yab command.",
+      "wiki_article": "radar/tools/Yab.md",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Free early-version (0.47.10) Mac browser tied to agent tooling; evidence is vendor marketing only, no license or source stated, no first-person use."
+        }
+      ]
     }
   ]
 }
