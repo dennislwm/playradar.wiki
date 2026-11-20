@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-18
+generated: 2026-11-20
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -168,6 +168,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Tests as Data | inner | Single practitioner article with anecdotal evidence; no first-person use. | [[radar/techniques/TestsAsData]] |
 | Home Repo Pattern | center | Single blog post describing a cross-repo agent workflow; no independent evidence or first-person use. | [[radar/techniques/HomeRepoPattern]] |
 | Reviewing LLM-Written IAM Policies | center | One author blog post with no tool and no independent evidence; no first-person use. | [[radar/techniques/ReviewingLlmWrittenIamPolicies]] |
+| Agent Runtime Ingress Patterns | center | Reusable pattern documented by AWS with vendor samples; single vendor source, no first-person use. | [[radar/techniques/AgentRuntimeIngressPatterns]] |
+| CI Cost Reduction by Test Gating | center | Reusable approach with a reported 86.5% runner-hour drop; one maintainer account with author caveats, no first-person use. | [[radar/techniques/CiCostReductionByTestGating]] |
 
 ### Hold
 
@@ -247,11 +249,12 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | denoland/celld |  | Useful stateful-object model without vendor lock-in; no first-person use yet. | [[radar/platforms/Celld]] |
 | Swamp |  | Targets a real reuse/auditability gap in agentic workflows; no first-person production use yet. | [[radar/platforms/Swamp]] |
 | Nominatim | inner | Long history and scale as external maturity signals; no first-person production use confirmed. | [[radar/platforms/Nominatim]] |
-| AWS Bedrock AgentCore | inner | Vendor documentation and owner study notes only; no first-person production use. | [[radar/platforms/AwsBedrockAgentCore]] |
+| AWS Bedrock AgentCore | inner | AWS DevOps blog on consolidating MCP tool servers behind AgentCore Gateway with Cedar policy and read-only targets folded in; vendor source, no first-person use. | [[radar/platforms/AwsBedrockAgentCore]] |
 | Atlassian Teamwork Graph | center | Hosted context layer relevant to AI tooling; availability and pricing unverified and no first-person use. | [[radar/platforms/AtlassianTeamworkGraph]] |
 | Hindsight | inner | Mature (about 53.5k stars, packages, Helm chart, managed cloud) with a clear Docker trial path, but no first-person production use. | [[radar/platforms/Hindsight]] |
 | Steel | inner | Hosted browser fleet for agents with open-source server; vendor-sourced claims and no first-person use. | [[radar/platforms/Steel]] |
 | Primer | outer | Experimental education-focused runtime with one commit on main, no releases and a single voice vendor dependency; no first-person use. | [[radar/platforms/Primer]] |
+| JWT Authorizers for API Gateway | center | Vendor announcement of 2026-11-17 for a common pattern; no first-person use. | [[radar/platforms/JwtAuthorizersForApiGateway]] |
 
 ## Tools
 
@@ -519,6 +522,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | kiri | center | Docker-compatible lightweight runtime with self-published benchmarks, created 2026-11-02; no first-person use. | [[radar/tools/Kiri]] |
 | agentest | center | Deterministic agent-trace testing launched 2026-11-15 with 12 stars and promotional README; no first-person use. | [[radar/tools/Agentest]] |
 | Yab | center | Free early-version (0.47.10) Mac browser tied to agent tooling; evidence is vendor marketing only, no license or source stated, no first-person use. | [[radar/tools/Yab]] |
+| Drift | center | About 2.5k stars, broad platform coverage and MCP agent hook; evidence is the project README and repo metadata, no first-person use. | [[radar/tools/Drift]] |
+| white-collar-bench | inner | v0.1, created 2026-11-10, 0 stars; self-reported results and unvalidated judge, no first-person use. | [[radar/tools/WhiteCollarBench]] |
 
 ### Hold
 

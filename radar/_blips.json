@@ -7360,6 +7360,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Vendor documentation and owner study notes only; no first-person production use."
+        },
+        {
+          "date": "2026-11-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "AWS DevOps blog on consolidating MCP tool servers behind AgentCore Gateway with Cedar policy and read-only targets folded in; vendor source, no first-person use."
         }
       ]
     },
@@ -8738,6 +8744,91 @@
           "ring": "Assess",
           "position": "center",
           "rationale": "Free early-version (0.47.10) Mac browser tied to agent tooling; evidence is vendor marketing only, no license or source stated, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Drift",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Free open-source (GPL-3.0) beginner-friendly desktop video editor built with Qt 6 and FFmpeg for Linux, Windows, macOS and Android, with an MCP-based agent that can edit the open project.",
+      "wiki_article": "radar/tools/Drift.md",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "About 2.5k stars, broad platform coverage and MCP agent hook; evidence is the project README and repo metadata, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "white-collar-bench",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Apache-2.0 benchmark that tests whether an AI agent keeps an accurate, inspectable Markdown record of a knowledge worker's people, projects and commitments across simulated weeks of work.",
+      "wiki_article": "radar/tools/WhiteCollarBench.md",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "v0.1, created 2026-11-10, 0 stars; self-reported results and unvalidated judge, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "JWT Authorizers for API Gateway",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Built-in Amazon API Gateway REST API authorizer type that validates tokens from any OIDC identity provider inline, replacing a custom Lambda authorizer for token validation alone.",
+      "wiki_article": "radar/platforms/JwtAuthorizersForApiGateway.md",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Vendor announcement of 2026-11-17 for a common pattern; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Agent Runtime Ingress Patterns",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Placing a controlled entry layer in front of an agent runtime that authenticates each request, propagates the user identity through short-lived per-hop credentials, and restricts the network path.",
+      "wiki_article": "radar/techniques/AgentRuntimeIngressPatterns.md",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reusable pattern documented by AWS with vendor samples; single vendor source, no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "CI Cost Reduction by Test Gating",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Cut CI cost by gating checks in stages, skipping jobs early, selecting tests deterministically and sharding, before buying faster runners.",
+      "wiki_article": "radar/techniques/CiCostReductionByTestGating.md",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reusable approach with a reported 86.5% runner-hour drop; one maintainer account with author caveats, no first-person use."
         }
       ]
     }

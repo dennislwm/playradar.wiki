@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "text": "convert pricecharting csv file into shiny json file in holovault app build time",
+      "name": "Convert the PriceCharting CSV into a shiny JSON file at holovault build time",
+      "quadrant": "Build",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 19,
+      "created": "2026-11-20T05:22:38Z",
+      "updated": "2026-11-20T05:22:38Z",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "CI Cost Reduction by Test Gating",
+      "name": "Apply test gating to cut CI runner cost",
+      "quadrant": "Build",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Deep",
+      "url": "https://vincent.build/openclaw-ci-cost-reduction/",
+      "related": [
+        "CI Cost Reduction by Test Gating"
+      ],
+      "id": 18,
+      "created": "2026-11-20T05:14:55Z",
+      "updated": "2026-11-20T05:14:55Z",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "Agent Runtime Ingress Patterns",
+      "name": "Apply per-hop identity and ingress controls to an agent runtime",
+      "quadrant": "Build",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Deep",
+      "url": "https://aws.amazon.com/blogs/security/securely-exposing-amazon-bedrock-agentcore-runtime/",
+      "related": [
+        "Agent Runtime Ingress Patterns"
+      ],
+      "id": 17,
+      "created": "2026-11-20T05:14:55Z",
+      "updated": "2026-11-20T05:14:55Z",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "Drift",
+      "name": "Decide whether Drift is worth adopting as a video editor",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Deep",
+      "url": "https://github.com/CutWire-Studios/Drift",
+      "related": [
+        "Drift"
+      ],
+      "id": 16,
+      "created": "2026-11-20T05:14:55Z",
+      "updated": "2026-11-20T05:14:55Z",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "Yab",
       "name": "Decide whether Yab suits my browser and agent workflow",
       "quadrant": "Evaluate",
@@ -196,14 +284,23 @@
       "position": "Medium",
       "id": 7,
       "created": "2026-11-05T09:13:28Z",
-      "updated": "2026-11-05T09:13:28Z",
+      "updated": "2026-11-20T05:10:18Z",
       "history": [
         {
           "date": "2026-11-05",
           "ring": "Capture",
           "position": "Medium",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-20",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "related: Agent Runtime Ingress Patterns"
         }
+      ],
+      "related": [
+        "Agent Runtime Ingress Patterns"
       ]
     },
     {
@@ -308,11 +405,12 @@
       "related": [
         "bm25s",
         "qmd",
-        "LEANN"
+        "LEANN",
+        "white-collar-bench"
       ],
       "id": 2,
       "created": "2026-11-02T08:08:09Z",
-      "updated": "2026-11-08T07:43:32Z",
+      "updated": "2026-11-20T05:17:35Z",
       "history": [
         {
           "date": "2026-11-02",
@@ -325,6 +423,12 @@
           "ring": "Decide",
           "position": "Quick",
           "note": "sgm (sqlite-graph-memory) installed as a skill, already used by wiki cascade via memory_recall, and verified better than bm25s. Answer found; decide whether to adopt sgm over bm25s."
+        },
+        {
+          "date": "2026-11-20",
+          "ring": "Decide",
+          "position": "Quick",
+          "note": "related: white-collar-bench"
         }
       ]
     },
