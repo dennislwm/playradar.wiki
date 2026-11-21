@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-20
+generated: 2026-11-21
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -170,6 +170,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Reviewing LLM-Written IAM Policies | center | One author blog post with no tool and no independent evidence; no first-person use. | [[radar/techniques/ReviewingLlmWrittenIamPolicies]] |
 | Agent Runtime Ingress Patterns | center | Reusable pattern documented by AWS with vendor samples; single vendor source, no first-person use. | [[radar/techniques/AgentRuntimeIngressPatterns]] |
 | CI Cost Reduction by Test Gating | center | Reusable approach with a reported 86.5% runner-hour drop; one maintainer account with author caveats, no first-person use. | [[radar/techniques/CiCostReductionByTestGating]] |
+| Data Contracts (ODCS) | center | Standard is mature and third-party rated Adopt, but there is no first-person use. Trial needs one dataset with a contract that catches a real breaking change. | [[radar/techniques/DataContractsOdcs]] |
 
 ### Hold
 
@@ -255,6 +256,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Steel | inner | Hosted browser fleet for agents with open-source server; vendor-sourced claims and no first-person use. | [[radar/platforms/Steel]] |
 | Primer | outer | Experimental education-focused runtime with one commit on main, no releases and a single voice vendor dependency; no first-person use. | [[radar/platforms/Primer]] |
 | JWT Authorizers for API Gateway | center | Vendor announcement of 2026-11-17 for a common pattern; no first-person use. | [[radar/platforms/JwtAuthorizersForApiGateway]] |
+| OpenRun | center | 1.0 released, Apache-2.0 and active, but not deployed by the user. | [[radar/platforms/OpenRun]] |
 
 ## Tools
 
@@ -524,6 +526,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Yab | center | Free early-version (0.47.10) Mac browser tied to agent tooling; evidence is vendor marketing only, no license or source stated, no first-person use. | [[radar/tools/Yab]] |
 | Drift | center | About 2.5k stars, broad platform coverage and MCP agent hook; evidence is the project README and repo metadata, no first-person use. | [[radar/tools/Drift]] |
 | white-collar-bench | inner | v0.1, created 2026-11-10, 0 stars; self-reported results and unvalidated judge, no first-person use. | [[radar/tools/WhiteCollarBench]] |
+| External Sandboxes for Coding Agents | center | Real problem and sound design, but experimental, unaudited prototypes about six weeks old with no first-person use. | [[radar/tools/ExternalSandboxesForCodingAgents]] |
+| Hypothesis | inner | Mature (created 2013, 9,199 stars) and actively maintained, but no first-person production use yet. | [[radar/tools/Hypothesis]] |
 
 ### Hold
 

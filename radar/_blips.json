@@ -8831,6 +8831,91 @@
           "rationale": "Reusable approach with a reported 86.5% runner-hour drop; one maintainer account with author caveats, no first-person use."
         }
       ]
+    },
+    {
+      "name": "External Sandboxes for Coding Agents",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Runs a coding agent's shell commands in a separate Linux sandbox with mounted folders, an allow-listed network proxy and credential replacement, so safety does not depend on the model's judgment.",
+      "wiki_article": "radar/tools/ExternalSandboxesForCodingAgents.md",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Real problem and sound design, but experimental, unaudited prototypes about six weeks old with no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Data Contracts (ODCS)",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Provider-published, versioned, machine-readable promises about a dataset (schema, quality, freshness, ownership, terms of use), using the Open Data Contract Standard.",
+      "wiki_article": "radar/techniques/DataContractsOdcs.md",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Standard is mature and third-party rated Adopt, but there is no first-person use. Trial needs one dataset with a contract that catches a real breaking change."
+        }
+      ]
+    },
+    {
+      "name": "Hypothesis",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Property-based testing library for Python that generates many inputs to try to break a stated rule, surfacing edge cases hand-written tests miss.",
+      "wiki_article": "radar/tools/Hypothesis.md",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Mature (created 2013, 9,199 stars) and actively maintained, but no first-person production use yet."
+        }
+      ]
+    },
+    {
+      "name": "OpenRun",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open-source self-hosted GitOps platform, shipped as a single binary, for deploying internal web apps to Docker, Podman or Kubernetes with SSO, RBAC and audit logs.",
+      "wiki_article": "radar/platforms/OpenRun.md",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "1.0 released, Apache-2.0 and active, but not deployed by the user."
+        }
+      ]
+    },
+    {
+      "name": "HUMANS.md",
+      "quadrant": "Languages",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Draft open file format, sitting beside AGENTS.md, that tells AI agents how to work with a specific person: how to write to them and when to ask or interrupt.",
+      "wiki_article": "radar/languages/HumansMd.md",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Draft v0.3 spec three weeks old with no releases and no first-person use."
+        }
+      ]
     }
   ]
 }

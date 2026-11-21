@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "text": "External Sandboxes for Coding Agents don't link, but it could be a backlog candidate",
+      "name": "Decide whether external sandboxes suit my coding agent workflow",
+      "quadrant": "Evaluate",
+      "scope": "work",
+      "ring": "Capture",
+      "position": "Deep",
+      "url": "https://blog.primeradiant.com/external-sandboxes-for-coding-agents/",
+      "related": [
+        "External Sandboxes for Coding Agents"
+      ],
+      "id": 20,
+      "created": "2026-11-21T06:08:40Z",
+      "updated": "2026-11-21T06:08:40Z",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "convert pricecharting csv file into shiny json file in holovault app build time",
       "name": "Convert the PriceCharting CSV into a shiny JSON file at holovault build time",
       "quadrant": "Build",
@@ -166,17 +189,24 @@
       "position": "Medium",
       "url": "https://martinfowler.com/articles/tests-as-data.html",
       "related": [
-        "Tests as Data"
+        "Tests as Data",
+        "Hypothesis"
       ],
       "id": 12,
       "created": "2026-11-14T09:18:43Z",
-      "updated": "2026-11-14T09:18:43Z",
+      "updated": "2026-11-21T06:08:40Z",
       "history": [
         {
           "date": "2026-11-14",
           "ring": "Capture",
           "position": "Medium",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-21",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "related: Hypothesis"
         }
       ]
     },
