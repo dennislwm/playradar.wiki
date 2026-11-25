@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "text": "explore recall skill to use with claude session transcripts",
+      "name": "Identify how the recall skill can search Claude session transcripts",
+      "quadrant": "Identify",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 21,
+      "created": "2026-11-25T13:49:26Z",
+      "updated": "2026-11-25T13:49:26Z",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "External Sandboxes for Coding Agents don't link, but it could be a backlog candidate",
       "name": "Decide whether external sandboxes suit my coding agent workflow",
       "quadrant": "Evaluate",
