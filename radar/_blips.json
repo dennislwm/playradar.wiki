@@ -8916,6 +8916,159 @@
           "rationale": "Draft v0.3 spec three weeks old with no releases and no first-person use."
         }
       ]
+    },
+    {
+      "name": "Agent-Built Property Testing",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Agents build a reference model, operation-sequence generators and assertions so property testing finds correctness bugs in custom data structures; each bug becomes a standalone regression-test PR.",
+      "wiki_article": "radar/techniques/AgentBuiltPropertyTesting.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Third-party post and skill only; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "poteto-mode",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Cursor agent skill that encodes operating rules as named principles, subagent and model-selection rules, and a fixed pause list for irreversible actions.",
+      "wiki_article": "radar/techniques/PotetoMode.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Third-party skill file; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Terraform Testing Against an AWS Emulator",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Apply Terraform to a local AWS API emulator before real AWS to catch API-level validation errors that plan cannot.",
+      "wiki_article": "radar/techniques/TerraformTestingAgainstAnAwsEmulator.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Single third-party post on a one-day-old emulator; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "enrichable",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open-source AI spreadsheet that builds lead lists from a prompt, researches rows on the live web and finds work emails.",
+      "wiki_article": "radar/tools/Enrichable.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Young project; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Diderot",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Self-hosted server that searches chat, tickets, documents and coding-agent sessions and answers with permission-filtered citations.",
+      "wiki_article": "radar/tools/Diderot.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Common need, but days old, no compatibility guarantee and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Yogurt",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Free desktop app that records, transcribes and summarises meetings on the user's own computer, with no bot joining the call.",
+      "wiki_article": "radar/tools/Yogurt.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Local processing; privacy statements not checked against code; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "terraform-skill",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Written guidance that coding agents load when working with Terraform or OpenTofu, covering testing, modules, state, CI/CD and security scanning.",
+      "wiki_article": "radar/tools/TerraformSkill.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Packages established practice with wide interest; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Sourced Practice Catalog",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "A catalogue of practices where each has a definition, dated sources with verbatim quotes and its older lineage.",
+      "wiki_article": "radar/techniques/SourcedPracticeCatalog.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Easier to check and retire advice; one example; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Cognitive Ownership",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A way of working that sets agent autonomy by demonstrated skill, keeps high-stakes decisions with people and keeps developers participating.",
+      "wiki_article": "radar/techniques/CognitiveOwnership.md",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Early proposal from one author; no first-person use."
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-21
+generated: 2026-11-26
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -171,6 +171,11 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Agent Runtime Ingress Patterns | center | Reusable pattern documented by AWS with vendor samples; single vendor source, no first-person use. | [[radar/techniques/AgentRuntimeIngressPatterns]] |
 | CI Cost Reduction by Test Gating | center | Reusable approach with a reported 86.5% runner-hour drop; one maintainer account with author caveats, no first-person use. | [[radar/techniques/CiCostReductionByTestGating]] |
 | Data Contracts (ODCS) | center | Standard is mature and third-party rated Adopt, but there is no first-person use. Trial needs one dataset with a contract that catches a real breaking change. | [[radar/techniques/DataContractsOdcs]] |
+| Agent-Built Property Testing | inner | Third-party post and skill only; no first-person use yet. | [[radar/techniques/AgentBuiltPropertyTesting]] |
+| poteto-mode | inner | Third-party skill file; no first-person use. | [[radar/techniques/PotetoMode]] |
+| Terraform Testing Against an AWS Emulator | inner | Single third-party post on a one-day-old emulator; no first-person use. | [[radar/techniques/TerraformTestingAgainstAnAwsEmulator]] |
+| Sourced Practice Catalog | center | Easier to check and retire advice; one example; no first-person use. | [[radar/techniques/SourcedPracticeCatalog]] |
+| Cognitive Ownership | outer | Early proposal from one author; no first-person use. | [[radar/techniques/CognitiveOwnership]] |
 
 ### Hold
 
@@ -528,6 +533,10 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | white-collar-bench | inner | v0.1, created 2026-11-10, 0 stars; self-reported results and unvalidated judge, no first-person use. | [[radar/tools/WhiteCollarBench]] |
 | External Sandboxes for Coding Agents | center | Real problem and sound design, but experimental, unaudited prototypes about six weeks old with no first-person use. | [[radar/tools/ExternalSandboxesForCodingAgents]] |
 | Hypothesis | inner | Mature (created 2013, 9,199 stars) and actively maintained, but no first-person production use yet. | [[radar/tools/Hypothesis]] |
+| enrichable | inner | Young project; no first-person use. | [[radar/tools/Enrichable]] |
+| Diderot | center | Common need, but days old, no compatibility guarantee and no first-person use. | [[radar/tools/Diderot]] |
+| Yogurt | inner | Local processing; privacy statements not checked against code; no first-person use. | [[radar/tools/Yogurt]] |
+| terraform-skill | inner | Packages established practice with wide interest; no first-person use. | [[radar/tools/TerraformSkill]] |
 
 ### Hold
 

@@ -9,14 +9,23 @@
       "position": "Medium",
       "id": 21,
       "created": "2026-11-25T13:49:26Z",
-      "updated": "2026-11-25T13:49:26Z",
+      "updated": "2026-11-26T14:58:33Z",
       "history": [
         {
           "date": "2026-11-25",
           "ring": "Capture",
           "position": "Medium",
           "note": "captured"
+        },
+        {
+          "date": "2026-11-26",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "related: Diderot"
         }
+      ],
+      "related": [
+        "Diderot"
       ]
     },
     {
