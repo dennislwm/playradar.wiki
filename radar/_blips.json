@@ -9069,6 +9069,74 @@
           "rationale": "Early proposal from one author; no first-person use."
         }
       ]
+    },
+    {
+      "name": "A2UI",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Open generative UI framework and protocol where agents stream declarative JSON choosing from a registered component catalog, drawn by native renderers instead of executable code.",
+      "wiki_article": "radar/languages/A2UI.md",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "v1.0 specification, six native renderers and 18.9k stars; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "ephyra",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Rust property-based testing library for agent-driven testing that rewrites its test-case generator by coverage hill-climbing to reach new code.",
+      "wiki_article": "radar/tools/Ephyra.md",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Reported bugs in SQLite, PostgreSQL and Lean, but experimental at version 0.0.1; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Declare",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Statically typed reactive UI language whose runtime keeps TypeScript constraints true, with no re-render, diffing or build step.",
+      "wiki_article": "radar/languages/Declare.md",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Distinct constraint-based approach, but new with no releases and 127 stars; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "tabc",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "OCI container runtime that runs each Docker or Podman container in a headless browser tab on a WebAssembly Linux kernel, with no virtual machine.",
+      "wiki_article": "radar/tools/Tabc.md",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Novel VM-free approach, but days old with a single maintainer; no first-person use."
+        }
+      ]
     }
   ]
 }

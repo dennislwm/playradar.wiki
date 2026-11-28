@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-26
+generated: 2026-11-28
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -537,6 +537,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Diderot | center | Common need, but days old, no compatibility guarantee and no first-person use. | [[radar/tools/Diderot]] |
 | Yogurt | inner | Local processing; privacy statements not checked against code; no first-person use. | [[radar/tools/Yogurt]] |
 | terraform-skill | inner | Packages established practice with wide interest; no first-person use. | [[radar/tools/TerraformSkill]] |
+| ephyra | center | Reported bugs in SQLite, PostgreSQL and Lean, but experimental at version 0.0.1; no first-person use. | [[radar/tools/Ephyra]] |
+| tabc | outer | Novel VM-free approach, but days old with a single maintainer; no first-person use. | [[radar/tools/Tabc]] |
 
 ### Hold
 
@@ -583,6 +585,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | deepface | inner | 23k stars, MIT license, highest accessibility of any face recognition library. Assess over Trial because stream() returns None limiting pipeline composability, and pre-v1.0 semver signals unstable API surface. | [[radar/languages/DeepFace]] |
 | PySlowFast | outer | Research codebase only: no versioned releases, 424 open issues, Apache 2.0. Confirmed abandoned in production attempt (Ippon Technologies rugby pipeline, May 2026) due to annotation cost. High domain-specific dataset requirements limit composability. | [[radar/languages/PySlowFast]] |
 | CLIP | inner | Demoted from Trial: production evidence was third-party (nvarma.com personal pipeline). Trial gate requires first-person production use. | [[radar/languages/CLIP]] |
+| A2UI | inner | v1.0 specification, six native renderers and 18.9k stars; no first-person use. | [[radar/languages/A2UI]] |
+| Declare | outer | Distinct constraint-based approach, but new with no releases and 127 stars; no first-person use. | [[radar/languages/Declare]] |
 
 ## Retired
 

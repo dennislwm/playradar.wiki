@@ -218,11 +218,12 @@
       "url": "https://martinfowler.com/articles/tests-as-data.html",
       "related": [
         "Tests as Data",
-        "Hypothesis"
+        "Hypothesis",
+        "ephyra"
       ],
       "id": 12,
       "created": "2026-11-14T09:18:43Z",
-      "updated": "2026-11-21T06:08:40Z",
+      "updated": "2026-11-28T04:43:24Z",
       "history": [
         {
           "date": "2026-11-14",
@@ -235,6 +236,12 @@
           "ring": "Capture",
           "position": "Medium",
           "note": "related: Hypothesis"
+        },
+        {
+          "date": "2026-11-28",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "related: ephyra"
         }
       ]
     },
