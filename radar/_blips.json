@@ -3760,7 +3760,7 @@
       "ring": "Assess",
       "position": "inner",
       "status": "active",
-      "description": "Running OCI containers on macOS using Apple's built-in Virtualization framework (macOS Sequoia+) without Docker Desktop, eliminating VM overhead and licensing requirements.",
+      "description": "Running OCI containers on Apple silicon Macs (macOS 26+) with Apple's open-source `container` tool, which runs Linux containers as lightweight VMs.",
       "wiki_article": "radar/techniques/AppleNativeContainers.md",
       "history": [
         {
@@ -3768,6 +3768,12 @@
           "ring": "Assess",
           "position": "inner",
           "rationale": "Removes Docker Desktop licensing and VM overhead for macOS developers. Ships in macOS Sequoia with no additional installation. Inner: developers on Sequoia+ should actively evaluate as a Docker Desktop replacement. Compose and Dev Container tooling integrations still maturing."
+        },
+        {
+          "date": "2026-11-30",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Correction from the apple/container README: designed for macOS 26 or later (not Sequoia) and installed with its own signed installer."
         }
       ]
     },
@@ -9135,6 +9141,40 @@
           "ring": "Assess",
           "position": "outer",
           "rationale": "Novel VM-free approach, but days old with a single maintainer; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "unkernel",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "A real Linux kernel compiled to WebAssembly that runs unmodified arm64 Linux programs in a browser tab or terminal, with no server.",
+      "wiki_article": "radar/platforms/Unkernel.md",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Serverless disposable Linux environments; outer because the repository dates from November 2026. No first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Quint",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "An executable specification language, based on the logic of TLA+, for simulating and checking how a system must behave.",
+      "wiki_article": "radar/languages/Quint.md",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Checkable statement of intent for AI-assisted development; writing specifications is a new skill. No first-person use."
         }
       ]
     }

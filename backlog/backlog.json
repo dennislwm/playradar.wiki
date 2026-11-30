@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "text": "draft both",
+      "name": "Reassess Apple's container tool once my Mac runs macOS 26",
+      "quadrant": "Watch",
+      "scope": "personal",
+      "ring": "When",
+      "position": "Quick",
+      "revisit_when": "this Mac or a replacement runs macOS 26 or later",
+      "url": "https://github.com/apple/container",
+      "related": [
+        "Apple Native Containers"
+      ],
+      "id": 23,
+      "created": "2026-11-30T01:46:51Z",
+      "updated": "2026-11-30T01:46:51Z",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "ring": "When",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "draft both",
+      "name": "Decide whether unkernel suits running sandboxed commands without a server",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "url": "https://github.com/pithings/unkernel",
+      "related": [
+        "unkernel"
+      ],
+      "id": 22,
+      "created": "2026-11-30T01:46:51Z",
+      "updated": "2026-11-30T01:46:51Z",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "explore recall skill to use with claude session transcripts",
       "name": "Identify how the recall skill can search Claude session transcripts",
       "quadrant": "Identify",

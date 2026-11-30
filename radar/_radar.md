@@ -1,5 +1,5 @@
 ---
-generated: 2026-11-28
+generated: 2026-11-30
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -91,7 +91,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Distributing Scripts via Homebrew | center | Low setup cost (one GitHub repo, one formula file); solves real friction for developers distributing CLI tools. Center reflects benefit only materialises if you already have scripts worth sharing. | [[radar/techniques/DistributingScriptsViaHomebrew]] |
 | MCP Memory Service | inner | Fills a distinct gap between in-context memory and RAG: persistent personal fact storage across sessions. Technically simple to deploy; directly relevant as MCP adoption grows across AI tooling. Inner: evaluate now, not after it becomes assumed. | [[radar/techniques/MCPMemoryService]] |
 | OpenAPI as Single Source of Truth | center | Well-tooled approach to a well-known pain point. Center reflects setup cost; teams with multiple consumers or frequent API changes benefit most. Key criterion: generated artifacts replace hand-maintained ones. | [[radar/techniques/OpenAPIAsSingleSourceOfTruth]] |
-| Apple Native Containers | inner | Removes Docker Desktop licensing and VM overhead for macOS developers. Ships in macOS Sequoia with no additional installation. Inner: developers on Sequoia+ should actively evaluate as a Docker Desktop replacement. Compose and Dev Container tooling integrations still maturing. | [[radar/techniques/AppleNativeContainers]] |
+| Apple Native Containers | inner | Correction from the apple/container README: designed for macOS 26 or later (not Sequoia) and installed with its own signed installer. | [[radar/techniques/AppleNativeContainers]] |
 | Observer Agents | inner | Multi-agent systems moving to production expose observability gaps not addressed by standard monitoring. Inner: teams building production agent pipelines should evaluate this pattern proactively. Requires no specific tooling — implementable in any framework supporting parallel agents. | [[radar/techniques/ObserverAgents]] |
 | A2A Protocol | inner | MCP covers agent-to-tool; A2A covers agent-to-agent. Together they form the infrastructure layer for multi-agent systems. Inner: teams building multi-agent systems should track both now. Key question: adoption beyond Google-ecosystem tooling. | [[radar/techniques/A2AProtocol]] |
 | Functional Core, Imperative Shell | inner | Language-agnostic pattern that directly improves testability without new tooling. Google Testing Blog endorsement signals move from expert knowledge to mainstream practice. Inner: evaluate for new codebases and refactoring candidates now. | [[radar/techniques/FunctionalCoreImperativeShell]] |
@@ -262,6 +262,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Primer | outer | Experimental education-focused runtime with one commit on main, no releases and a single voice vendor dependency; no first-person use. | [[radar/platforms/Primer]] |
 | JWT Authorizers for API Gateway | center | Vendor announcement of 2026-11-17 for a common pattern; no first-person use. | [[radar/platforms/JwtAuthorizersForApiGateway]] |
 | OpenRun | center | 1.0 released, Apache-2.0 and active, but not deployed by the user. | [[radar/platforms/OpenRun]] |
+| unkernel | outer | Serverless disposable Linux environments; outer because the repository dates from November 2026. No first-person use. | [[radar/platforms/Unkernel]] |
 
 ## Tools
 
@@ -587,6 +588,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | CLIP | inner | Demoted from Trial: production evidence was third-party (nvarma.com personal pipeline). Trial gate requires first-person production use. | [[radar/languages/CLIP]] |
 | A2UI | inner | v1.0 specification, six native renderers and 18.9k stars; no first-person use. | [[radar/languages/A2UI]] |
 | Declare | outer | Distinct constraint-based approach, but new with no releases and 127 stars; no first-person use. | [[radar/languages/Declare]] |
+| Quint | center | Checkable statement of intent for AI-assisted development; writing specifications is a new skill. No first-person use. | [[radar/languages/Quint]] |
 
 ## Retired
 
