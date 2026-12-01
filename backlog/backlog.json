@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "text": "how to enhance sgm to include transcript",
+      "name": "Add Claude session transcript search to sgm",
+      "quadrant": "Build",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Medium",
+      "id": 24,
+      "created": "2026-11-30T02:10:32Z",
+      "updated": "2026-11-30T02:10:32Z",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "ring": "Capture",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "draft both",
       "name": "Reassess Apple's container tool once my Mac runs macOS 26",
       "quadrant": "Watch",
@@ -52,11 +71,11 @@
       "name": "Identify how the recall skill can search Claude session transcripts",
       "quadrant": "Identify",
       "scope": "personal",
-      "ring": "Capture",
-      "position": "Medium",
+      "ring": "Close",
+      "position": null,
       "id": 21,
       "created": "2026-11-25T13:49:26Z",
-      "updated": "2026-11-26T14:58:33Z",
+      "updated": "2026-11-30T02:10:32Z",
       "history": [
         {
           "date": "2026-11-25",
@@ -69,6 +88,12 @@
           "ring": "Capture",
           "position": "Medium",
           "note": "related: Diderot"
+        },
+        {
+          "date": "2026-11-30",
+          "ring": "Close",
+          "position": null,
+          "note": "Superseded by item 24 (Add Claude session transcript search to sgm). Finding: sgm-index 0.3.7 reads only .md, so .jsonl transcripts need conversion. Search quality not yet tested; recall support for transcripts not checked."
         }
       ],
       "related": [
@@ -512,8 +537,8 @@
       "name": "Compare recall options against bm25s",
       "quadrant": "Evaluate",
       "scope": "personal",
-      "ring": "Decide",
-      "position": "Quick",
+      "ring": "Close",
+      "position": null,
       "related": [
         "bm25s",
         "qmd",
@@ -522,7 +547,7 @@
       ],
       "id": 2,
       "created": "2026-11-02T08:08:09Z",
-      "updated": "2026-11-20T05:17:35Z",
+      "updated": "2026-11-30T01:55:01Z",
       "history": [
         {
           "date": "2026-11-02",
@@ -541,6 +566,12 @@
           "ring": "Decide",
           "position": "Quick",
           "note": "related: white-collar-bench"
+        },
+        {
+          "date": "2026-11-30",
+          "ring": "Close",
+          "position": null,
+          "note": "Decision made: sgm is the primary recall option, with bm25s as the fallback."
         }
       ]
     },
