@@ -9177,6 +9177,23 @@
           "rationale": "Checkable statement of intent for AI-assisted development; writing specifications is a new skill. No first-person use."
         }
       ]
+    },
+    {
+      "name": "Presidio",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "An open-source framework for detecting and anonymizing personal data in text, images and structured data.",
+      "wiki_article": "radar/tools/Presidio.md",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Common need with a long public history; ownership change and detection limits to check. No first-person use."
+        }
+      ]
     }
   ]
 }
