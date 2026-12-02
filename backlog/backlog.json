@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "text": "Gortex: evaluate whether a code-graph MCP server is worth running with my coding agents",
+      "name": "Decide whether Gortex suits my coding agent workflow",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Capture",
+      "position": "Deep",
+      "url": "https://github.com/zzet/gortex",
+      "related": [
+        "Gortex"
+      ],
+      "id": 25,
+      "created": "2026-12-02T12:15:53Z",
+      "updated": "2026-12-02T12:15:53Z",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "how to enhance sgm to include transcript",
       "name": "Add Claude session transcript search to sgm",
       "quadrant": "Build",

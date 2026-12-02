@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-01
+generated: 2026-12-02
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -541,6 +541,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | ephyra | center | Reported bugs in SQLite, PostgreSQL and Lean, but experimental at version 0.0.1; no first-person use. | [[radar/tools/Ephyra]] |
 | tabc | outer | Novel VM-free approach, but days old with a single maintainer; no first-person use. | [[radar/tools/Tabc]] |
 | Presidio | center | Common need with a long public history; ownership change and detection limits to check. No first-person use. | [[radar/tools/Presidio]] |
+| Gortex | inner | Strong adoption signals for a young project; efficiency claims unverified; no first-person production use. | [[radar/tools/Gortex]] |
 
 ### Hold
 

@@ -9194,6 +9194,23 @@
           "rationale": "Common need with a long public history; ownership change and detection limits to check. No first-person use."
         }
       ]
+    },
+    {
+      "name": "Gortex",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Go code-intelligence engine that indexes codebases into a graph and serves it to AI agents and IDEs over CLI, MCP and HTTP, with impact analysis and PR review tools.",
+      "wiki_article": "radar/tools/Gortex.md",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Strong adoption signals for a young project; efficiency claims unverified; no first-person production use."
+        }
+      ]
     }
   ]
 }
