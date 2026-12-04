@@ -9211,6 +9211,23 @@
           "rationale": "Strong adoption signals for a young project; efficiency claims unverified; no first-person production use."
         }
       ]
+    },
+    {
+      "name": "keepfold",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Local shared memory for AI apps, stored as plain Markdown notes that MCP-capable assistants read and add to.",
+      "wiki_article": "radar/tools/Keepfold.md",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Portable user-owned memory across AI apps; weeks old, beta, little adoption, no first-person use."
+        }
+      ]
     }
   ]
 }
