@@ -9228,6 +9228,91 @@
           "rationale": "Portable user-owned memory across AI apps; weeks old, beta, little adoption, no first-person use."
         }
       ]
+    },
+    {
+      "name": "QuellCut",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "iPhone and iPad app, with a free browser tool, that removes silence from video and audio on the device.",
+      "wiki_article": "radar/tools/QuellCut.md",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Narrow consumer utility with vendor-only evidence; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Rex",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Closed-source terminal app on libghostty with persistent server sessions, a program status protocol, Lua scripting and a built-in skill for Claude Code and Codex.",
+      "wiki_article": "radar/tools/Rex.md",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Addresses persistent agent sessions, but closed source, in beta, vendor docs only; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "workerd",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open-source JavaScript and WebAssembly runtime behind Cloudflare Workers, usable to self-host Workers and Durable Objects.",
+      "wiki_article": "radar/platforms/Workerd.md",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Mature, Apache-2.0 and actively maintained, but self-hosted clustering is experimental; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "tabernetes",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Kubernetes cluster whose nodes are browser tabs, running pods through tabc on a WebAssembly Linux kernel.",
+      "wiki_article": "radar/platforms/Tabernetes.md",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Days old demonstration built on tabc with strict pod limits; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "FreeHand",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Microsoft agent harness with a roughly 200-word prompt, one bash tool and a model-edited context.",
+      "wiki_article": "radar/tools/FreeHand.md",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Alpha with no sandbox and author-reported benchmarks; no first-person use."
+        }
+      ]
     }
   ]
 }

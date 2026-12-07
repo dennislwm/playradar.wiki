@@ -220,17 +220,24 @@
       "position": "Deep",
       "url": "https://github.com/CutWire-Studios/Drift",
       "related": [
-        "Drift"
+        "Drift",
+        "QuellCut"
       ],
       "id": 16,
       "created": "2026-11-20T05:14:55Z",
-      "updated": "2026-11-20T05:14:55Z",
+      "updated": "2026-12-07T14:33:06Z",
       "history": [
         {
           "date": "2026-11-20",
           "ring": "Capture",
           "position": "Deep",
           "note": "captured"
+        },
+        {
+          "date": "2026-12-07",
+          "ring": "Capture",
+          "position": "Deep",
+          "note": "related: QuellCut"
         }
       ]
     },

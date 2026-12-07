@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-04
+generated: 2026-12-07
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -263,6 +263,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | JWT Authorizers for API Gateway | center | Vendor announcement of 2026-11-17 for a common pattern; no first-person use. | [[radar/platforms/JwtAuthorizersForApiGateway]] |
 | OpenRun | center | 1.0 released, Apache-2.0 and active, but not deployed by the user. | [[radar/platforms/OpenRun]] |
 | unkernel | outer | Serverless disposable Linux environments; outer because the repository dates from November 2026. No first-person use. | [[radar/platforms/Unkernel]] |
+| workerd | center | Mature, Apache-2.0 and actively maintained, but self-hosted clustering is experimental; no first-person use. | [[radar/platforms/Workerd]] |
+| tabernetes | outer | Days old demonstration built on tabc with strict pod limits; no first-person use. | [[radar/platforms/Tabernetes]] |
 
 ## Tools
 
@@ -543,6 +545,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Presidio | center | Common need with a long public history; ownership change and detection limits to check. No first-person use. | [[radar/tools/Presidio]] |
 | Gortex | inner | Strong adoption signals for a young project; efficiency claims unverified; no first-person production use. | [[radar/tools/Gortex]] |
 | keepfold | outer | Portable user-owned memory across AI apps; weeks old, beta, little adoption, no first-person use. | [[radar/tools/Keepfold]] |
+| QuellCut | outer | Narrow consumer utility with vendor-only evidence; no first-person use. | [[radar/tools/QuellCut]] |
+| Rex | outer | Addresses persistent agent sessions, but closed source, in beta, vendor docs only; no first-person use. | [[radar/tools/Rex]] |
+| FreeHand | outer | Alpha with no sandbox and author-reported benchmarks; no first-person use. | [[radar/tools/FreeHand]] |
 
 ### Hold
 
