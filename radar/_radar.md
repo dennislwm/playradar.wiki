@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-07
+generated: 2026-12-09
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -176,6 +176,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Terraform Testing Against an AWS Emulator | inner | Single third-party post on a one-day-old emulator; no first-person use. | [[radar/techniques/TerraformTestingAgainstAnAwsEmulator]] |
 | Sourced Practice Catalog | center | Easier to check and retire advice; one example; no first-person use. | [[radar/techniques/SourcedPracticeCatalog]] |
 | Cognitive Ownership | outer | Early proposal from one author; no first-person use. | [[radar/techniques/CognitiveOwnership]] |
+| Folder-as-Agent-Architecture Workspace | inner | Reusable approach independent of tooling; interest is high but no first-person use confirmed. | [[radar/techniques/FolderAsAgentArchitecture]] |
 
 ### Hold
 
@@ -548,6 +549,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | QuellCut | outer | Narrow consumer utility with vendor-only evidence; no first-person use. | [[radar/tools/QuellCut]] |
 | Rex | outer | Addresses persistent agent sessions, but closed source, in beta, vendor docs only; no first-person use. | [[radar/tools/Rex]] |
 | FreeHand | outer | Alpha with no sandbox and author-reported benchmarks; no first-person use. | [[radar/tools/FreeHand]] |
+| weavon | outer | Addresses Pandoc dependency pain, but under a month old with self-reported benchmarks and no first-person use. | [[radar/tools/Weavon]] |
 
 ### Hold
 

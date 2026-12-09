@@ -9313,6 +9313,40 @@
           "rationale": "Alpha with no sandbox and author-reported benchmarks; no first-person use."
         }
       ]
+    },
+    {
+      "name": "weavon",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Single-binary Rust document converter positioned as a drop-in Pandoc replacement, with a built-in PDF engine, Lua filters, WebAssembly build and MCP server.",
+      "wiki_article": "radar/tools/Weavon.md",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Addresses Pandoc dependency pain, but under a month old with self-reported benchmarks and no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Folder-as-Agent-Architecture Workspace",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Designing a project folder structure as the architecture of an AI agent workspace, so layout tells the agent what to read and where results go.",
+      "wiki_article": "radar/techniques/FolderAsAgentArchitecture.md",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "Reusable approach independent of tooling; interest is high but no first-person use confirmed."
+        }
+      ]
     }
   ]
 }

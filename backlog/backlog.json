@@ -273,17 +273,24 @@
       "position": "Quick",
       "url": "https://www.aihero.dev/the-home-repo-pattern",
       "related": [
-        "Home Repo Pattern"
+        "Home Repo Pattern",
+        "Folder-as-Agent-Architecture Workspace"
       ],
       "id": 14,
       "created": "2026-11-17T00:37:13Z",
-      "updated": "2026-11-17T00:37:13Z",
+      "updated": "2026-12-09T11:58:12Z",
       "history": [
         {
           "date": "2026-11-17",
           "ring": "Capture",
           "position": "Quick",
           "note": "captured"
+        },
+        {
+          "date": "2026-12-09",
+          "ring": "Capture",
+          "position": "Quick",
+          "note": "related: Folder-as-Agent-Architecture Workspace"
         }
       ]
     },
