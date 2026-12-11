@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-09
+generated: 2026-12-11
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -177,6 +177,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Sourced Practice Catalog | center | Easier to check and retire advice; one example; no first-person use. | [[radar/techniques/SourcedPracticeCatalog]] |
 | Cognitive Ownership | outer | Early proposal from one author; no first-person use. | [[radar/techniques/CognitiveOwnership]] |
 | Folder-as-Agent-Architecture Workspace | inner | Reusable approach independent of tooling; interest is high but no first-person use confirmed. | [[radar/techniques/FolderAsAgentArchitecture]] |
+| In-Country PII Tokenization Gateway | outer | Single vendor reference architecture with prototype measurements; no first-person use. | [[radar/techniques/InCountryPiiTokenizationGateway]] |
 
 ### Hold
 

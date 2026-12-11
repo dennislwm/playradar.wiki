@@ -9347,6 +9347,23 @@
           "rationale": "Reusable approach independent of tooling; interest is high but no first-person use confirmed."
         }
       ]
+    },
+    {
+      "name": "In-Country PII Tokenization Gateway",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Detect and tokenize personal data inside the required country, send only tokenized text to a model elsewhere, and restore the real values on return.",
+      "wiki_article": "radar/techniques/InCountryPiiTokenizationGateway.md",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Single vendor reference architecture with prototype measurements; no first-person use."
+        }
+      ]
     }
   ]
 }
