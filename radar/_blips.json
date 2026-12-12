@@ -9364,6 +9364,40 @@
           "rationale": "Single vendor reference architecture with prototype measurements; no first-person use."
         }
       ]
+    },
+    {
+      "name": "Helm plus Kustomize Layered Config",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Use Helm for third-party charts and Kustomize overlays for your own app, patching rendered chart output instead of forking charts.",
+      "wiki_article": "radar/techniques/HelmPlusKustomizeLayeredConfig.md",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Single blog post describing a mainstream pattern; no first-person production use."
+        }
+      ]
+    },
+    {
+      "name": "Out-of-Model Agent Authorization",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "inner",
+      "status": "active",
+      "description": "Authorize AI agent actions in a policy decision point outside the model, enforced by the harness with default-deny, parameter-bound approvals, sandboxing and audit logs.",
+      "wiki_article": "radar/techniques/OutOfModelAgentAuthorization.md",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "ring": "Assess",
+          "position": "inner",
+          "rationale": "One practitioner post with a reproducible lab; no first-person production use."
+        }
+      ]
     }
   ]
 }

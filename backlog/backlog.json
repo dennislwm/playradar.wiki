@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "text": "Out-of-Model Agent Authorization",
+      "name": "Decide whether a policy decision point outside the model suits my agent workflows",
+      "quadrant": "Evaluate",
+      "scope": "personal",
+      "ring": "Decide",
+      "position": "Medium",
+      "url": "https://simonroses.com/2026/12/the-model-doesnt-decide-permissions-and-policy-for-ai-agents/",
+      "related": [
+        "Out-of-Model Agent Authorization"
+      ],
+      "id": 26,
+      "created": "2026-12-12T07:58:52Z",
+      "updated": "2026-12-12T07:58:52Z",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "ring": "Decide",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "Gortex: evaluate whether a code-graph MCP server is worth running with my coding agents",
       "name": "Decide whether Gortex suits my coding agent workflow",
       "quadrant": "Evaluate",

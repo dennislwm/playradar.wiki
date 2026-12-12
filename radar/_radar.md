@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-11
+generated: 2026-12-12
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -178,6 +178,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Cognitive Ownership | outer | Early proposal from one author; no first-person use. | [[radar/techniques/CognitiveOwnership]] |
 | Folder-as-Agent-Architecture Workspace | inner | Reusable approach independent of tooling; interest is high but no first-person use confirmed. | [[radar/techniques/FolderAsAgentArchitecture]] |
 | In-Country PII Tokenization Gateway | outer | Single vendor reference architecture with prototype measurements; no first-person use. | [[radar/techniques/InCountryPiiTokenizationGateway]] |
+| Helm plus Kustomize Layered Config | center | Single blog post describing a mainstream pattern; no first-person production use. | [[radar/techniques/HelmPlusKustomizeLayeredConfig]] |
+| Out-of-Model Agent Authorization | inner | One practitioner post with a reproducible lab; no first-person production use. | [[radar/techniques/OutOfModelAgentAuthorization]] |
 
 ### Hold
 
