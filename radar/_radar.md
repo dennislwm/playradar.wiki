@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-12
+generated: 2026-12-18
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -180,6 +180,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | In-Country PII Tokenization Gateway | outer | Single vendor reference architecture with prototype measurements; no first-person use. | [[radar/techniques/InCountryPiiTokenizationGateway]] |
 | Helm plus Kustomize Layered Config | center | Single blog post describing a mainstream pattern; no first-person production use. | [[radar/techniques/HelmPlusKustomizeLayeredConfig]] |
 | Out-of-Model Agent Authorization | inner | One practitioner post with a reproducible lab; no first-person production use. | [[radar/techniques/OutOfModelAgentAuthorization]] |
+| Agent Harness Anatomy | outer | Useful shared vocabulary; overlaps existing harness entries; no first-person use. | [[radar/techniques/AgentHarnessAnatomy]] |
+| code-proof | center | Promising machine-checked review; very new; no first-person use. | [[radar/techniques/CodeProof]] |
 
 ### Hold
 
@@ -269,6 +271,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | unkernel | outer | Serverless disposable Linux environments; outer because the repository dates from November 2026. No first-person use. | [[radar/platforms/Unkernel]] |
 | workerd | center | Mature, Apache-2.0 and actively maintained, but self-hosted clustering is experimental; no first-person use. | [[radar/platforms/Workerd]] |
 | tabernetes | outer | Days old demonstration built on tabc with strict pod limits; no first-person use. | [[radar/platforms/Tabernetes]] |
+| JetKVM | center | Clear need for self-hosted machines; no first-person use. | [[radar/platforms/JetKVM]] |
 
 ## Tools
 
@@ -553,6 +556,8 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Rex | outer | Addresses persistent agent sessions, but closed source, in beta, vendor docs only; no first-person use. | [[radar/tools/Rex]] |
 | FreeHand | outer | Alpha with no sandbox and author-reported benchmarks; no first-person use. | [[radar/tools/FreeHand]] |
 | weavon | outer | Addresses Pandoc dependency pain, but under a month old with self-reported benchmarks and no first-person use. | [[radar/tools/Weavon]] |
+| offidia | outer | Portable format, but days old; no first-person use. | [[radar/tools/Offidia]] |
+| ARTEX | center | High interest, but young, large open backlog and attack-tool risk; no first-person use. | [[radar/tools/ARTEX]] |
 
 ### Hold
 
@@ -602,6 +607,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | A2UI | inner | v1.0 specification, six native renderers and 18.9k stars; no first-person use. | [[radar/languages/A2UI]] |
 | Declare | outer | Distinct constraint-based approach, but new with no releases and 127 stars; no first-person use. | [[radar/languages/Declare]] |
 | Quint | center | Checkable statement of intent for AI-assisted development; writing specifications is a new skill. No first-person use. | [[radar/languages/Quint]] |
+| Open Factory Spec | outer | Early single-vendor format; no first-person use. | [[radar/languages/OpenFactorySpec]] |
 
 ## Retired
 

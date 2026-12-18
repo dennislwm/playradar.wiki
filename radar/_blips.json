@@ -9398,6 +9398,108 @@
           "rationale": "One practitioner post with a reproducible lab; no first-person production use."
         }
       ]
+    },
+    {
+      "name": "Agent Harness Anatomy",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "The common parts of the software around a language model that turns it into an agent: prompting, tools, sessions, memory and guardrails.",
+      "wiki_article": "radar/techniques/AgentHarnessAnatomy.md",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Useful shared vocabulary; overlaps existing harness entries; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "JetKVM",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Small hardware KVM-over-IP device for remote control of a computer even when it will not boot.",
+      "wiki_article": "radar/platforms/JetKVM.md",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Clear need for self-hosted machines; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "offidia",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Note-taking app and notes held in a single self-contained HTML file.",
+      "wiki_article": "radar/tools/Offidia.md",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Portable format, but days old; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "ARTEX",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Self-hosted AI agent system for authorized penetration testing with evidence-backed findings.",
+      "wiki_article": "radar/tools/ARTEX.md",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "High interest, but young, large open backlog and attack-tool risk; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "code-proof",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Agent skill that uses Lean 4 to find bugs or prove their absence, stating what was not checked.",
+      "wiki_article": "radar/techniques/CodeProof.md",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Promising machine-checked review; very new; no first-person use."
+        }
+      ]
+    },
+    {
+      "name": "Open Factory Spec",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Declarative, version-controlled specification for multi-agent software factories.",
+      "wiki_article": "radar/languages/OpenFactorySpec.md",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Early single-vendor format; no first-person use."
+        }
+      ]
     }
   ]
 }

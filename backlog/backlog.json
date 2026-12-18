@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "text": "Open Factory Spec",
+      "name": "Decide whether the Open Factory Spec file layout suits my multi-agent setup",
+      "quadrant": "Evaluate",
+      "ring": "Decide",
+      "position": "Medium",
+      "scope": "personal",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "related": [
+        "Open Factory Spec"
+      ],
+      "id": 29,
+      "created": "2026-12-18T07:33:21Z",
+      "updated": "2026-12-18T07:33:21Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Decide",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "code-proof",
+      "name": "Decide whether to try the code-proof quick check on one of my repos",
+      "quadrant": "Evaluate",
+      "ring": "Decide",
+      "position": "Quick",
+      "scope": "personal",
+      "url": "https://github.com/facebookresearch/code-proof",
+      "related": [
+        "code-proof"
+      ],
+      "id": 28,
+      "created": "2026-12-18T07:33:21Z",
+      "updated": "2026-12-18T07:33:21Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Decide",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "ARTEX",
+      "name": "Decide whether to run ARTEX against systems I am authorized to test",
+      "quadrant": "Evaluate",
+      "ring": "Decide",
+      "position": "Medium",
+      "scope": "personal",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "related": [
+        "ARTEX"
+      ],
+      "id": 27,
+      "created": "2026-12-18T07:33:21Z",
+      "updated": "2026-12-18T07:33:21Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "ring": "Decide",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "Out-of-Model Agent Authorization",
       "name": "Decide whether a policy decision point outside the model suits my agent workflows",
       "quadrant": "Evaluate",
