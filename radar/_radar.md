@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-18
+generated: 2026-12-19
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -272,6 +272,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | workerd | center | Mature, Apache-2.0 and actively maintained, but self-hosted clustering is experimental; no first-person use. | [[radar/platforms/Workerd]] |
 | tabernetes | outer | Days old demonstration built on tabc with strict pod limits; no first-person use. | [[radar/platforms/Tabernetes]] |
 | JetKVM | center | Clear need for self-hosted machines; no first-person use. | [[radar/platforms/JetKVM]] |
+| agent-plane | center | Attractive secret isolation; project about one month old. No first-person use. | [[radar/platforms/AgentPlane]] |
 
 ## Tools
 
@@ -558,6 +559,9 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | weavon | outer | Addresses Pandoc dependency pain, but under a month old with self-reported benchmarks and no first-person use. | [[radar/tools/Weavon]] |
 | offidia | outer | Portable format, but days old; no first-person use. | [[radar/tools/Offidia]] |
 | ARTEX | center | High interest, but young, large open backlog and attack-tool risk; no first-person use. | [[radar/tools/ARTEX]] |
+| Dark-Moon | center | Privacy design worth exploring; findings need human review. No first-person use. | [[radar/tools/DarkMoon]] |
+| macbook-24x7-agents | outer | Narrow fix with little adoption. No first-person use. | [[radar/tools/Macbook24x7Agents]] |
+| GCPU | outer | Novel but very young, speed figures self-reported. No first-person use. | [[radar/tools/Gcpu]] |
 
 ### Hold
 

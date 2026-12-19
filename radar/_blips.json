@@ -9500,6 +9500,74 @@
           "rationale": "Early single-vendor format; no first-person use."
         }
       ]
+    },
+    {
+      "name": "Dark-Moon",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Open-source autonomous AI penetration testing that can run on a local model behind a privacy gateway.",
+      "wiki_article": "radar/tools/DarkMoon.md",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Privacy design worth exploring; findings need human review. No first-person use."
+        }
+      ]
+    },
+    {
+      "name": "macbook-24x7-agents",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Script that keeps a MacBook running AI agents with the lid closed and the display off.",
+      "wiki_article": "radar/tools/Macbook24x7Agents.md",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Narrow fix with little adoption. No first-person use."
+        }
+      ]
+    },
+    {
+      "name": "agent-plane",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Self-hosted backend that runs AI coding agents in isolated microVMs without exposing secrets to them.",
+      "wiki_article": "radar/platforms/AgentPlane.md",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Attractive secret isolation; project about one month old. No first-person use."
+        }
+      ]
+    },
+    {
+      "name": "GCPU",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Agent runtime that runs the model, agent and sandbox inside an NVIDIA GPU.",
+      "wiki_article": "radar/tools/Gcpu.md",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Novel but very young, speed figures self-reported. No first-person use."
+        }
+      ]
     }
   ]
 }

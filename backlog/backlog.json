@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "text": "agent-plane",
+      "name": "Decide whether agent-plane suits running my coding agents without exposing secrets",
+      "quadrant": "Evaluate",
+      "ring": "Decide",
+      "position": "Medium",
+      "scope": "personal",
+      "url": "https://github.com/speedshop/agent-plane",
+      "related": [
+        "agent-plane"
+      ],
+      "id": 32,
+      "created": "2026-12-19T05:32:25Z",
+      "updated": "2026-12-19T05:32:25Z",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Decide",
+          "position": "Medium",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "macbook-24x7-agents",
+      "name": "Decide whether to use macbook-24x7-agents to run agents with the lid closed",
+      "quadrant": "Evaluate",
+      "ring": "Decide",
+      "position": "Quick",
+      "scope": "work",
+      "url": "https://github.com/apoorvdarshan/macbook-24x7-agents",
+      "related": [
+        "macbook-24x7-agents"
+      ],
+      "id": 31,
+      "created": "2026-12-19T05:32:25Z",
+      "updated": "2026-12-19T05:32:25Z",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Decide",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
+      "text": "Dark-Moon",
+      "name": "Decide whether to run Dark-Moon against systems I am authorized to test",
+      "quadrant": "Evaluate",
+      "ring": "Decide",
+      "position": "Quick",
+      "scope": "personal",
+      "url": "https://github.com/ASCIT31/Dark-Moon",
+      "related": [
+        "Dark-Moon"
+      ],
+      "id": 30,
+      "created": "2026-12-19T05:32:25Z",
+      "updated": "2026-12-19T05:32:25Z",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "ring": "Decide",
+          "position": "Quick",
+          "note": "captured"
+        }
+      ]
+    },
+    {
       "text": "Open Factory Spec",
       "name": "Decide whether the Open Factory Spec file layout suits my multi-agent setup",
       "quadrant": "Evaluate",
