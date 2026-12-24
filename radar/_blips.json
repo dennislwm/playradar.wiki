@@ -9568,6 +9568,40 @@
           "rationale": "Novel but very young, speed figures self-reported. No first-person use."
         }
       ]
+    },
+    {
+      "name": "Minimalist Entrepreneur Skills",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "position": "outer",
+      "status": "active",
+      "description": "Claude Code plugin that turns the book The Minimalist Entrepreneur into ten commands consulted while building a business.",
+      "wiki_article": "radar/tools/MinimalistEntrepreneurSkills.md",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "ring": "Assess",
+          "position": "outer",
+          "rationale": "Book packaged as commands used during the work; no first-person use yet."
+        }
+      ]
+    },
+    {
+      "name": "Di\u00e1taxis",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "position": "center",
+      "status": "active",
+      "description": "Method that organises documentation into tutorials, how-to guides, reference and explanation according to what the reader is trying to do.",
+      "wiki_article": "radar/techniques/Diataxis.md",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "ring": "Assess",
+          "position": "center",
+          "rationale": "Low-cost, widely reported documentation method; not yet applied in this pipeline."
+        }
+      ]
     }
   ]
 }

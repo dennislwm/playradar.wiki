@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-19
+generated: 2026-12-24
 source: radar/_blips.json
 note: This file is auto-generated. Edit _blips.json, not this file.
 ---
@@ -182,6 +182,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Out-of-Model Agent Authorization | inner | One practitioner post with a reproducible lab; no first-person production use. | [[radar/techniques/OutOfModelAgentAuthorization]] |
 | Agent Harness Anatomy | outer | Useful shared vocabulary; overlaps existing harness entries; no first-person use. | [[radar/techniques/AgentHarnessAnatomy]] |
 | code-proof | center | Promising machine-checked review; very new; no first-person use. | [[radar/techniques/CodeProof]] |
+| Diátaxis | center | Low-cost, widely reported documentation method; not yet applied in this pipeline. | [[radar/techniques/Diataxis]] |
 
 ### Hold
 
@@ -562,6 +563,7 @@ note: This file is auto-generated. Edit _blips.json, not this file.
 | Dark-Moon | center | Privacy design worth exploring; findings need human review. No first-person use. | [[radar/tools/DarkMoon]] |
 | macbook-24x7-agents | outer | Narrow fix with little adoption. No first-person use. | [[radar/tools/Macbook24x7Agents]] |
 | GCPU | outer | Novel but very young, speed figures self-reported. No first-person use. | [[radar/tools/Gcpu]] |
+| Minimalist Entrepreneur Skills | outer | Book packaged as commands used during the work; no first-person use yet. | [[radar/tools/MinimalistEntrepreneurSkills]] |
 
 ### Hold
 
