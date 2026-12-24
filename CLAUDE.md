@@ -340,11 +340,9 @@ Before absorbing an article about an external tool, verify key claims from live 
 
 ## Web search
 
-`WebSearch` (`web_search_20250305`) returns API Error 400 on claude-sonnet-4-6 -- the tool type is not supported at the model level.
+Use the WebSearch tool. If it returns an API error, use WebFetch on `https://html.duckduckgo.com/html/?q=<url-encoded-query>`. It returns plain HTML with search results. Google via WebFetch returns an error page.
 
-Workaround: use WebFetch on `https://html.duckduckgo.com/html/?q=<url-encoded-query>`. Returns plain HTML with search results. Google via WebFetch returns an error page. DuckDuckGo HTML is confirmed working.
-
-Use the **WebFetch tool** directly for this -- never Bash with curl. Bash/curl web fetch calls are rejected by the user.
+Use the **WebFetch tool** directly for the fallback -- never Bash with curl. Bash/curl web fetch calls are rejected by the user.
 
 ## AskUserQuestion tool limit
 
